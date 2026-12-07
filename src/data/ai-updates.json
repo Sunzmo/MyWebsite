@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T11:24:05.457Z",
+  "updatedAt": "2026-12-07T12:41:08.920Z",
   "sources": [
     {
       "id": "openai-news",
@@ -67,7 +67,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-04T16:00:00.000Z",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "collectedAt": "2026-12-06T11:24:01.421Z"
+      "collectedAt": "2026-12-07T12:41:06.100Z"
     },
     {
       "id": "f8bf742bd5db25e2b498",
@@ -84,7 +84,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "collectedAt": "2026-12-06T11:24:01.422Z"
+      "collectedAt": "2026-12-07T12:41:06.100Z"
     },
     {
       "id": "e7a490cafa0e42b9afdc",
@@ -101,7 +101,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.248Z"
+      "collectedAt": "2026-12-07T12:41:06.841Z"
     },
     {
       "id": "4185bf833eeede56c910",
@@ -118,7 +118,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-03T18:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "collectedAt": "2026-12-06T11:24:03.729Z"
+      "collectedAt": "2026-12-07T12:41:08.270Z"
     },
     {
       "id": "fa335b0252983cdaeb1d",
@@ -135,7 +135,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-03T14:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "collectedAt": "2026-12-06T11:24:03.729Z"
+      "collectedAt": "2026-12-07T12:41:08.270Z"
     },
     {
       "id": "1d66f72ec93baab187f0",
@@ -152,7 +152,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-03T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.248Z"
+      "collectedAt": "2026-12-07T12:41:06.842Z"
     },
     {
       "id": "981a994541c390ee15b5",
@@ -169,7 +169,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-02T20:00:00.000Z",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "collectedAt": "2026-12-06T11:24:01.424Z"
+      "collectedAt": "2026-12-07T12:41:06.102Z"
     },
     {
       "id": "f03dfcb657855692b5a7",
@@ -186,7 +186,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-02T01:05:00.000Z",
       "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "collectedAt": "2026-12-06T11:24:01.425Z"
+      "collectedAt": "2026-12-07T12:41:06.102Z"
     },
     {
       "id": "2d82f3cf37331d8f2ce8",
@@ -203,7 +203,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/momentic",
-      "collectedAt": "2026-12-06T11:24:01.426Z"
+      "collectedAt": "2026-12-07T12:41:06.105Z"
     },
     {
       "id": "969d06048a230e2d247c",
@@ -220,7 +220,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "collectedAt": "2026-12-06T11:24:01.427Z"
+      "collectedAt": "2026-12-07T12:41:06.108Z"
     },
     {
       "id": "635d8023f8f33047efea",
@@ -237,7 +237,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-01T17:01:46.000Z",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "collectedAt": "2026-12-06T11:24:03.481Z"
+      "collectedAt": "2026-12-07T12:41:08.058Z"
     },
     {
       "id": "99c50aae7dcef60fec93",
@@ -254,7 +254,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.249Z"
+      "collectedAt": "2026-12-07T12:41:06.842Z"
     },
     {
       "id": "8679571a452e8c78b528",
@@ -271,7 +271,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-30T17:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "collectedAt": "2026-12-06T11:24:03.729Z"
+      "collectedAt": "2026-12-07T12:41:08.271Z"
     },
     {
       "id": "47d08a170f6fa6f1de04",
@@ -288,7 +288,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.249Z"
+      "collectedAt": "2026-12-07T12:41:06.843Z"
     },
     {
       "id": "73de68d5460e112837bc",
@@ -305,7 +305,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-24T16:00:00.000Z",
       "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "collectedAt": "2026-12-06T11:24:03.729Z"
+      "collectedAt": "2026-12-07T12:41:08.271Z"
     },
     {
       "id": "b50372aca753780f641d",
@@ -322,7 +322,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-24T13:00:00.000Z",
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "collectedAt": "2026-12-06T11:24:01.428Z"
+      "collectedAt": "2026-12-07T12:41:06.109Z"
     },
     {
       "id": "12cf1300620373a19277",
@@ -339,7 +339,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-24T11:00:00.000Z",
       "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "collectedAt": "2026-12-06T11:24:01.429Z"
+      "collectedAt": "2026-12-07T12:41:06.109Z"
     },
     {
       "id": "eabc6807e76cee6db6b3",
@@ -356,7 +356,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "collectedAt": "2026-12-06T11:24:01.430Z"
+      "collectedAt": "2026-12-07T12:41:06.109Z"
     },
     {
       "id": "a3a06cd8c0302a51188c",
@@ -373,7 +373,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-23T17:00:00.000Z",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "collectedAt": "2026-12-06T11:24:03.730Z"
+      "collectedAt": "2026-12-07T12:41:08.271Z"
     },
     {
       "id": "90ffb5fa4bb7169a9fd9",
@@ -390,7 +390,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-23T08:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "collectedAt": "2026-12-06T11:24:01.431Z"
+      "collectedAt": "2026-12-07T12:41:06.110Z"
     },
     {
       "id": "70370c35970d84afd156",
@@ -407,7 +407,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.250Z"
+      "collectedAt": "2026-12-07T12:41:06.844Z"
     },
     {
       "id": "5344d78b8fffcdadda63",
@@ -424,7 +424,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-22T00:00:00.000Z",
       "url": "https://openai.com/index/perplexity-and-intelligence",
-      "collectedAt": "2026-12-06T11:24:01.432Z"
+      "collectedAt": "2026-12-07T12:41:06.112Z"
     },
     {
       "id": "f993504351599a35df66",
@@ -441,7 +441,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-20T10:00:00.000Z",
       "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "collectedAt": "2026-12-06T11:24:01.433Z"
+      "collectedAt": "2026-12-07T12:41:06.112Z"
     },
     {
       "id": "075ce6924edb45eae013",
@@ -458,7 +458,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/hebbia",
-      "collectedAt": "2026-12-06T11:24:01.433Z"
+      "collectedAt": "2026-12-07T12:41:06.113Z"
     },
     {
       "id": "a5c9ad1fc1544bbf515c",
@@ -475,7 +475,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "url": "https://openai.com/index/introducing-medchembench",
-      "collectedAt": "2026-12-06T11:24:01.433Z"
+      "collectedAt": "2026-12-07T12:41:06.113Z"
     },
     {
       "id": "a38e713e9a01110d70a1",
@@ -492,7 +492,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.251Z"
+      "collectedAt": "2026-12-07T12:41:06.845Z"
     },
     {
       "id": "8b01777fc3f142337101",
@@ -509,7 +509,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-19T18:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "collectedAt": "2026-12-06T11:24:03.730Z"
+      "collectedAt": "2026-12-07T12:41:08.271Z"
     },
     {
       "id": "24ad2efc2786e0be3c1d",
@@ -526,7 +526,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-19T08:00:00.000Z",
       "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "collectedAt": "2026-12-06T11:24:01.434Z"
+      "collectedAt": "2026-12-07T12:41:06.113Z"
     },
     {
       "id": "cde02a3ba5544606de59",
@@ -543,7 +543,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "collectedAt": "2026-12-06T11:24:01.436Z"
+      "collectedAt": "2026-12-07T12:41:06.113Z"
     },
     {
       "id": "fdf3dc8a65efb441d1da",
@@ -560,7 +560,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-06T11:24:02.625Z"
+      "collectedAt": "2026-12-07T12:41:07.127Z"
     },
     {
       "id": "2c03ab457fd287531873",
@@ -577,7 +577,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T21:35:43.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "collectedAt": "2026-12-06T11:24:03.481Z"
+      "collectedAt": "2026-12-07T12:41:08.058Z"
     },
     {
       "id": "fb9136c060e00595e907",
@@ -594,7 +594,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T21:35:43.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "collectedAt": "2026-12-06T11:24:03.481Z"
+      "collectedAt": "2026-12-07T12:41:08.058Z"
     },
     {
       "id": "7f883c6982b1981f0ce6",
@@ -611,7 +611,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T17:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "collectedAt": "2026-12-06T11:24:03.730Z"
+      "collectedAt": "2026-12-07T12:41:08.271Z"
     },
     {
       "id": "949d6b2605415b1fd95c",
@@ -628,7 +628,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "collectedAt": "2026-12-06T11:24:01.436Z"
+      "collectedAt": "2026-12-07T12:41:06.113Z"
     },
     {
       "id": "4d98cea6fad29c182bdc",
@@ -645,7 +645,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "collectedAt": "2026-12-06T11:24:01.437Z"
+      "collectedAt": "2026-12-07T12:41:06.114Z"
     },
     {
       "id": "47c123a6fb16bbccf8bf",
@@ -662,7 +662,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "url": "https://openai.com/index/inside-the-codex-sandbox",
-      "collectedAt": "2026-12-06T11:24:01.437Z"
+      "collectedAt": "2026-12-07T12:41:06.114Z"
     },
     {
       "id": "7a81ea33227cbed5d745",
@@ -679,7 +679,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T06:00:00.000Z",
       "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "collectedAt": "2026-12-06T11:24:01.437Z"
+      "collectedAt": "2026-12-07T12:41:06.114Z"
     },
     {
       "id": "719cce0f3c94b0c27be4",
@@ -696,7 +696,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "collectedAt": "2026-12-06T11:24:01.438Z"
+      "collectedAt": "2026-12-07T12:41:06.114Z"
     },
     {
       "id": "cd8ba4f7a8935b8d93e7",
@@ -713,7 +713,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "collectedAt": "2026-12-06T11:24:01.438Z"
+      "collectedAt": "2026-12-07T12:41:06.114Z"
     },
     {
       "id": "8516d418dcbde5073988",
@@ -730,7 +730,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T17:45:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "collectedAt": "2026-12-06T11:24:01.439Z"
+      "collectedAt": "2026-12-07T12:41:06.115Z"
     },
     {
       "id": "f1e89a955f86c5207aad",
@@ -747,7 +747,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T17:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "collectedAt": "2026-12-06T11:24:03.730Z"
+      "collectedAt": "2026-12-07T12:41:08.271Z"
     },
     {
       "id": "82934184d44eed1ba3a6",
@@ -764,7 +764,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T08:00:00.000Z",
       "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "collectedAt": "2026-12-06T11:24:01.439Z"
+      "collectedAt": "2026-12-07T12:41:06.115Z"
     },
     {
       "id": "dea2442e4fd02f97dfb1",
@@ -781,7 +781,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "url": "https://openai.com/index/astra-law-6-2",
-      "collectedAt": "2026-12-06T11:24:01.439Z"
+      "collectedAt": "2026-12-07T12:41:06.115Z"
     },
     {
       "id": "fb48a78d8c3e84485eeb",
@@ -798,7 +798,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.251Z"
+      "collectedAt": "2026-12-07T12:41:06.845Z"
     },
     {
       "id": "50f94b3ecaf74cb573a1",
@@ -815,7 +815,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-06T11:24:02.625Z"
+      "collectedAt": "2026-12-07T12:41:07.128Z"
     },
     {
       "id": "3e35e84b6ae031242b8f",
@@ -832,7 +832,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T17:00:00.000Z",
       "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "collectedAt": "2026-12-06T11:24:01.440Z"
+      "collectedAt": "2026-12-07T12:41:06.115Z"
     },
     {
       "id": "7bb8b7e768f55b6565ec",
@@ -849,7 +849,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T12:00:00.000Z",
       "url": "https://openai.com/index/science-at-the-frontier",
-      "collectedAt": "2026-12-06T11:24:01.440Z"
+      "collectedAt": "2026-12-07T12:41:06.115Z"
     },
     {
       "id": "d094238171022722ea46",
@@ -866,7 +866,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T09:30:00.000Z",
       "url": "https://openai.com/business/customer-stories/revolut",
-      "collectedAt": "2026-12-06T11:24:01.440Z"
+      "collectedAt": "2026-12-07T12:41:06.116Z"
     },
     {
       "id": "749e91f18432a6dd206a",
@@ -883,7 +883,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T09:00:00.000Z",
       "url": "https://openai.com/index/lvmh-media-division-partnership",
-      "collectedAt": "2026-12-06T11:24:01.440Z"
+      "collectedAt": "2026-12-07T12:41:06.116Z"
     },
     {
       "id": "780cd2f84011a78e7b3d",
@@ -900,7 +900,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T08:00:00.000Z",
       "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-      "collectedAt": "2026-12-06T11:24:01.441Z"
+      "collectedAt": "2026-12-07T12:41:06.116Z"
     },
     {
       "id": "48dedec77be61a4862bf",
@@ -917,7 +917,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T06:00:00.000Z",
       "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "collectedAt": "2026-12-06T11:24:01.441Z"
+      "collectedAt": "2026-12-07T12:41:06.116Z"
     },
     {
       "id": "c4073cc8b8bcaa186735",
@@ -934,7 +934,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T06:00:00.000Z",
       "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "collectedAt": "2026-12-06T11:24:01.441Z"
+      "collectedAt": "2026-12-07T12:41:06.116Z"
     },
     {
       "id": "c8a3c79f455c0658630e",
@@ -951,7 +951,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.251Z"
+      "collectedAt": "2026-12-07T12:41:06.845Z"
     },
     {
       "id": "464dfb098fbed247bb48",
@@ -968,7 +968,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-15T22:00:01.000Z",
       "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "collectedAt": "2026-12-06T11:24:01.441Z"
+      "collectedAt": "2026-12-07T12:41:06.116Z"
     },
     {
       "id": "413f9d3ca2137192e7de",
@@ -985,7 +985,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-13T15:00:00.000Z",
       "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "collectedAt": "2026-12-06T11:24:01.442Z"
+      "collectedAt": "2026-12-07T12:41:06.117Z"
     },
     {
       "id": "76e1badf8dcd1e5479bf",
@@ -1002,7 +1002,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-13T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.252Z"
+      "collectedAt": "2026-12-07T12:41:06.846Z"
     },
     {
       "id": "8d572eea215850b3eff7",
@@ -1019,7 +1019,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-13T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-06T11:24:05.441Z"
+      "collectedAt": "2026-12-07T12:41:08.907Z"
     },
     {
       "id": "0da8d0ab65a7212f5fbb",
@@ -1036,7 +1036,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T20:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/amplitude",
-      "collectedAt": "2026-12-06T11:24:01.442Z"
+      "collectedAt": "2026-12-07T12:41:06.117Z"
     },
     {
       "id": "adf57baebe5e72ea826a",
@@ -1053,7 +1053,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T18:00:50.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "collectedAt": "2026-12-06T11:24:03.481Z"
+      "collectedAt": "2026-12-07T12:41:08.058Z"
     },
     {
       "id": "4dcea4b8496516ae6743",
@@ -1070,7 +1070,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T18:00:00.000Z",
       "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-      "collectedAt": "2026-12-06T11:24:03.730Z"
+      "collectedAt": "2026-12-07T12:41:08.272Z"
     },
     {
       "id": "163a59c4085f2f888d32",
@@ -1087,7 +1087,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T12:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/gondola",
-      "collectedAt": "2026-12-06T11:24:01.442Z"
+      "collectedAt": "2026-12-07T12:41:06.117Z"
     },
     {
       "id": "c6c92673d541185e54df",
@@ -1104,7 +1104,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T09:30:00.000Z",
       "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-      "collectedAt": "2026-12-06T11:24:01.442Z"
+      "collectedAt": "2026-12-07T12:41:06.117Z"
     },
     {
       "id": "5a5d240d21504a52f2c4",
@@ -1121,7 +1121,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T00:00:00.000Z",
       "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-      "collectedAt": "2026-12-06T11:24:01.442Z"
+      "collectedAt": "2026-12-07T12:41:06.117Z"
     },
     {
       "id": "44c6fe99de9e1548344a",
@@ -1138,7 +1138,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.252Z"
+      "collectedAt": "2026-12-07T12:41:06.846Z"
     },
     {
       "id": "8256d925e8e259c73ebd",
@@ -1155,7 +1155,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-11T18:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-      "collectedAt": "2026-12-06T11:24:03.731Z"
+      "collectedAt": "2026-12-07T12:41:08.272Z"
     },
     {
       "id": "d0c0b7e4e350883223d1",
@@ -1172,7 +1172,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-11T08:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-plus-for-veterans",
-      "collectedAt": "2026-12-06T11:24:01.443Z"
+      "collectedAt": "2026-12-07T12:41:06.117Z"
     },
     {
       "id": "f2971b62e614776194c4",
@@ -1189,7 +1189,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T19:00:00.000Z",
       "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-      "collectedAt": "2026-12-06T11:24:03.731Z"
+      "collectedAt": "2026-12-07T12:41:08.272Z"
     },
     {
       "id": "cf69537b137372cce4ee",
@@ -1206,7 +1206,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T16:03:47.000Z",
       "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "collectedAt": "2026-12-06T11:24:03.482Z"
+      "collectedAt": "2026-12-07T12:41:08.058Z"
     },
     {
       "id": "b561ead9b12ffe2a59d2",
@@ -1223,7 +1223,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T14:00:00.000Z",
       "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-      "collectedAt": "2026-12-06T11:24:03.731Z"
+      "collectedAt": "2026-12-07T12:41:08.272Z"
     },
     {
       "id": "32267f6fb227227dd871",
@@ -1240,7 +1240,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T13:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-      "collectedAt": "2026-12-06T11:24:03.731Z"
+      "collectedAt": "2026-12-07T12:41:08.272Z"
     },
     {
       "id": "01be4009896888301ebc",
@@ -1257,7 +1257,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T12:00:00.000Z",
       "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-      "collectedAt": "2026-12-06T11:24:01.443Z"
+      "collectedAt": "2026-12-07T12:41:06.117Z"
     },
     {
       "id": "6279ffc95ff3eaf22bb3",
@@ -1274,7 +1274,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T10:00:00.000Z",
       "url": "https://openai.com/index/introducing-businesses-chatgpt",
-      "collectedAt": "2026-12-06T11:24:01.443Z"
+      "collectedAt": "2026-12-07T12:41:06.118Z"
     },
     {
       "id": "b3cce5b9299983ce34fe",
@@ -1291,7 +1291,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T08:00:00.000Z",
       "url": "https://openai.com/index/singapore-airlines-travel-work",
-      "collectedAt": "2026-12-06T11:24:01.444Z"
+      "collectedAt": "2026-12-07T12:41:06.118Z"
     },
     {
       "id": "c23c696ec040a40e4074",
@@ -1308,7 +1308,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T00:00:00.000Z",
       "url": "https://openai.com/index/cogent-security",
-      "collectedAt": "2026-12-06T11:24:01.444Z"
+      "collectedAt": "2026-12-07T12:41:06.118Z"
     },
     {
       "id": "343805d488ec12694882",
@@ -1325,7 +1325,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T19:51:47.000Z",
       "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "collectedAt": "2026-12-06T11:24:03.482Z"
+      "collectedAt": "2026-12-07T12:41:08.059Z"
     },
     {
       "id": "a156b8580e9e9540bab0",
@@ -1342,7 +1342,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T19:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-      "collectedAt": "2026-12-06T11:24:01.444Z"
+      "collectedAt": "2026-12-07T12:41:06.118Z"
     },
     {
       "id": "7440484a6a903eadbe55",
@@ -1359,7 +1359,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T13:00:00.000Z",
       "url": "https://openai.com/index/control-room",
-      "collectedAt": "2026-12-06T11:24:01.445Z"
+      "collectedAt": "2026-12-07T12:41:06.119Z"
     },
     {
       "id": "b003757fbd33185dc87c",
@@ -1376,7 +1376,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T08:00:00.000Z",
       "url": "https://openai.com/index/coderabbit-codex-daybreak",
-      "collectedAt": "2026-12-06T11:24:01.445Z"
+      "collectedAt": "2026-12-07T12:41:06.119Z"
     },
     {
       "id": "1a6dc37442d600d7536f",
@@ -1393,7 +1393,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T08:00:00.000Z",
       "url": "https://openai.com/index/kuken",
-      "collectedAt": "2026-12-06T11:24:01.445Z"
+      "collectedAt": "2026-12-07T12:41:06.119Z"
     },
     {
       "id": "e3b7f4c09b9c4f33981b",
@@ -1410,7 +1410,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T00:00:00.000Z",
       "url": "https://openai.com/ads/customers/vistaprint",
-      "collectedAt": "2026-12-06T11:24:01.445Z"
+      "collectedAt": "2026-12-07T12:41:06.119Z"
     },
     {
       "id": "e88a95a31981d784736c",
@@ -1427,7 +1427,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.252Z"
+      "collectedAt": "2026-12-07T12:41:06.846Z"
     },
     {
       "id": "1b990a96225405b47868",
@@ -1444,7 +1444,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T20:00:00.000Z",
       "url": "https://openai.com/index/cultfit-builds-with-codex",
-      "collectedAt": "2026-12-06T11:24:01.446Z"
+      "collectedAt": "2026-12-07T12:41:06.120Z"
     },
     {
       "id": "d1596b6657890bbc71f7",
@@ -1461,7 +1461,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T17:05:16.000Z",
       "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-      "collectedAt": "2026-12-06T11:24:03.482Z"
+      "collectedAt": "2026-12-07T12:41:08.059Z"
     },
     {
       "id": "73524ffb13240b069fde",
@@ -1478,7 +1478,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T17:00:00.000Z",
       "url": "https://openai.com/index/australian-universities-ai-native-graduates",
-      "collectedAt": "2026-12-06T11:24:01.446Z"
+      "collectedAt": "2026-12-07T12:41:06.119Z"
     },
     {
       "id": "9faae3e01a16e7011b9a",
@@ -1495,7 +1495,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T17:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-      "collectedAt": "2026-12-06T11:24:03.731Z"
+      "collectedAt": "2026-12-07T12:41:08.272Z"
     },
     {
       "id": "19917a744f398f405b66",
@@ -1512,7 +1512,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T09:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-cyber",
-      "collectedAt": "2026-12-06T11:24:01.447Z"
+      "collectedAt": "2026-12-07T12:41:06.120Z"
     },
     {
       "id": "873e8e108ed7b5063a1c",
@@ -1529,7 +1529,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T08:00:00.000Z",
       "url": "https://openai.com/index/merge-builds-with-openai",
-      "collectedAt": "2026-12-06T11:24:01.447Z"
+      "collectedAt": "2026-12-07T12:41:06.120Z"
     },
     {
       "id": "8965987cffe62ff69ffe",
@@ -1546,7 +1546,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T00:45:15.000Z",
       "url": "https://openai.com/ads/customers/flipsnack",
-      "collectedAt": "2026-12-06T11:24:01.448Z"
+      "collectedAt": "2026-12-07T12:41:06.120Z"
     },
     {
       "id": "837b6abe06f00c47953c",
@@ -1563,7 +1563,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.253Z"
+      "collectedAt": "2026-12-07T12:41:06.846Z"
     },
     {
       "id": "4de8b27be9e0b374feca",
@@ -1580,7 +1580,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-04T14:30:00.000Z",
       "url": "https://openai.com/index/openai-to-acquire-pierre",
-      "collectedAt": "2026-12-06T11:24:01.448Z"
+      "collectedAt": "2026-12-07T12:41:06.121Z"
     },
     {
       "id": "3e8cb3e76220121ce9d2",
@@ -1597,7 +1597,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-04T07:00:00.000Z",
       "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-      "collectedAt": "2026-12-06T11:24:01.448Z"
+      "collectedAt": "2026-12-07T12:41:06.121Z"
     },
     {
       "id": "c874291f59b4b2e4c676",
@@ -1614,7 +1614,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-04T00:00:00.000Z",
       "url": "https://openai.com/index/introducing-images-2-6",
-      "collectedAt": "2026-12-06T11:24:01.449Z"
+      "collectedAt": "2026-12-07T12:41:06.121Z"
     },
     {
       "id": "c53c56c593280d52e6bc",
@@ -1631,7 +1631,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-04T00:00:00.000Z",
       "url": "https://openai.com/index/devrev-enterprise-self-service",
-      "collectedAt": "2026-12-06T11:24:01.449Z"
+      "collectedAt": "2026-12-07T12:41:06.122Z"
     },
     {
       "id": "99460a138708940e5d89",
@@ -1648,7 +1648,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-04T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.253Z"
+      "collectedAt": "2026-12-07T12:41:06.846Z"
     },
     {
       "id": "47c5f65358ae4d253d36",
@@ -1665,7 +1665,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-03T12:00:00.000Z",
       "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-      "collectedAt": "2026-12-06T11:24:01.449Z"
+      "collectedAt": "2026-12-07T12:41:06.122Z"
     },
     {
       "id": "949c7b5db36a2e2daf42",
@@ -1682,7 +1682,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-03T08:00:00.000Z",
       "url": "https://openai.com/index/cisco-cyber",
-      "collectedAt": "2026-12-06T11:24:01.449Z"
+      "collectedAt": "2026-12-07T12:41:06.122Z"
     },
     {
       "id": "4633daa6f18f86c54eb3",
@@ -1699,7 +1699,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-03T08:00:00.000Z",
       "url": "https://openai.com/index/heimstaden",
-      "collectedAt": "2026-12-06T11:24:01.450Z"
+      "collectedAt": "2026-12-07T12:41:06.122Z"
     },
     {
       "id": "92bdd093b6a518bec6ad",
@@ -1716,7 +1716,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-03T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.253Z"
+      "collectedAt": "2026-12-07T12:41:06.847Z"
     },
     {
       "id": "6f440249a277a8fbbe16",
@@ -1733,7 +1733,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-02T15:30:00.000Z",
       "url": "https://openai.com/index/scaling-git-at-openai",
-      "collectedAt": "2026-12-06T11:24:01.450Z"
+      "collectedAt": "2026-12-07T12:41:06.122Z"
     },
     {
       "id": "9ed808a8187abb803291",
@@ -1750,7 +1750,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-02T09:00:00.000Z",
       "url": "https://openai.com/index/lifeval",
-      "collectedAt": "2026-12-06T11:24:01.450Z"
+      "collectedAt": "2026-12-07T12:41:06.122Z"
     },
     {
       "id": "44665529391c2ff9191f",
@@ -1767,7 +1767,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "url": "https://openai.com/index/qodo-codex-plugin",
-      "collectedAt": "2026-12-06T11:24:01.450Z"
+      "collectedAt": "2026-12-07T12:41:06.123Z"
     },
     {
       "id": "d175ac2cc4f761a12b94",
@@ -1784,7 +1784,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.253Z"
+      "collectedAt": "2026-12-07T12:41:06.847Z"
     },
     {
       "id": "6a84a600fee99150321d",
@@ -1801,7 +1801,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-30T09:00:00.000Z",
       "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-      "collectedAt": "2026-12-06T11:24:01.451Z"
+      "collectedAt": "2026-12-07T12:41:06.123Z"
     },
     {
       "id": "b0f21a805013f03c7dca",
@@ -1818,7 +1818,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-30T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.254Z"
+      "collectedAt": "2026-12-07T12:41:06.847Z"
     },
     {
       "id": "c4fc9ca3ccc3cbb3f72d",
@@ -1835,7 +1835,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-29T17:00:00.000Z",
       "url": "https://openai.com/index/updated-model-spec",
-      "collectedAt": "2026-12-06T11:24:01.451Z"
+      "collectedAt": "2026-12-07T12:41:06.123Z"
     },
     {
       "id": "18cef611588a1193dd4a",
@@ -1852,7 +1852,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-29T09:00:00.000Z",
       "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-      "collectedAt": "2026-12-06T11:24:01.451Z"
+      "collectedAt": "2026-12-07T12:41:06.123Z"
     },
     {
       "id": "fc05e6230607d9f27299",
@@ -1869,7 +1869,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-29T00:00:00.000Z",
       "url": "https://openai.com/index/credit-saison",
-      "collectedAt": "2026-12-06T11:24:01.451Z"
+      "collectedAt": "2026-12-07T12:41:06.124Z"
     },
     {
       "id": "9587d6355203807dd506",
@@ -1886,7 +1886,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-29T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.254Z"
+      "collectedAt": "2026-12-07T12:41:06.847Z"
     },
     {
       "id": "b3912c20867cd3902d08",
@@ -1903,7 +1903,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-28T19:40:49.000Z",
       "url": "https://openai.com/ads/customers/evernote",
-      "collectedAt": "2026-12-06T11:24:01.452Z"
+      "collectedAt": "2026-12-07T12:41:06.124Z"
     },
     {
       "id": "ddcd17d7121c57be0600",
@@ -1920,7 +1920,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-28T17:00:58.000Z",
       "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-      "collectedAt": "2026-12-06T11:24:03.482Z"
+      "collectedAt": "2026-12-07T12:41:08.059Z"
     },
     {
       "id": "24b6bd430275323c0d5b",
@@ -1937,7 +1937,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-28T13:15:00.000Z",
       "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
-      "collectedAt": "2026-12-06T11:24:01.452Z"
+      "collectedAt": "2026-12-07T12:41:06.124Z"
     },
     {
       "id": "d3623346a5ba4773e870",
@@ -1954,7 +1954,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-28T09:30:00.000Z",
       "url": "https://openai.com/index/legora",
-      "collectedAt": "2026-12-06T11:24:01.452Z"
+      "collectedAt": "2026-12-07T12:41:06.124Z"
     },
     {
       "id": "7d3a7824e5cdde1c9603",
@@ -1971,7 +1971,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-28T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.254Z"
+      "collectedAt": "2026-12-07T12:41:06.847Z"
     },
     {
       "id": "0193ff3cd44006bdf062",
@@ -1988,7 +1988,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-27T15:00:00.000Z",
       "url": "https://openai.com/index/retell-ai",
-      "collectedAt": "2026-12-06T11:24:01.452Z"
+      "collectedAt": "2026-12-07T12:41:06.125Z"
     },
     {
       "id": "c6116b17c346c7c7342b",
@@ -2005,7 +2005,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-27T07:00:00.000Z",
       "url": "https://openai.com/index/oracle-apps-in-chatgpt",
-      "collectedAt": "2026-12-06T11:24:01.453Z"
+      "collectedAt": "2026-12-07T12:41:06.125Z"
     },
     {
       "id": "a000ebaf269c8ae5d638",
@@ -2022,7 +2022,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T22:00:00.000Z",
       "url": "https://openai.com/index/greptile-code-review-codex-astra",
-      "collectedAt": "2026-12-06T11:24:01.453Z"
+      "collectedAt": "2026-12-07T12:41:06.125Z"
     },
     {
       "id": "50873b3f4c8bbb10f0ed",
@@ -2039,7 +2039,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T18:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-      "collectedAt": "2026-12-06T11:24:01.453Z"
+      "collectedAt": "2026-12-07T12:41:06.125Z"
     },
     {
       "id": "32f1798b195a8eeda065",
@@ -2056,7 +2056,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T14:30:00.000Z",
       "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-      "collectedAt": "2026-12-06T11:24:01.453Z"
+      "collectedAt": "2026-12-07T12:41:06.125Z"
     },
     {
       "id": "a78767db11daafd34d6e",
@@ -2073,7 +2073,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T13:45:00.000Z",
       "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-      "collectedAt": "2026-12-06T11:24:01.453Z"
+      "collectedAt": "2026-12-07T12:41:06.125Z"
     },
     {
       "id": "fcbae959cfded2c76bf5",
@@ -2090,7 +2090,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T10:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
-      "collectedAt": "2026-12-06T11:24:01.454Z"
+      "collectedAt": "2026-12-07T12:41:06.126Z"
     },
     {
       "id": "d40d5e0ca15ab25db000",
@@ -2107,7 +2107,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T07:00:00.000Z",
       "url": "https://openai.com/index/openai-cut-incident-investigation",
-      "collectedAt": "2026-12-06T11:24:01.454Z"
+      "collectedAt": "2026-12-07T12:41:06.126Z"
     },
     {
       "id": "9fc10476b2c18ee0001b",
@@ -2124,7 +2124,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-23T17:00:00.000Z",
       "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-      "collectedAt": "2026-12-06T11:24:01.454Z"
+      "collectedAt": "2026-12-07T12:41:06.126Z"
     },
     {
       "id": "fcd67a8854a80133b3f5",
@@ -2141,7 +2141,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-23T10:00:00.000Z",
       "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
-      "collectedAt": "2026-12-06T11:24:01.454Z"
+      "collectedAt": "2026-12-07T12:41:06.126Z"
     },
     {
       "id": "de8f360d7618ca283160",
@@ -2158,7 +2158,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "url": "https://openai.com/index/anima",
-      "collectedAt": "2026-12-06T11:24:01.454Z"
+      "collectedAt": "2026-12-07T12:41:06.126Z"
     },
     {
       "id": "12faaea26af29e3628b9",
@@ -2175,7 +2175,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.254Z"
+      "collectedAt": "2026-12-07T12:41:06.847Z"
     },
     {
       "id": "b40a489d3dca13c566ea",
@@ -2192,7 +2192,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-22T19:00:00.000Z",
       "url": "https://openai.com/index/decisions-api",
-      "collectedAt": "2026-12-06T11:24:01.455Z"
+      "collectedAt": "2026-12-07T12:41:06.127Z"
     },
     {
       "id": "e0ac835f8bbbb3d1f9a8",
@@ -2209,7 +2209,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "url": "https://openai.com/index/uber-chatgpt-work-rollout",
-      "collectedAt": "2026-12-06T11:24:01.455Z"
+      "collectedAt": "2026-12-07T12:41:06.127Z"
     },
     {
       "id": "ca1eb8e9f0d5ad4b65c6",
@@ -2226,7 +2226,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.254Z"
+      "collectedAt": "2026-12-07T12:41:06.848Z"
     },
     {
       "id": "a7f4cc0f7267a2cd445c",
@@ -2243,7 +2243,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-21T13:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
-      "collectedAt": "2026-12-06T11:24:01.456Z"
+      "collectedAt": "2026-12-07T12:41:06.128Z"
     },
     {
       "id": "e26725705d6b7e7f5c32",
@@ -2260,7 +2260,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-21T12:00:00.000Z",
       "url": "https://openai.com/index/openai-models-google-cloud",
-      "collectedAt": "2026-12-06T11:24:01.456Z"
+      "collectedAt": "2026-12-07T12:41:06.128Z"
     },
     {
       "id": "92ca159e84584b28e39e",
@@ -2277,7 +2277,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-21T07:00:00.000Z",
       "url": "https://openai.com/index/building-chatgpt-ad-stack",
-      "collectedAt": "2026-12-06T11:24:01.457Z"
+      "collectedAt": "2026-12-07T12:41:06.128Z"
     },
     {
       "id": "f99f7ec39c9e42b8cdb5",
@@ -2294,7 +2294,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-21T00:00:00.000Z",
       "url": "https://openai.com/index/cloudflare-cyber",
-      "collectedAt": "2026-12-06T11:24:01.457Z"
+      "collectedAt": "2026-12-07T12:41:06.128Z"
     },
     {
       "id": "0ce4f81341f84770cb28",
@@ -2311,7 +2311,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-21T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.255Z"
+      "collectedAt": "2026-12-07T12:41:06.848Z"
     },
     {
       "id": "c4b1ed46c0fe160229ee",
@@ -2328,7 +2328,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-20T10:00:00.000Z",
       "url": "https://openai.com/index/ted-taylor-restaurant",
-      "collectedAt": "2026-12-06T11:24:01.457Z"
+      "collectedAt": "2026-12-07T12:41:06.128Z"
     },
     {
       "id": "a880df1b302f86a910fe",
@@ -2345,7 +2345,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-20T07:00:00.000Z",
       "url": "https://openai.com/index/terminal-x",
-      "collectedAt": "2026-12-06T11:24:01.458Z"
+      "collectedAt": "2026-12-07T12:41:06.128Z"
     },
     {
       "id": "16ee5437764d50779581",
@@ -2362,7 +2362,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-20T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.255Z"
+      "collectedAt": "2026-12-07T12:41:06.848Z"
     },
     {
       "id": "b330f85b4b03f521aa49",
@@ -2379,7 +2379,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-19T12:00:00.000Z",
       "url": "https://openai.com/index/low-resource-programming-languages",
-      "collectedAt": "2026-12-06T11:24:01.458Z"
+      "collectedAt": "2026-12-07T12:41:06.129Z"
     },
     {
       "id": "0ac6bba12ed4c8cbdc20",
@@ -2396,7 +2396,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-17T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-06T11:24:05.443Z"
+      "collectedAt": "2026-12-07T12:41:08.908Z"
     },
     {
       "id": "741083893d951a305411",
@@ -2413,7 +2413,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "url": "https://openai.com/index/localiza-generative-ai",
-      "collectedAt": "2026-12-06T11:24:01.459Z"
+      "collectedAt": "2026-12-07T12:41:06.129Z"
     },
     {
       "id": "64b4b57c169ea93d3501",
@@ -2430,7 +2430,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
-      "collectedAt": "2026-12-06T11:24:01.459Z"
+      "collectedAt": "2026-12-07T12:41:06.129Z"
     },
     {
       "id": "29c23cec52be23e1fea0",
@@ -2447,7 +2447,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "url": "https://openai.com/index/benefit-street-partners",
-      "collectedAt": "2026-12-06T11:24:01.459Z"
+      "collectedAt": "2026-12-07T12:41:06.129Z"
     },
     {
       "id": "4ed6df5c15d558fd63cd",
@@ -2464,7 +2464,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-15T19:00:00.000Z",
       "url": "https://openai.com/index/introducing-the-rosalind-academic-plan",
-      "collectedAt": "2026-12-06T11:24:01.459Z"
+      "collectedAt": "2026-12-07T12:41:06.129Z"
     },
     {
       "id": "18610e08c678bc8aded1",
@@ -2481,7 +2481,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-15T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.256Z"
+      "collectedAt": "2026-12-07T12:41:06.848Z"
     },
     {
       "id": "ae07909e220d84ba5298",
@@ -2498,7 +2498,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-14T12:00:00.000Z",
       "url": "https://openai.com/index/amp-beyond-coding",
-      "collectedAt": "2026-12-06T11:24:01.460Z"
+      "collectedAt": "2026-12-07T12:41:06.130Z"
     },
     {
       "id": "5af941d3347cd0b31e08",
@@ -2515,7 +2515,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-14T07:00:00.000Z",
       "url": "https://openai.com/index/third-moment-research",
-      "collectedAt": "2026-12-06T11:24:01.460Z"
+      "collectedAt": "2026-12-07T12:41:06.130Z"
     },
     {
       "id": "6725a25b1257a6d7abcf",
@@ -2532,7 +2532,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-14T02:00:14.000Z",
       "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
-      "collectedAt": "2026-12-06T11:24:03.482Z"
+      "collectedAt": "2026-12-07T12:41:08.059Z"
     },
     {
       "id": "d6c85c4d2f3339abada7",
@@ -2549,7 +2549,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-14T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.256Z"
+      "collectedAt": "2026-12-07T12:41:06.849Z"
     },
     {
       "id": "ca02af101726c5e29829",
@@ -2566,7 +2566,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-13T19:43:07.000Z",
       "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
-      "collectedAt": "2026-12-06T11:24:03.482Z"
+      "collectedAt": "2026-12-07T12:41:08.059Z"
     },
     {
       "id": "79730454c4a0d9bd4cd0",
@@ -2583,7 +2583,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-13T16:01:58.000Z",
       "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
-      "collectedAt": "2026-12-06T11:24:03.482Z"
+      "collectedAt": "2026-12-07T12:41:08.059Z"
     },
     {
       "id": "812075165a6f703bcf0c",
@@ -2600,7 +2600,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-13T16:01:52.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
-      "collectedAt": "2026-12-06T11:24:03.482Z"
+      "collectedAt": "2026-12-07T12:41:08.059Z"
     },
     {
       "id": "88d109f9ffb73d1e9149",
@@ -2617,7 +2617,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-13T12:00:00.000Z",
       "url": "https://openai.com/index/higgsfield-longer-videos-voice",
-      "collectedAt": "2026-12-06T11:24:01.460Z"
+      "collectedAt": "2026-12-07T12:41:06.130Z"
     },
     {
       "id": "c3e57db0842e8aa78965",
@@ -2634,7 +2634,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-13T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-06T11:24:02.626Z"
+      "collectedAt": "2026-12-07T12:41:07.128Z"
     },
     {
       "id": "6e4f5b7a123143776f19",
@@ -2651,7 +2651,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-09T07:00:00.000Z",
       "url": "https://openai.com/index/asana-browser-agent",
-      "collectedAt": "2026-12-06T11:24:01.460Z"
+      "collectedAt": "2026-12-07T12:41:06.130Z"
     },
     {
       "id": "42e888a7cc19b4d85cd0",
@@ -2668,7 +2668,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-09T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.256Z"
+      "collectedAt": "2026-12-07T12:41:06.849Z"
     },
     {
       "id": "ea6e3024027050fefc4a",
@@ -2685,7 +2685,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-08T16:00:00.000Z",
       "url": "https://openai.com/index/oracle",
-      "collectedAt": "2026-12-06T11:24:01.461Z"
+      "collectedAt": "2026-12-07T12:41:06.130Z"
     },
     {
       "id": "5e179cf9fc5230516601",
@@ -2702,7 +2702,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-08T12:00:00.000Z",
       "url": "https://openai.com/index/pollo-ai",
-      "collectedAt": "2026-12-06T11:24:01.461Z"
+      "collectedAt": "2026-12-07T12:41:06.130Z"
     },
     {
       "id": "f45224b70875029b06cb",
@@ -2719,7 +2719,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-08T12:00:00.000Z",
       "url": "https://openai.com/index/legalon-halves-codex-costs",
-      "collectedAt": "2026-12-06T11:24:01.461Z"
+      "collectedAt": "2026-12-07T12:41:06.131Z"
     },
     {
       "id": "b00b251fbd09fd510cf8",
@@ -2736,7 +2736,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-08T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.257Z"
+      "collectedAt": "2026-12-07T12:41:06.849Z"
     },
     {
       "id": "053572bc3d224707807d",
@@ -2753,7 +2753,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-07T12:00:00.000Z",
       "url": "https://openai.com/index/teens-learn-and-plan",
-      "collectedAt": "2026-12-06T11:24:01.461Z"
+      "collectedAt": "2026-12-07T12:41:06.131Z"
     },
     {
       "id": "e570b3aeb15445d9fd65",
@@ -2770,7 +2770,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-07T07:00:00.000Z",
       "url": "https://openai.com/index/radisson",
-      "collectedAt": "2026-12-06T11:24:01.461Z"
+      "collectedAt": "2026-12-07T12:41:06.131Z"
     },
     {
       "id": "44e7004c56ab653cde6e",
@@ -2787,7 +2787,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-07T00:00:00.000Z",
       "url": "https://openai.com/index/gpt-6-for-everyone",
-      "collectedAt": "2026-12-06T11:24:01.462Z"
+      "collectedAt": "2026-12-07T12:41:06.131Z"
     },
     {
       "id": "02a4f216cde7ea519cea",
@@ -2804,7 +2804,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-07T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.257Z"
+      "collectedAt": "2026-12-07T12:41:06.850Z"
     },
     {
       "id": "bb24fa22c53afbb99a4c",
@@ -2821,7 +2821,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-06T19:57:04.000Z",
       "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
-      "collectedAt": "2026-12-06T11:24:03.482Z"
+      "collectedAt": "2026-12-07T12:41:08.059Z"
     },
     {
       "id": "2fb1d1aa61471ba7fc18",
@@ -2838,7 +2838,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-06T16:00:00.000Z",
       "url": "https://openai.com/index/atlassian-partnership",
-      "collectedAt": "2026-12-06T11:24:01.462Z"
+      "collectedAt": "2026-12-07T12:41:06.132Z"
     },
     {
       "id": "d08e77e6d7627ad2dedc",
@@ -2855,7 +2855,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-06T12:00:00.000Z",
       "url": "https://openai.com/index/jump-trading",
-      "collectedAt": "2026-12-06T11:24:01.462Z"
+      "collectedAt": "2026-12-07T12:41:06.132Z"
     },
     {
       "id": "f468f3b992b29140bb8c",
@@ -2872,7 +2872,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-06T12:00:00.000Z",
       "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
-      "collectedAt": "2026-12-06T11:24:01.462Z"
+      "collectedAt": "2026-12-07T12:41:06.132Z"
     },
     {
       "id": "bdb33ded96b07020b0fa",
@@ -2889,7 +2889,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-06T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.258Z"
+      "collectedAt": "2026-12-07T12:41:06.850Z"
     },
     {
       "id": "aa83e0567f81baa77a53",
@@ -2906,7 +2906,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-05T10:00:00.000Z",
       "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
-      "collectedAt": "2026-12-06T11:24:01.463Z"
+      "collectedAt": "2026-12-07T12:41:06.132Z"
     },
     {
       "id": "59441074197a9d52b588",
@@ -2923,7 +2923,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-05T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.258Z"
+      "collectedAt": "2026-12-07T12:41:06.850Z"
     },
     {
       "id": "384626120891883ee8e2",
@@ -2940,7 +2940,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-02T16:15:00.000Z",
       "url": "https://openai.com/index/practical-guide-building-gpt-6",
-      "collectedAt": "2026-12-06T11:24:01.463Z"
+      "collectedAt": "2026-12-07T12:41:06.132Z"
     },
     {
       "id": "b4075fea819f5adf3283",
@@ -2957,7 +2957,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-02T00:00:00.000Z",
       "url": "https://openai.com/index/chatham-financial",
-      "collectedAt": "2026-12-06T11:24:01.463Z"
+      "collectedAt": "2026-12-07T12:41:06.132Z"
     },
     {
       "id": "f1ee3e7d0793c6d93b3a",
@@ -2974,7 +2974,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-01T16:00:00.000Z",
       "url": "https://openai.com/index/albertsons-reimagining-retail",
-      "collectedAt": "2026-12-06T11:24:01.463Z"
+      "collectedAt": "2026-12-07T12:41:06.132Z"
     },
     {
       "id": "13ae9b523ea82b817626",
@@ -2991,7 +2991,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-01T00:00:00.000Z",
       "url": "https://openai.com/index/the-den-family-social",
-      "collectedAt": "2026-12-06T11:24:01.463Z"
+      "collectedAt": "2026-12-07T12:41:06.132Z"
     },
     {
       "id": "7a981bb6a8fec202e200",
@@ -3008,7 +3008,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-01T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.258Z"
+      "collectedAt": "2026-12-07T12:41:06.850Z"
     },
     {
       "id": "29505882ef55b3b17452",
@@ -3025,7 +3025,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-30T20:01:45.000Z",
       "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
-      "collectedAt": "2026-12-06T11:24:03.483Z"
+      "collectedAt": "2026-12-07T12:41:08.059Z"
     },
     {
       "id": "7b79633fb1d94ee1fafd",
@@ -3042,7 +3042,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-30T10:30:00.000Z",
       "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
-      "collectedAt": "2026-12-06T11:24:01.464Z"
+      "collectedAt": "2026-12-07T12:41:06.133Z"
     },
     {
       "id": "7a44f16e721d71f3a40a",
@@ -3059,7 +3059,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-30T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.258Z"
+      "collectedAt": "2026-12-07T12:41:06.850Z"
     },
     {
       "id": "14a93593dd29d9cce2e2",
@@ -3076,7 +3076,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-30T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-06T11:24:02.632Z"
+      "collectedAt": "2026-12-07T12:41:07.132Z"
     },
     {
       "id": "dec3c56087ecf835f793",
@@ -3093,7 +3093,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-29T17:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-1-sol",
-      "collectedAt": "2026-12-06T11:24:01.464Z"
+      "collectedAt": "2026-12-07T12:41:06.133Z"
     },
     {
       "id": "b1be4275e9b1957a480b",
@@ -3110,7 +3110,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-29T10:00:00.000Z",
       "url": "https://openai.com/index/devday-2026-recap",
-      "collectedAt": "2026-12-06T11:24:01.464Z"
+      "collectedAt": "2026-12-07T12:41:06.133Z"
     },
     {
       "id": "8aba59a84f4991b7e02f",
@@ -3127,7 +3127,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-29T00:00:00.000Z",
       "url": "https://openai.com/index/introducing-dots",
-      "collectedAt": "2026-12-06T11:24:01.464Z"
+      "collectedAt": "2026-12-07T12:41:06.133Z"
     },
     {
       "id": "3d0c36ffbad6ec0487a6",
@@ -3144,7 +3144,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-28T00:00:00.000Z",
       "url": "https://openai.com/form/codex-originals",
-      "collectedAt": "2026-12-06T11:24:01.464Z"
+      "collectedAt": "2026-12-07T12:41:06.133Z"
     },
     {
       "id": "fb33ffedd2ef1f33358e",
@@ -3161,7 +3161,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-28T00:00:00.000Z",
       "url": "https://openai.com/index/basis-tax-workbook-with-astra",
-      "collectedAt": "2026-12-06T11:24:01.465Z"
+      "collectedAt": "2026-12-07T12:41:06.133Z"
     },
     {
       "id": "fc6af36a46b4e2940d27",
@@ -3178,7 +3178,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-28T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.259Z"
+      "collectedAt": "2026-12-07T12:41:06.850Z"
     },
     {
       "id": "958634143951a5262875",
@@ -3195,7 +3195,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-25T19:00:00.000Z",
       "url": "https://openai.com/index/proaction",
-      "collectedAt": "2026-12-06T11:24:01.465Z"
+      "collectedAt": "2026-12-07T12:41:06.133Z"
     },
     {
       "id": "908b229b34ef0eca1c2c",
@@ -3212,7 +3212,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-25T07:00:00.000Z",
       "url": "https://openai.com/index/lowes",
-      "collectedAt": "2026-12-06T11:24:01.465Z"
+      "collectedAt": "2026-12-07T12:41:06.133Z"
     },
     {
       "id": "5e679411e8795fb41661",
@@ -3229,7 +3229,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-25T00:00:00.000Z",
       "url": "https://openai.com/index/wayfair",
-      "collectedAt": "2026-12-06T11:24:01.465Z"
+      "collectedAt": "2026-12-07T12:41:06.134Z"
     },
     {
       "id": "20a747dfc11440658478",
@@ -3246,7 +3246,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-24T16:20:39.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
-      "collectedAt": "2026-12-06T11:24:03.483Z"
+      "collectedAt": "2026-12-07T12:41:08.059Z"
     },
     {
       "id": "656525516449cb970c4b",
@@ -3263,7 +3263,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-24T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.259Z"
+      "collectedAt": "2026-12-07T12:41:06.851Z"
     },
     {
       "id": "195c546c2f499ad7a563",
@@ -3280,7 +3280,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T15:25:14.000Z",
       "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
-      "collectedAt": "2026-12-06T11:24:03.483Z"
+      "collectedAt": "2026-12-07T12:41:08.059Z"
     },
     {
       "id": "d84366078f8a35d69fd8",
@@ -3297,7 +3297,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T12:00:00.000Z",
       "url": "https://openai.com/index/ringg",
-      "collectedAt": "2026-12-06T11:24:01.466Z"
+      "collectedAt": "2026-12-07T12:41:06.134Z"
     },
     {
       "id": "d19836357705e0f3bb0f",
@@ -3314,7 +3314,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T12:00:00.000Z",
       "url": "https://openai.com/index/harvey-from-context-to-confidence-with-astra",
-      "collectedAt": "2026-12-06T11:24:01.466Z"
+      "collectedAt": "2026-12-07T12:41:06.134Z"
     },
     {
       "id": "98d49239d16302a79008",
@@ -3331,7 +3331,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T12:00:00.000Z",
       "url": "https://openai.com/index/invideo-builds-with-gpt-6-astra",
-      "collectedAt": "2026-12-06T11:24:01.466Z"
+      "collectedAt": "2026-12-07T12:41:06.134Z"
     },
     {
       "id": "c7ba4d1eb147cdd66b38",
@@ -3348,7 +3348,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T02:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
-      "collectedAt": "2026-12-06T11:24:01.466Z"
+      "collectedAt": "2026-12-07T12:41:06.134Z"
     },
     {
       "id": "b6ef8483976563d9823c",
@@ -3365,7 +3365,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T01:00:00.000Z",
       "url": "https://openai.com/index/airbnb-gpt-6-astra",
-      "collectedAt": "2026-12-06T11:24:01.466Z"
+      "collectedAt": "2026-12-07T12:41:06.134Z"
     },
     {
       "id": "cf8033ba83eec6a8c148",
@@ -3382,7 +3382,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.259Z"
+      "collectedAt": "2026-12-07T12:41:06.851Z"
     },
     {
       "id": "0e12b4f460d98cac8731",
@@ -3399,7 +3399,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-22T21:00:00.000Z",
       "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
-      "collectedAt": "2026-12-06T11:24:01.467Z"
+      "collectedAt": "2026-12-07T12:41:06.134Z"
     },
     {
       "id": "0299d0ca3df23eb91bfb",
@@ -3416,7 +3416,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-22T18:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
-      "collectedAt": "2026-12-06T11:24:01.467Z"
+      "collectedAt": "2026-12-07T12:41:06.134Z"
     },
     {
       "id": "4e2d2a2c5ea855512c7e",
@@ -3433,7 +3433,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-22T12:00:00.000Z",
       "url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
-      "collectedAt": "2026-12-06T11:24:01.467Z"
+      "collectedAt": "2026-12-07T12:41:06.135Z"
     },
     {
       "id": "25f4610d8559fb3e7ae8",
@@ -3450,7 +3450,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-22T00:00:00.000Z",
       "url": "https://openai.com/index/priorities-principles-third-party-assessments",
-      "collectedAt": "2026-12-06T11:24:01.467Z"
+      "collectedAt": "2026-12-07T12:41:06.135Z"
     },
     {
       "id": "4e5cbe8e0247f025a726",
@@ -3467,7 +3467,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-22T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.260Z"
+      "collectedAt": "2026-12-07T12:41:06.851Z"
     },
     {
       "id": "9b5d95c2825df000aa2b",
@@ -3484,7 +3484,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-21T12:00:00.000Z",
       "url": "https://openai.com/index/higgsfield-from-prompt-to-production-with-astra",
-      "collectedAt": "2026-12-06T11:24:01.467Z"
+      "collectedAt": "2026-12-07T12:41:06.135Z"
     },
     {
       "id": "132e637062c60e5185cf",
@@ -3501,7 +3501,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-21T00:00:00.000Z",
       "url": "https://openai.com/index/v7",
-      "collectedAt": "2026-12-06T11:24:01.468Z"
+      "collectedAt": "2026-12-07T12:41:06.135Z"
     },
     {
       "id": "cf45b7445432b183ccd7",
@@ -3518,7 +3518,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-18T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.260Z"
+      "collectedAt": "2026-12-07T12:41:06.851Z"
     },
     {
       "id": "99698296f3d481cb3012",
@@ -3535,7 +3535,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-17T12:00:00.000Z",
       "url": "https://openai.com/index/cooley-gopublic",
-      "collectedAt": "2026-12-06T11:24:01.468Z"
+      "collectedAt": "2026-12-07T12:41:06.135Z"
     },
     {
       "id": "3db286bcd9ddd5e690c5",
@@ -3552,7 +3552,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-16T17:00:00.000Z",
       "url": "https://openai.com/index/model-misalignment-reporting-framework",
-      "collectedAt": "2026-12-06T11:24:01.470Z"
+      "collectedAt": "2026-12-07T12:41:06.136Z"
     },
     {
       "id": "11eaf0d915ce57f2e5dc",
@@ -3569,7 +3569,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-16T16:00:00.000Z",
       "url": "https://openai.com/index/helping-older-adults-use-ai-in-everyday-life",
-      "collectedAt": "2026-12-06T11:24:01.469Z"
+      "collectedAt": "2026-12-07T12:41:06.136Z"
     },
     {
       "id": "b458adf1e7325b78ff00",
@@ -3586,7 +3586,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-16T13:00:00.000Z",
       "url": "https://openai.com/index/reimagining-advertising-with-ai",
-      "collectedAt": "2026-12-06T11:24:01.469Z"
+      "collectedAt": "2026-12-07T12:41:06.136Z"
     },
     {
       "id": "2dbb90206bf7febc30df",
@@ -3603,7 +3603,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-16T12:00:00.000Z",
       "url": "https://openai.com/index/hex-gpt-6-astra",
-      "collectedAt": "2026-12-06T11:24:01.469Z"
+      "collectedAt": "2026-12-07T12:41:06.136Z"
     },
     {
       "id": "d7974b87b16b68185695",
@@ -3620,7 +3620,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-16T12:00:00.000Z",
       "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
-      "collectedAt": "2026-12-06T11:24:01.470Z"
+      "collectedAt": "2026-12-07T12:41:06.136Z"
     },
     {
       "id": "6027ab1cfd832c602065",
@@ -3637,7 +3637,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-15T17:05:57.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking/",
-      "collectedAt": "2026-12-06T11:24:03.483Z"
+      "collectedAt": "2026-12-07T12:41:08.059Z"
     },
     {
       "id": "7b83739b7d5f1c944f9f",
@@ -3654,7 +3654,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-14T12:00:00.000Z",
       "url": "https://openai.com/index/fyxer",
-      "collectedAt": "2026-12-06T11:24:01.470Z"
+      "collectedAt": "2026-12-07T12:41:06.136Z"
     },
     {
       "id": "a4651d8dabcdcb00db87",
@@ -3671,7 +3671,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-14T00:00:00.000Z",
       "url": "https://openai.com/index/perplexity-improving-accuracy-with-astra",
-      "collectedAt": "2026-12-06T11:24:01.471Z"
+      "collectedAt": "2026-12-07T12:41:06.137Z"
     },
     {
       "id": "e63da132a40e17f8c5e1",
@@ -3688,7 +3688,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-14T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.260Z"
+      "collectedAt": "2026-12-07T12:41:06.851Z"
     },
     {
       "id": "8441c5c7713114dab2dd",
@@ -3705,7 +3705,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-11T16:00:00.000Z",
       "url": "https://openai.com/index/cognition-devin-testing-with-astra",
-      "collectedAt": "2026-12-06T11:24:01.471Z"
+      "collectedAt": "2026-12-07T12:41:06.137Z"
     },
     {
       "id": "a97d00819fdcee1d0af9",
@@ -3722,7 +3722,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-11T10:00:00.000Z",
       "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
-      "collectedAt": "2026-12-06T11:24:01.471Z"
+      "collectedAt": "2026-12-07T12:41:06.137Z"
     },
     {
       "id": "16d6fc5541d885cd91c8",
@@ -3739,7 +3739,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-10T16:00:00.000Z",
       "url": "https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials",
-      "collectedAt": "2026-12-06T11:24:01.471Z"
+      "collectedAt": "2026-12-07T12:41:06.137Z"
     },
     {
       "id": "85f5620286a75dba1ad3",
@@ -3756,7 +3756,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-10T15:00:00.000Z",
       "url": "https://openai.com/index/put-data-to-work",
-      "collectedAt": "2026-12-06T11:24:01.472Z"
+      "collectedAt": "2026-12-07T12:41:06.138Z"
     },
     {
       "id": "f2800aae894b09e0bcf0",
@@ -3773,7 +3773,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-10T07:00:00.000Z",
       "url": "https://openai.com/index/introducing-chatgpt-financial-services",
-      "collectedAt": "2026-12-06T11:24:01.472Z"
+      "collectedAt": "2026-12-07T12:41:06.138Z"
     },
     {
       "id": "6ca2d4bb7baad47f3b1e",
@@ -3790,7 +3790,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-10T00:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api",
-      "collectedAt": "2026-12-06T11:24:01.472Z"
+      "collectedAt": "2026-12-07T12:41:06.138Z"
     },
     {
       "id": "02a514a4d6eb4e449b95",
@@ -3807,7 +3807,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-10T00:00:00.000Z",
       "url": "https://openai.com/index/introducing-the-agents-api",
-      "collectedAt": "2026-12-06T11:24:01.472Z"
+      "collectedAt": "2026-12-07T12:41:06.138Z"
     },
     {
       "id": "278864a90b7195a8f9eb",
@@ -3824,7 +3824,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-10T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.260Z"
+      "collectedAt": "2026-12-07T12:41:06.858Z"
     },
     {
       "id": "2f6a11a19101188b8eed",
@@ -3841,7 +3841,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-10T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-06T11:24:02.633Z"
+      "collectedAt": "2026-12-07T12:41:07.133Z"
     },
     {
       "id": "98d7349379f3f9e1561b",
@@ -3858,7 +3858,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-09-10T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-06T11:24:05.444Z"
+      "collectedAt": "2026-12-07T12:41:08.909Z"
     },
     {
       "id": "45aecbb9328300ba4629",
@@ -3875,7 +3875,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-09T11:00:00.000Z",
       "url": "https://openai.com/index/gpt-6-astra-next-generation-work",
-      "collectedAt": "2026-12-06T11:24:01.472Z"
+      "collectedAt": "2026-12-07T12:41:06.138Z"
     },
     {
       "id": "225c9acc339c587b1fac",
@@ -3892,7 +3892,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-09T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-06T11:24:02.267Z"
+      "collectedAt": "2026-12-07T12:41:06.858Z"
     },
     {
       "id": "d336adb530d2e7f0e222",
@@ -3909,58 +3909,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-08T17:00:00.000Z",
       "url": "https://openai.com/index/codex-quantum-computing-experiments",
-      "collectedAt": "2026-12-06T11:24:01.473Z"
-    },
-    {
-      "id": "48b0669cc37302b20aee",
-      "sourceId": "openai-news",
-      "company": "OpenAI",
-      "product": "GPT",
-      "kind": "news",
-      "title": "Introducing ChatGPT Images 2.5",
-      "summary": "ChatGPT Images 2.5 helps turn your ideas, sketches, and reference photos into more personalized, polished images that better reflect your ideas.",
-      "content": "Every week, people create more than 3 billion images across ChatGPT Images and the GPT‑Image models in the API. Today, we’re expanding what you can create with ChatGPT Images 2.5—our new state-of-the-art image model that brings sharper details, more precise editing, and faster generation to your creative workflows.\n\nImages 2.5 produces more natural lighting and richer textures, is better at preserving the subjects in your reference photos, and follows editing instructions more reliably across multiple turns. We’ve also reduced image generation latency by up to 50% compared with Images 2.0, so you can generate images and refine your concepts more quickly.\n\nIn ChatGPT, we’re introducing product features that give you more control over the creative process. [Sketch⁠(opens in a new window)](http://chatgpt.com/sketch?openaicom-did=b1de8b93-f89b-4ff2-b3ef-399294d650fa&openaicom_referred=true) is a new feature that lets you draw directly in ChatGPT as a reference for your final image. Templates make it easier to start creating across some of the most popular image formats, like flyers and product photos. You can also now place comments directly on images for more focused editing, and you can share prompts you’ve used to let others try your ideas with their own photos and details.\n\nImages 2.5 is available to all ChatGPT, ChatGPT Work, and Codex users across desktop, mobile, and web.\n\nFor developers, we’re introducing two new models in the API. GPT‑Image‑2.5 Flare brings the same improvements in quality, editing, and speed, and GPT‑Image‑2.5 Sunburst offers an extra level of precision for detailed creative work with longer generation times.\n\n## Image fidelity as you create\n\nThe most meaningful images feel grounded in the real-life people, places, and memories they’re based on. Images 2.5 is better at working from reference photos to transform familiar subjects across new settings, visual styles, and compositions. Image subjects look more recognizable, lighting and textures feel more natural, and distinctive features are more likely to carry through.\n\nFor teams building with the API, this same fidelity makes reference-led workflows more reliable, so variations can stay anchored to the original source.\n\n## Precision editing\n\nWe’ve made it easier for you to make focused edits, so you end up with final images that are more aligned with what you actually had in mind. Images 2.5 is better at editing only what you’ve asked for, while keeping the rest of the details the same—even with more complex subjects and backgrounds.\n\nFor developers using the Images API, this gives users the ability to update a single element—such as a product, background, or piece of copy—while preserving the subject, composition, and brand treatment around it.\n\nThe following videos are made up of multiple images, highlighting the model’s improved ability to follow precise editing instructions.\n\n## Multi-turn editing consistency\n\nDuring longer ChatGPT conversations, Images 2.5 follows specific editing instructions more reliably across multiple edits. Earlier changes are more likely to stay consistent, and each new edit builds on the work you’ve already done without degrading image quality over time.\n\nThat consistency also matters in production workflows, where developers need to make targeted changes without rebuilding the entire asset.\n\nThe following videos are made up of multiple images, highlighting the model’s improved ability to maintain image quality over multiple turns.\n\n## Intelligence and style improvements\n\nImages 2.5 is better at understanding complex visual instructions and translating them into coherent results. Images that include real-world information have more accurate content, and the model can handle more complex layouts including transparent backgrounds. It’s also better at reflecting visual styles, so your images are more aligned with your artistic vision.\n\nFor developers and businesses, this makes complex creative briefs more dependable. The model is more likely to retain the requested visual direction, composition, and individual details, instead of drifting as instructions become more specific. That matters when generating a series of on-brand creative assets, UI concepts that preserve a given hierarchy, or presentation visuals that fit a defined structure.\n\n## Use Sketch to draw your idea to life\n\nSometimes the clearest way to explain an idea is by drawing it.\n\nWe’re introducing Sketch, a new feature which lets you draw right in ChatGPT and use it as a visual guide. Now you can quickly sketch the layout of a room, the contour of an outfit you’re concepting, or just a funny doodle, and ChatGPT will turn your rough art into a complete image. Add a description of the style and any other details you want to make sure it reflects your vision.\n\nYou don’t need to be a professional artist—this is just another way to get your final image closer to what you have in mind. To [try it yourself⁠(opens in a new window)](http://chatgpt.com/sketch?openaicom-did=b1de8b93-f89b-4ff2-b3ef-399294d650fa&openaicom_referred=true), just type “@Sketch” in ChatGPT.\n\n## Structure your prompts for better results\n\nAt times you may have a clear idea of what you want to make—you just need some help getting started.\n\nWe’re introducing templates for some of the most popular creative formats. Instead of starting with a blank canvas, you can choose a template like “Poster” or “Merch” and add details like information to convey, design elements, or styles to personalize your results.\n\n## Pass your best ideas along\n\nOften you end up with an image that’s too good not to share.\n\nNow when you share an image, you can also choose to include the prompt that got you there. Someone else can then run with the same idea, bringing in their own images and details to make a version that feels like their own.\n\n![Image 1: A smiling man with curly hair wears a teal, navy, and pink windbreaker and a gold chain in an ’80s-style portrait with neon lights and a boombox.](https://images.ctfassets.net/kftzwdyauwt9/1oUEzmNEwhlktfQMqWLwTO/cde41dc57991caa0d6b22b35b2d8c70c/80s-headshot.png?w=3840&q=90&fm=webp)\n\n## Images 2.5 in the API\n\nDevelopers are building image generation workflows into products used by creative, marketing, retail, and media teams every day with the Images API.\n\nWe’re releasing two new image models in the API:\n\n**GPT‑Image‑2.5 Flare** brings the same improvements in quality, editing, and speed to the API and is the default choice for most applications, delivering higher-quality images than GPT‑Image‑2 at 50% lower latency. It’s well suited to everything from creator and social content to product experiences, visual search, rapid image prototyping, and high-volume generation.\n\n**GPT‑Image‑2.5 Sunburst** is built for premium visual workflows that benefit from tighter control across edits. Use it for creative and editing workflows like production-ready campaign creative or polished product imagery.\n\nHere’s what early customers have to say about the new models:\n\n1 of 4\n\n## Our commitment to safety\n\nWe’re building image generation to be useful, creative, and safe. ChatGPT Images 2.5 builds on our existing safeguards, with checks on prompts and images to help prevent harmful outputs. We continue to use C2PA metadata and invisible watermarking to help identify images made with our tools. You can read more about our evaluations and approach in the [system card⁠(opens in a new window)](https://deploymentsafety.openai.com/chatgpt-images-2-5).\n\n## Pricing and availability\n\nImages 2.5 is rolling out today to ChatGPT, ChatGPT Work, and Codex users across all tiers on desktop, mobile, and web.",
-      "contentZh": "",
-      "titleZh": "",
-      "summaryZh": "",
-      "translationStatus": "pending",
-      "publishedAt": "2026-09-08T11:30:00.000Z",
-      "url": "https://openai.com/index/introducing-chatgpt-images-2-5",
-      "collectedAt": "2026-12-06T11:24:01.473Z"
-    },
-    {
-      "id": "9b8a0aa3eea1f601cab9",
-      "sourceId": "openai-news",
-      "company": "OpenAI",
-      "product": "GPT",
-      "kind": "news",
-      "title": "On the Navier–Stokes Millennium Prize Problem",
-      "summary": "We’re sharing an AI-generated solution to the Navier–Stokes Millennium Prize Problem, including a writeup and a formal proof in Lean.",
-      "content": "We’re sharing a solution to the Navier–Stokes existence and smoothness problem, one of the Millennium Prize Problems. This proof, produced by an internal OpenAI system, shows that the dynamics of the Navier-Stokes equations for fluid motion can develop a singularity in finite time. We’re sharing both a writeup of the proof and a formalization in Lean.\n\nThe [Millennium Prize Problems⁠(opens in a new window)](https://www.claymath.org/millennium-problems/) represent some of the deepest questions at the frontier of mathematics. The question of whether smooth three-dimensional fluid motion can break down has remained unresolved for roughly 90 years.\n\nA major goal of our work is to empower scientists to advance research and technology that benefits all of humanity. To solve the Navier–Stokes problem, we used an internal model that is significantly more capable than GPT‑6 Astra. We believe it is important to inform the world about the pace of AI progress and what to expect from upcoming models.\n\n## The problem\n\nThe Navier–Stokes equations use Newton’s second law of motion (“F=ma”) to describe how fluids move. Importantly, they treat a fluid as a continuous medium rather than tracking individual molecules. These equations are used for aircraft design, weather forecasting, and the study of blood flow.\n\nA fundamental open question for these dynamical equations has been whether the continuum approximation of the fluid can break down. Specifically, can the Navier–Stokes equations for a three-dimensional incompressible fluid with constant density develop a “singularity,” even when the motion starts smoothly? Here, a singularity means the dynamics lead to speeds in the fluid growing without bound within a finite amount of time. The development of a singularity would have to happen despite the presence of viscosity, which tends to smooth out motion. Because a real fluid cannot move infinitely fast, this would mark a breakdown in how the equations model the fluid. To continue modeling the system, one would then need to track the behaviour of each particle individually.\n\nThe equations date to the nineteenth-century work of Claude-Louis Navier and George Gabriel Stokes. In 1934, Jean Leray proved that solutions exist in a generalized sense, but whether they always remain smooth became a central unanswered question. In 2000, the Clay Mathematics Institute named the Navier–Stokes existence and smoothness problem one of seven Millennium Prize Problems.\n\n## The result\n\nOur system produced an analytical proof and a Lean formalization that an initially smooth fluid at rest can develop a singularity in a finite time. The fluid has a smooth force applied to it, and its energy remains finite through the entire dynamics, from rest to the formation of the singularity. This resolves the Navier–Stokes Millennium Prize problem by establishing statement “C” (and also “D”) in the [official Millennium Prize formulation⁠(opens in a new window)](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf).\n\nThe solution is a vortex, a spinning swirl of fluid, that spirals inward and gets increasingly elongated, like spaghetti. This central region shrinks while it speeds up in such a way that its energy still stays finite, as required by the laws of physics. The technical challenge is for the equations to develop the breakdown through the motion of the fluid itself, rather than, for example, us putting in an infinite force by hand. More mathematically, the terms in the Navier–Stokes equations that describe the motion—acceleration, pressure gradients, momentum transfer, viscosity—must both become _big_ yet _cancel_ in a precise way. This detailed balance leaves a smooth external force even as the velocity of the fluid grows without bound.\n\n_A snapshot of local incompressible motion. Orange marks faster angular rotation; teal marks slower rotation. Circulating speed also depends on radius. The trajectories show inward spiraling and axial stretching._\n\n## How we found the proof\n\nSince August 28 we have been training a new internal model that has exhibited unprecedented performance in our benchmarks, including mathematics. This model’s training is ongoing and its performance continues to improve.\n\nOn Tuesday, September 1, we heard rumors that two Millennium Prize problems had been resolved. Inspired by these rumors and by the step change in performance of our internal model, we launched an effort to evaluate it on all open Millennium Prize problems and a few other high-impact problems.\n\nWe used a system of coordinating agents powered by our internal model. The agents had access to tools such as the ability to read from a cached version of the internet and the ability to run code. Agents were subdivided into groups with the ability to communicate within the group. The groups varied in size, and the group that produced the Navier–Stokes resolution involved on the order of 10,000 concurrent agents. At all times we maintained the same strict safeguards that we apply to all our frontier model evaluations, including monitoring and isolation.\n\nFor each problem, we prompted different groups of agents with different variants of the problem statement, covering all variants of the problem. For the Navier–Stokes problem, we suggested versions “A” and “B” (particular forms of the Navier–Stokes problem which would result in a proof) and versions “C” and “D” (which would result in a disproof) to separate groups of agents.\n\nIn addition to the full Millennium Prize problems, we asked our multiagent system to try a set of “easier” problems. One of these problems was a similar blowup question for the limit of the Navier–Stokes problem with the viscosity term removed. This is known as the regularity problem for the Euler equations, and our agents surprised us by resolving this question. The specific variant of the question that they resolved was the _unforced_ version, where no external force is applied to the fluid. Nearly 100 agents worked together for approximately 50 hours to produce our Euler regularity disproof.[1](https://openai.com/index/navier-stokes-solution#citation-bottom-1)\n\nOnce we saw the Euler solution, we thought that Navier–Stokes was the most promising problem to work on. Thus, we decided to devote our resources to Navier–Stokes. To do so, we shifted agents away from the other Millennium Problems and prompted these agents with the Euler resolution. When a further trained version of our internal model became available over the course of the effort, we updated our agents to that model.\n\nWe encouraged different groups of agents to explore a diversity of approaches. After some time, we cross-pollinated the agent groups by using Codex to consolidate the most useful insights from each agent group. These follow-up prompts drew on the agents’ own intermediate results. The group that found the solution to Navier–Stokes was guided in such a way.\n\nThe agents arrived at their resolution on Saturday, September 5, about 88 hours after the first agents were launched. Lean formalization and verification took an additional 17 hours via GPT‑6 Astra.\n\nAcross all attempted problems, the agents sent 4.9 million messages and used about 300 billion output tokens. In the process of resolving the Navier–Stokes problem, the agents sent 2.7 million messages and used approximately 130 billion output tokens.\n\n## Concurrent work\n\nOur effort began on September 1st after hearing a rumor which we later realized was related to Levent Alpöge, an Anthropic employee, and Tristan Buckmaster, a math professor at NYU. After the completion of our full project and Lean verification (on September 6th), believing from the rumor they also had a solution of Navier–Stokes, we reached out to them to offer a concurrent release of our result and to recognize their priority in a joint announcement. At that point we found out that they had a resolution of the forced Euler problem. In these discussions we offered them visibility into all of the prompts we used and later to see the proof. We recognize the priority of their work on forced Euler and congratulate them on their remarkable mathematical achievement.\n\nWe (the researchers and the agents) did not see any of their work through any means until they released it publicly — in particular, no specific user data was accessed in order to solve this problem. While unlikely, we cannot rule out that de-identified data derived from their usage of our products helped [improve our models⁠](https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/). However, our proofs differ significantly and even the precise results proved are different in the Euler case (forced vs unforced).\n\n## Progress and responsibility\n\nOur goal in releasing this result is to report on the substantial progress of our AI models. We do not intend to claim the Millennium Prize for this result.\n\nThis milestone represents substantial work by mathematicians and AI researchers. However, this is not a culmination, but rather a snapshot in time, of progress on AI development.\n\n[We believe we are now in the next period of AI progress⁠](https://openai.com/index/research-acceleration-view-inside-openai/), and today’s results provide further evidence of this. We are focusing on understanding this model, and using what we learn to help us guide and pace how we pursue further advances in capability. One of our [key goals⁠](https://openai.com/index/built-to-benefit-everyone-our-plan/) is to build AI systems which are steerable, accountable, and connected to people, which may require more deliberate choices about the pace of progress, as we continue our mission to ensure AGI benefits all of humanity.",
-      "contentZh": "",
-      "titleZh": "",
-      "summaryZh": "",
-      "translationStatus": "pending",
-      "publishedAt": "2026-09-08T10:00:00.000Z",
-      "url": "https://openai.com/index/navier-stokes-solution",
-      "collectedAt": "2026-12-06T11:24:01.473Z"
-    },
-    {
-      "id": "fc10a2c83b0e44fbdbfa",
-      "sourceId": "openai-news",
-      "company": "OpenAI",
-      "product": "GPT",
-      "kind": "news",
-      "title": "1Password increases engineering productivity 21% with Codex",
-      "summary": "Engineers at 1Password use Codex to rapidly build new features and internal tools, reaching production-readiness while maintaining rigorous security policies.",
-      "content": "1Password has integrated Codex across the software delivery lifecycle to compress the time between planning and production, allowing it to build new features at a rapid pace. The 1Password team has cut median pull request cycle time by nearly 11% and improved engineering productivity by almost 21% for its core user cohort.\n\nBased on engineering's results, 1Password's leadership team is expanding access to Codex to other functions, enabling teams such as finance and marketing to build their own tools and features. Throughout, 1Password maintained its rigorous security standards, ensuring there's no tradeoff between increasing its speed and protecting its data.\n\n> “What’s been really eye-opening for a lot of our engineers is shortening the lifecycle between planning and being able to see a feature in production.”\n\n—Nancy Wang, CTO, 1Password\n\n## One-shotting new features with Codex\n\n1Password is using Codex to move ideas from planning to implementation faster, helping engineers turn well-defined user stories into working features.\n\n“Previously, you would go into a project, think about how to break it down into different sprints, and assign different sprints to engineering scrum teams,” explains Nancy Wang, CTO at 1Password. “With Codex, you can actually one-shot, going from an idea to a prototype to a feature that works fully in production.”\n\n“For our workflow, Codex made it faster and easier to one-shot features by giving it a user story and instructions about what we want the user to experience, reducing the iteration required before engineering review,” Wang says.\n\nThis work has resulted in numerous new features, both internal tools and customer-facing products. One example is Knox, a fully agentic frontend design system that helps teams at 1Password build new interfaces. Other examples include an internal AI site reliability engineering (SRE) agent and an AI spend management tool.\n\n1Password gives Codex room to work autonomously inside clearly defined engineering and security boundaries. “Codex will actually break the requested feature down into functional specs and build a near-final prototype that then we can hand to our systems engineers to build into our backend,” Wang says. This approach reduced handoff time and improved engineering productivity. Engineers are writing code faster and spending less time on the handoffs between planning, implementation, and review.\n\n## Codex across the software delivery lifecycle\n\nCodex touches every step from planning to production:\n\n*   Planning and technical design: Turns requests into specs, dependency checks, and work items.\n*   Implementation across stacks: Helps engineers navigate unfamiliar Rust and TypeScript code via CLI; parallel worktrees run tasks simultaneously.\n*   Pull request review: Reviews changes before a human, flags logic issues and missing context.\n*   Testing and release readiness: Runs acceptance criteria and automated tests in parallel with other work.\n*   Security and access: Ties into 1Password's internal AppSec harness; secret references keep plaintext credentials out of model context.\n*   Production investigation: Pulls evidence across incident management, telemetry, source control, paging, and feature flags.\n\n## Results at a glance\n\n![Image 1: 1Password modeled annual engineering capacity value with Codex: $783,750. Model assumptions are provided in the caption.](https://images.ctfassets.net/kftzwdyauwt9/1Yw8uIdULnssM69f1VakL3/5c50a23cd7bb8e5325c5138ec2d1595b/1password-results-requested.png?w=3840&q=90&fm=webp)\n\nModeled annual engineering capacity value: $783,750, based on 50 consistently active Codex developers, a $250,000 fully loaded annual cost per developer, 20.9% measured productivity improvement, 40% directional Codex attribution, and 75% realization of productive capacity.\n\nAs 1Password integrated Codex across its software development lifecycle, engineering teams recorded a 20.9% productivity improvement and a 10.9% reduction in median pull request cycle time. An engineer contributing outside their usual stack cut a typical three-day merge down to one day, and a team facing a fixed beta launch date completed four release-critical tickets instead of the roughly two they would normally expect.\n\nFor a defect spanning more than 10 microservices, investigation time fell from about two hours to 5–20 minutes. For a modeled cohort of 50 Codex users, 1Password estimates approximately $784,000 in annual engineering capacity and a 553% ROI, with capacity reinvested in product development and internal innovation. At 100 consistent users, the modeled annual capacity value could reach approximately $3.1 million, assuming Codex accounts for a larger share of the measured productivity improvement.\n\n> “If we can actually speed up that feedback loop between customer feedback and making quick changes in our UI, that’s going to really unlock a lot of things for the business.”\n\n—Nancy Wang, CTO, 1Password\n\n## Maintaining security as the speed of development rises\n\n1Password is also rolling out OpenAI tools to finance, marketing, and other teams, where the chat interface has become second nature.\n\nFor 1Password, its security model is a design requirement for adoption, not a control to add after usage expands. “We have a very stringent security posture in terms of how we build products,” Wang says. Any product that touches credentials or secrets, for example, needs to adhere to a zero-knowledge architecture designed so that only the customer can decrypt and access their sensitive data.\n\n1Password implements that principle by keeping secret references, rather than credentials, in repositories. When Codex calls an approved internal tool, 1Password resolves and injects the credential at the point of action, so the plaintext value never enters the model context.\n\nTo further strengthen security, 1Password engineers have also taken the company's security policies and “baked that into reusable AppSec skills,” allowing the company's standards to travel with the development workflow, Wang explains. “That's been a game changer.”\n\n## What's next\n\nWang and the 1Password team see software production becoming more accessible in the near future through “democratized building”: more roles can build software. If the first wave was about engineers becoming AI-assisted builders, Wang says, “We're now squarely in the second wave. Everyone in product, design, research, and development is becoming builders. PMs are starting to ship products, and designers are starting to ship front-end code.”\n\nWang predicts this trend spreading across every role. “I think the last mile is actually getting everybody in a company to build,” she says. “That's what we're going to see over the next 12 months, folks who are traditionally not writing code or who don't think of themselves as builders becoming so comfortable with AI tools that they can ship code confidently.”",
-      "contentZh": "",
-      "titleZh": "",
-      "summaryZh": "",
-      "translationStatus": "pending",
-      "publishedAt": "2026-09-08T00:00:00.000Z",
-      "url": "https://openai.com/index/1password",
-      "collectedAt": "2026-12-06T11:24:01.473Z"
+      "collectedAt": "2026-12-07T12:41:06.139Z"
     },
     {
       "id": "fb3550ee043ce3089dfb",
@@ -3977,7 +3926,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-08-21T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-06T11:24:05.444Z"
+      "collectedAt": "2026-12-07T12:41:08.910Z"
     },
     {
       "id": "68c4c83c983d7ad01b30",
@@ -3994,7 +3943,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-08-13T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-06T11:24:05.445Z"
+      "collectedAt": "2026-12-07T12:41:08.910Z"
     },
     {
       "id": "af15e83e5c304730063b",
@@ -4011,7 +3960,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-07-31T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-06T11:24:05.445Z"
+      "collectedAt": "2026-12-07T12:41:08.911Z"
     },
     {
       "id": "118693cb868e1641c9c1",
@@ -4028,7 +3977,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-04-24T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-06T11:24:05.446Z"
+      "collectedAt": "2026-12-07T12:41:08.911Z"
     }
   ]
 }
