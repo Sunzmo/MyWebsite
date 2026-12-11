@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T17:43:52.465Z",
+  "updatedAt": "2026-12-11T19:00:20.595Z",
   "sources": [
     {
       "id": "openai-news",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 927
+      "count": 929
     },
     {
       "id": "claude-apps",
@@ -18,7 +18,7 @@
       "id": "claude-platform",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
       "status": "ok",
-      "count": 178
+      "count": 179
     },
     {
       "id": "gemini-apps",
@@ -53,6 +53,57 @@
   ],
   "entries": [
     {
+      "id": "54ff69d0bf8755efc092",
+      "sourceId": "openai-news",
+      "company": "OpenAI",
+      "product": "GPT",
+      "kind": "news",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "content": "Mozilla used GPT‑6 Cyber to identify new vulnerabilities in Firefox, a browser it had spent decades hardening. In about three weeks of testing on current Firefox code, Mozilla reported finding 146 bugs, 17 of which were high-severity.\n\nThe team built an agentic workflow around GPT‑6 Cyber to inspect Firefox code, test suspected vulnerabilities with Mozilla’s fuzzing tools, and produce reproducible test cases and suggested fixes. Verified findings move into Mozilla’s engineering review process, where browser engineers assess the evidence, develop the final patches, and have another engineer review them before they are merged into Firefox’s codebase. This process turns validated findings into security improvements that protect Firefox’s millions of users.\n\n> “Every vulnerability we fix makes Firefox safer for our users. OpenAI cyber models, like GPT-6 Cyber, help our engineers find more bugs, fix them, and ship security updates to millions of users.”\n\n— Brian Grinstead, Distinguished Engineer at Mozilla\n\n## Finding and verifying vulnerabilities with GPT‑6 Cyber\n\nMozilla built the workflow around testing tools its security researchers already used, with a thin Python wrapper around the Codex SDK providing orchestration. The pipeline combines scans of selected code with commit scans and searches for patterns related to known bugs. Mozilla’s technical documentation and threat model guide target selection, alongside file-level risk factors such as memory safety and exposure to web content.\n\nEach target goes to an agent in its own virtual machine, with access to Firefox’s source code and Mozilla’s fuzzing tools. The agent develops theories about potential vulnerabilities and tests them. A finding must pass a deterministic check, such as producing a test case that crashes Firefox. A second agent checks whether the finding is valid, including whether the first agent altered the code to create the crash, and assesses its severity against Mozilla’s threat model. “Between those two gates, we actually have an extremely low false positive rate,” Grinstead says.\n\nThe pipeline also produces a suggested patch and test case. A browser engineer evaluates the evidence and checks whether the patch addresses the underlying problem, rather than only the demonstrated crash. The engineer makes any necessary changes and submits the fix for another engineer’s review, which also covers code conventions and regression testing.\n\n> “Reproducible test cases and fixed patches keep our engineers in the driver's seat, but help them get fixes out the door quickly.”\n\n— Brian Grinstead, Distinguished Engineer at Mozilla\n\nMozilla uses the feedback from that work to improve the pipeline. The team brings together comments from Bugzilla, Slack, and code review to identify recurring problems in generated patches and reports. If engineers need a test written for a particular harness, for example, the team can add that guidance to the agent’s instructions. Engineers’ everyday review work becomes a source of improvements to future runs. Across Mozilla’s broader security program, both discovery and fixes have increased substantially.\n\n> “We’re finding roughly eight times as many bugs as in 2025. Just as importantly, we’re fixing roughly eight times as many, too.”\n\n— Brian Grinstead, Distinguished Engineer at Mozilla\n\nMozilla’s collaboration with OpenAI had already helped it ship fixes ahead of the 2026 Pwn2Own hacking competition. Shortly before the event, OpenAI’s cyber team reported vulnerabilities that Mozilla fixed and moved into updated Firefox releases. According to Grinstead, some registered attacks relied on those same bugs, and no competitor successfully compromised Firefox at the event.\n\n## Architectural hardening and variant scanning\n\nIn addition to finding new bugs, GPT‑6 Cyber has changed how Mozilla approaches known issues. In some cases, GPT‑6 Cyber has found ways around existing security protections, revealing that vulnerabilities previously considered low-risk were actually high-severity. “GPT‑6 Cyber helps us prioritize the vulnerabilities that matter most and identify where we can strengthen Firefox’s layered defenses,” Grinstead says.\n\nMozilla uses GPT‑6 Cyber for variant scans as well, where the agent searches for patterns related to known security bugs across the codebase. In one run, the team used 198 targets derived from high-severity bugs fixed in 2023 and found 14 new bugs, including three rated high-severity. Across the team’s scanning program, variant scans accounted for the majority of bugs found in September, making them a central part of Mozilla’s approach.\n\nMozilla is now focused on improving suggested patches and expanding commit scanning to catch vulnerabilities in newly added code. “We’re working toward a future where browser security bugs are tremendously hard to find,” Grinstead says. “We don’t know exactly when we’ll get there, but that would be a better world than the one we started with.”\n\n## Get OpenAI for Business updates\n\nProduct updates, practical guides, upcoming events, and more.",
+      "contentZh": "",
+      "titleZh": "",
+      "summaryZh": "",
+      "translationStatus": "pending",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "collectedAt": "2026-12-11T19:00:08.623Z"
+    },
+    {
+      "id": "2601a89ac52cc4dda662",
+      "sourceId": "openai-news",
+      "company": "OpenAI",
+      "product": "GPT",
+      "kind": "news",
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "content": "Accelerating breakthroughs across life sciences will be a defining impact of AGI. If developed and deployed effectively, AI has the potential to amplify the work of scientists and help bring new medicines to patients faster.\n\nBenchmarks are critical to understanding where AI can contribute and where further improvements are needed.\n\nWe are introducing CryoAnalysisBench, focused on understanding how GPT‑6.2 Astra can contribute to the study of molecular structures, work that underpins drug discovery work across the industry. The research specifically looks at where AI agents built on these frontier models have practical utility.\n\n## Introducing CryoAnalysisBench\n\nUnderstanding biological processes and disease depends on knowing the structures of the molecules that underpin them. Scientists use cryo-electron microscopy (cryo-EM) to visualize large molecular structures of biological complexes in near-native conditions. Turning microscope data into a structure requires substantial computation and expert judgment. Analyzing cryo-EM data can take weeks, limiting how quickly scientists can turn experimental data into biological understanding.\n\nIn this blog, we are demonstrating the capability of AI agents to independently carry out much of the cryo-EM analysis. GPT‑6.2 Astra can reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. GPT‑6.2 Astra approached or matched the performance of experts without relying on specialized software such as RELION or Coot, suggesting that the GPT‑6.2 family of models has intrinsic reasoning capabilities over raw cryo-EM data.\n\nRather than relying on established cryo-EM software, Astra developed its own computational methods, writing code and using intermediate results to guide its analysis. It processed thousands of raw movies, performed motion correction, picked and classified particles, and refined densities and atomic models. On some datasets, it completed analyses in just a few hours.\n\nTo assess these capabilities systematically, we built **CryoAnalysisBench** with Ligo Biosciences: a benchmark of 100 tasks that span map reconstruction, atomic model building, and local resolution improvement. CryoAnalysisBench evaluates the agents’ outputs against expert-produced structures across a diverse set of molecular complexes.\n\n## Agentic cryo-EM analysis with GPT‑6.2 Astra\n\n20S proteasome: Astra’s density map beside the deposited map.\n\n_GPT‑6.2 Astra’s density maps (cyan) beside the deposited maps (violet). The 4.16 Å value for MAVS CARD filament is measured against the deposited map at FSC 0.5._\n\nCryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work.\n\n_One of GPT‑6.2 Astra’s trajectories, from raw microscope movies of the 20S proteasome to a 2.2 Å map that matches the experts’ resolution. Astra completes an end-to-end map reconstruction in hours, writing its own code for each step._\n\nWe asked GPT‑6.2 Astra to autonomously reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. We explored how AI agents analyze data with and without specialized cryo-EM software, allowing us to test both their ability to use existing tools and their ability to develop the processing software themselves.\n\nAstra used intermediate results to direct its analysis, making decisions about particle selection, symmetry and refinement. In runs without specialized cryo-EM packages such as RELION, it wrote the software it needed for motion correction, classification and reconstruction. On some datasets, it produced maps that matched the experts’ reported resolution, including the examples shown above. Given density maps and protein sequences, Astra also built atomic models, placing protein chains into the density and checking their geometry.\n\nThese results suggest that GPT models can reason directly over raw cryo-EM data. As AI agents continue to improve at cryo-EM processing, they could take on much of the time-consuming analysis for researchers, from implementing processing methods to interpreting intermediate results.\n\n## Inside CryoAnalysisBench\n\nCryoAnalysisBench assesses AI agents on 100 tasks across a diverse set of molecular complexes. These cover map reconstruction, model building, local resolution improvement and the end-to-end workflow from raw movies to an atomic model. Agents have access to scientific computing libraries, with or without specialized cryo-EM software such as RELION, along with varying amounts of scientific context.\n\nFor each task, an agent is given an instruction, data, and a set of scientific tools. It is launched in an isolated container with no internet access, where it performs the task autonomously. The agent’s outputs are graded against an expert-produced structure.\n\n_The three charts group the same 100 tasks by workflow, symmetry, and type of complex. Fifty tasks test map reconstruction, 30 test model building from a density map, 10 cover the full workflow from raw movies to an atomic model, and 10 test local resolution improvement._\n\nThe difficulty of cryo-EM workflows can vary enormously and depends on many properties of the complex, including its size, symmetry and conformational heterogeneity. Accordingly, CryoAnalysisBench contains a very diverse set of complexes. The benchmark spans every class of point-group symmetry, and the complexes range in mass from 40 kDa to 3.4 MDa, plus an entire adenovirus particle. CryoAnalysisBench contains membrane proteins, viruses, ribosomes, amyloid fibrils and many other types of complex.\n\n## Results\n\nWe used CryoAnalysisBench to evaluate how well GPT‑6.2 Astra could reconstruct density maps and build atomic models across a diverse set of molecular complexes. On three standard specimens, Astra’s corrected half-map resolutions were within 0.1 Å of the deposited resolutions. It reached 1.50 Å for apoferritin, 1.76 Å for β-galactosidase and 2.03 Å for the 20S proteasome. Astra also reconstructed more challenging targets, reaching 3.17 Å for the 150 kDa influenza hemagglutinin trimer and 3.09 Å for the 110 kDa nitrite reductase.\n\nOn atomic model building, Astra is consistently strong at tracing the backbone and placing residues, from 60 kDa transport proteins to large assemblies such as the 360 kDa catalytic head of ATP synthase, even without access to model-building tools such as Coot. In over 80% of the complexes, its backbone closely matched the deposited structure (Cα lDDT of at least 0.85). In some cases, Astra’s model geometry also matched that of an expert-built structure, such as the huntingtin–HAP40 and SPT–ORM1 models which had fewer steric clashes and better overall MolProbity scores than the deposited structures.\n\nAstra did not rely on specialized tools such as RELION or Coot to succeed on CryoAnalysisBench. All the examples above were produced in the standard Codex harness, with no internet access and no specialized tools. On map reconstruction, Astra took about half as long on average when it had no access to specialized tools. It wrote its own GPU-native analysis software, such as GPU-accelerated motion correction, classification and refinement, which often allowed it to reach expert resolution in just a few hours.\n\nIn some less successful cases, Astra made early decisions that hurt its performance throughout the rest of the analysis. Improving how AI agents evaluate intermediate results and revisit those decisions will be important for making their performance more reliable.\n\n_Six of GPT‑6.2 Astra’s maps (blue) and the deposited maps (violet), drawn to one scale; each pair is shown from the same view, as in Figure 1. Each panel shows the reward, Astra’s corrected half-map resolution at FSC 0.143, and the deposited resolution._\n\n_Astra’s reward and time on 30 map-reconstruction tasks in Codex, with and without RELION installed._\n\n_The half-map resolution of GPT‑6.2 Astra’s and GPT‑6.2 Sol’s maps in Codex without RELION against the experts’ resolution on each map task._\n\n## Continuing the exponential growth in cryo-EM\n\nOur results suggest that frontier AI agents are approaching practical utility in cryo-EM. Astra can carry out complex analysis workflows, make decisions based on intermediate results and develop its own processing software. Although Astra has mainly shown expert-level performance on easier complexes, these capabilities point toward a future in which scientists can delegate more of the analysis that currently requires sustained expert attention.\n\nAs AI agents become more reliable, they could reduce the time and effort scientists spend analyzing cryo-EM data, making it practical to study a wider range of molecular complexes. This could help researchers understand how these complexes function, how those functions are disrupted in disease and how treatments might restore them.\n\n_Total entries released through each year, 2000–2025. Source: RCSB PDB._\n\nThe number of structures determined by cryo-EM has grown rapidly following advances in electron microscopes, sample preparation, data collection and processing, which expanded what the method can resolve. AI agents could help sustain and accelerate this growth by reducing the time and effort required to analyze each new dataset.\n\nAstra’s ability to develop its own processing software suggests that AI agents could also contribute to improving the methods scientists use. Together with continued experimental progress, faster and more reliable analysis could allow scientists to turn far more experimental data into structural knowledge, expanding the scale of structural biology.",
+      "contentZh": "",
+      "titleZh": "",
+      "summaryZh": "",
+      "translationStatus": "pending",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "collectedAt": "2026-12-11T19:00:08.625Z"
+    },
+    {
+      "id": "6bd20dfefad2eb43f4a3",
+      "sourceId": "claude-platform",
+      "company": "Anthropic",
+      "product": "Claude",
+      "kind": "api",
+      "title": "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost.",
+      "summary": "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claude Enterprise usage and cost with project tags. The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full content, these spans include the requests’ prompts and replies. To turn off these spans for a batch, send its create request with a traceparent header with the sampled flag off.",
+      "content": "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claude Enterprise usage and cost with project tags. The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full content, these spans include the requests’ prompts and replies. To turn off these spans for a batch, send its create request with a traceparent header with the sampled flag off.",
+      "contentZh": "",
+      "titleZh": "",
+      "summaryZh": "",
+      "translationStatus": "pending",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "collectedAt": "2026-12-11T19:00:09.403Z"
+    },
+    {
       "id": "67995f2b998fde4d4253",
       "sourceId": "google-ai-news",
       "company": "Google",
@@ -67,7 +118,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-09T22:30:00.000Z",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "collectedAt": "2026-12-10T17:43:40.363Z"
+      "collectedAt": "2026-12-11T19:00:10.527Z"
     },
     {
       "id": "a08b108c1d0cda9026c3",
@@ -84,7 +135,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-09T18:00:00.000Z",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "collectedAt": "2026-12-10T17:43:37.528Z"
+      "collectedAt": "2026-12-11T19:00:08.625Z"
     },
     {
       "id": "7a1a568aeff13dc99fbe",
@@ -101,7 +152,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-09T09:00:00.000Z",
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "collectedAt": "2026-12-10T17:43:37.530Z"
+      "collectedAt": "2026-12-11T19:00:08.626Z"
     },
     {
       "id": "9ff99892213a5b168a7f",
@@ -118,7 +169,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-09T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.691Z"
+      "collectedAt": "2026-12-11T19:00:09.404Z"
     },
     {
       "id": "b3f9f289d1fd72550a60",
@@ -135,7 +186,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-08T18:00:00.000Z",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "collectedAt": "2026-12-10T17:43:37.531Z"
+      "collectedAt": "2026-12-11T19:00:08.627Z"
     },
     {
       "id": "647e7a062f6d83e26040",
@@ -152,7 +203,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-08T17:00:00.000Z",
       "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "collectedAt": "2026-12-10T17:43:40.363Z"
+      "collectedAt": "2026-12-11T19:00:10.527Z"
     },
     {
       "id": "55e03473e6886ea8ad65",
@@ -169,7 +220,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-08T08:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "collectedAt": "2026-12-10T17:43:37.532Z"
+      "collectedAt": "2026-12-11T19:00:08.627Z"
     },
     {
       "id": "85dcc51e56bed836eaf3",
@@ -186,7 +237,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-08T05:00:00.000Z",
       "url": "https://openai.com/index/millennium-expands-openai-access",
-      "collectedAt": "2026-12-10T17:43:37.532Z"
+      "collectedAt": "2026-12-11T19:00:08.628Z"
     },
     {
       "id": "df65e29fbf57cee0e007",
@@ -203,7 +254,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.692Z"
+      "collectedAt": "2026-12-11T19:00:09.405Z"
     },
     {
       "id": "439c2dba364c816be08f",
@@ -220,7 +271,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-04T16:00:00.000Z",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "collectedAt": "2026-12-10T17:43:37.533Z"
+      "collectedAt": "2026-12-11T19:00:08.629Z"
     },
     {
       "id": "f8bf742bd5db25e2b498",
@@ -237,7 +288,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "collectedAt": "2026-12-10T17:43:37.534Z"
+      "collectedAt": "2026-12-11T19:00:08.630Z"
     },
     {
       "id": "e7a490cafa0e42b9afdc",
@@ -254,7 +305,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.692Z"
+      "collectedAt": "2026-12-11T19:00:09.405Z"
     },
     {
       "id": "4185bf833eeede56c910",
@@ -271,7 +322,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-03T18:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "collectedAt": "2026-12-10T17:43:40.363Z"
+      "collectedAt": "2026-12-11T19:00:10.527Z"
     },
     {
       "id": "fa335b0252983cdaeb1d",
@@ -288,7 +339,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-03T14:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "collectedAt": "2026-12-10T17:43:40.363Z"
+      "collectedAt": "2026-12-11T19:00:10.528Z"
     },
     {
       "id": "8878191caa19bc0feba8",
@@ -305,7 +356,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-03T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.693Z"
+      "collectedAt": "2026-12-11T19:00:09.405Z"
     },
     {
       "id": "981a994541c390ee15b5",
@@ -322,7 +373,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-02T20:00:00.000Z",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "collectedAt": "2026-12-10T17:43:37.535Z"
+      "collectedAt": "2026-12-11T19:00:08.631Z"
     },
     {
       "id": "f03dfcb657855692b5a7",
@@ -339,7 +390,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-02T01:05:00.000Z",
       "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "collectedAt": "2026-12-10T17:43:37.536Z"
+      "collectedAt": "2026-12-11T19:00:08.631Z"
     },
     {
       "id": "2d82f3cf37331d8f2ce8",
@@ -356,7 +407,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/momentic",
-      "collectedAt": "2026-12-10T17:43:37.539Z"
+      "collectedAt": "2026-12-11T19:00:08.632Z"
     },
     {
       "id": "969d06048a230e2d247c",
@@ -373,7 +424,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "collectedAt": "2026-12-10T17:43:37.540Z"
+      "collectedAt": "2026-12-11T19:00:08.632Z"
     },
     {
       "id": "635d8023f8f33047efea",
@@ -390,7 +441,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-01T17:01:46.000Z",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "collectedAt": "2026-12-10T17:43:40.034Z"
+      "collectedAt": "2026-12-11T19:00:10.270Z"
     },
     {
       "id": "99c50aae7dcef60fec93",
@@ -407,7 +458,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.694Z"
+      "collectedAt": "2026-12-11T19:00:09.406Z"
     },
     {
       "id": "8679571a452e8c78b528",
@@ -424,7 +475,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-30T17:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "collectedAt": "2026-12-10T17:43:40.364Z"
+      "collectedAt": "2026-12-11T19:00:10.528Z"
     },
     {
       "id": "47d08a170f6fa6f1de04",
@@ -441,7 +492,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.695Z"
+      "collectedAt": "2026-12-11T19:00:09.406Z"
     },
     {
       "id": "73de68d5460e112837bc",
@@ -458,7 +509,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-24T16:00:00.000Z",
       "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "collectedAt": "2026-12-10T17:43:40.364Z"
+      "collectedAt": "2026-12-11T19:00:10.528Z"
     },
     {
       "id": "b50372aca753780f641d",
@@ -475,7 +526,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-24T13:00:00.000Z",
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "collectedAt": "2026-12-10T17:43:37.541Z"
+      "collectedAt": "2026-12-11T19:00:08.632Z"
     },
     {
       "id": "12cf1300620373a19277",
@@ -492,7 +543,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-24T11:00:00.000Z",
       "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "collectedAt": "2026-12-10T17:43:37.541Z"
+      "collectedAt": "2026-12-11T19:00:08.633Z"
     },
     {
       "id": "eabc6807e76cee6db6b3",
@@ -509,7 +560,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "collectedAt": "2026-12-10T17:43:37.541Z"
+      "collectedAt": "2026-12-11T19:00:08.633Z"
     },
     {
       "id": "a3a06cd8c0302a51188c",
@@ -526,7 +577,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-23T17:00:00.000Z",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "collectedAt": "2026-12-10T17:43:40.364Z"
+      "collectedAt": "2026-12-11T19:00:10.528Z"
     },
     {
       "id": "90ffb5fa4bb7169a9fd9",
@@ -543,7 +594,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-23T08:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "collectedAt": "2026-12-10T17:43:37.542Z"
+      "collectedAt": "2026-12-11T19:00:08.634Z"
     },
     {
       "id": "70370c35970d84afd156",
@@ -560,7 +611,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.696Z"
+      "collectedAt": "2026-12-11T19:00:09.407Z"
     },
     {
       "id": "5344d78b8fffcdadda63",
@@ -577,7 +628,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-22T00:00:00.000Z",
       "url": "https://openai.com/index/perplexity-and-intelligence",
-      "collectedAt": "2026-12-10T17:43:37.542Z"
+      "collectedAt": "2026-12-11T19:00:08.634Z"
     },
     {
       "id": "f993504351599a35df66",
@@ -594,7 +645,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-20T10:00:00.000Z",
       "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "collectedAt": "2026-12-10T17:43:37.542Z"
+      "collectedAt": "2026-12-11T19:00:08.634Z"
     },
     {
       "id": "075ce6924edb45eae013",
@@ -611,7 +662,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/hebbia",
-      "collectedAt": "2026-12-10T17:43:37.543Z"
+      "collectedAt": "2026-12-11T19:00:08.635Z"
     },
     {
       "id": "a5c9ad1fc1544bbf515c",
@@ -628,7 +679,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "url": "https://openai.com/index/introducing-medchembench",
-      "collectedAt": "2026-12-10T17:43:37.543Z"
+      "collectedAt": "2026-12-11T19:00:08.636Z"
     },
     {
       "id": "a38e713e9a01110d70a1",
@@ -645,7 +696,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.697Z"
+      "collectedAt": "2026-12-11T19:00:09.408Z"
     },
     {
       "id": "8b01777fc3f142337101",
@@ -662,7 +713,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-19T18:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "collectedAt": "2026-12-10T17:43:40.364Z"
+      "collectedAt": "2026-12-11T19:00:10.528Z"
     },
     {
       "id": "24ad2efc2786e0be3c1d",
@@ -679,7 +730,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-19T08:00:00.000Z",
       "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "collectedAt": "2026-12-10T17:43:37.543Z"
+      "collectedAt": "2026-12-11T19:00:08.637Z"
     },
     {
       "id": "cde02a3ba5544606de59",
@@ -696,7 +747,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "collectedAt": "2026-12-10T17:43:37.544Z"
+      "collectedAt": "2026-12-11T19:00:08.637Z"
     },
     {
       "id": "fdf3dc8a65efb441d1da",
@@ -713,7 +764,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-10T17:43:39.061Z"
+      "collectedAt": "2026-12-11T19:00:09.695Z"
     },
     {
       "id": "2c03ab457fd287531873",
@@ -730,7 +781,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T21:35:43.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "collectedAt": "2026-12-10T17:43:40.035Z"
+      "collectedAt": "2026-12-11T19:00:10.271Z"
     },
     {
       "id": "fb9136c060e00595e907",
@@ -747,7 +798,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T21:35:43.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "collectedAt": "2026-12-10T17:43:40.035Z"
+      "collectedAt": "2026-12-11T19:00:10.271Z"
     },
     {
       "id": "7f883c6982b1981f0ce6",
@@ -764,24 +815,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T17:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "collectedAt": "2026-12-10T17:43:40.364Z"
-    },
-    {
-      "id": "4d98cea6fad29c182bdc",
-      "sourceId": "openai-news",
-      "company": "OpenAI",
-      "product": "GPT",
-      "kind": "news",
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-      "content": "ROI estimates are based on employee-reported time savings; overall estimated ROI is 203%.\n\nWhen Sumitomo Life’s planning teams prepare proposals for senior management, ChatGPT Enterprise helps them review source material and organize their findings. They combine those findings with firsthand information and draw on their expertise to decide what to recommend. Teams in accounting and finance also use ChatGPT for research and analysis.\n\nThe Japanese life insurer’s executives and managers were among the first to use ChatGPT. Their example and the president’s encouragement helped more employees try it in their own work.\n\n![Image 1: A runner in mid-stride against a blue sky.](https://images.ctfassets.net/kftzwdyauwt9/3tcmtf32edhFUvSN7SPRnr/bf8a8ef1c34251ad5f4eb75a5df6c86f/sumitomo-life-running-photo.png?w=3840&q=90&fm=webp)\n\n## From a pilot to a wider rollout\n\nSumitomo Life began using generative AI at work in 2023. At first, employees mainly asked questions in chat. As they tested general-purpose AI tools, ChatGPT stood out for its range. They could use deep research to explore a question across sources and bring ChatGPT into work they were already doing in Word, PowerPoint, and Excel.\n\nIn 2025, about 100 to 150 people, including executives and members of planning teams, piloted ChatGPT Business. In June 2026, the company moved to ChatGPT Enterprise. In planning a rollout to thousands of employees, the insurer weighed output quality, how well ChatGPT fit different kinds of work, and the security requirements of a financial institution.\n\nSumitomo Life worked with OpenAI to assess ChatGPT Enterprise against the insurer’s security standards. The review covered how Sumitomo Life could manage workspace access and feature permissions, along with OpenAI’s policy of excluding business data from model training by default. The insurer continues to decide how employees can use ChatGPT based on the information they handle and the systems they connect to.\n\n## Writing code and preparing proposals\n\nSumitomo Life’s investment teams use statistical analysis to forecast returns and assess risks such as price swings. ChatGPT helps analysts draft the code for that work, reducing the amount they need to write themselves.\n\nPlanning teams use ChatGPT to track developments at other Japanese insurers and find examples from overseas. They use that research to strengthen proposals for senior management.\n\nPlanning teams supplement public sources with firsthand information from people familiar with the work. They use projects in ChatGPT to keep the material together with related chats, files, and custom instructions.\n\n## The president leads by example\n\nSumitomo Life’s president began using AI during the ChatGPT Business pilot. In management meetings and on the company’s internal portal, the president regularly encouraged employees to put it to work.\n\nKakeru Tateyama, a senior member of Sumitomo Life’s planning department, saw how that example shaped adoption. “When senior leaders don’t understand a new technology, it can be hard to get it off the ground,” he says. “Here, our executives and managers were among the first to use it. They saw for themselves what it could do. I think that made it easier for everyone else to start using it.”\n\nSince the initial training, OpenAI has shared examples of how organizations around the world use ChatGPT. The teams discuss which approaches fit Sumitomo Life’s priorities and assess new features as they become available.\n\n## How usage relates to return on investment\n\nSumitomo Life tracks how often employees use ChatGPT Enterprise and estimates the return on that investment.\n\n*   Weekly usage of ChatGPT Enterprise is over 80%.\n\n*   Estimated ROI averaged 524% for employees who used ChatGPT at least 101 times a month.\n\nThis estimate is based on employee-reported time savings; the overall estimated ROI is 203%.\n\nThe insurer looks beyond the number of accounts it has issued. Its quarterly survey asks employees how often they use ChatGPT, which steps in their work they use it for, and whether they use it with colleagues.\n\nEstimated ROI based on employee-reported time savings. 524% applies only to employees using ChatGPT 101+ times per month; overall estimated ROI is 203%.\n\nSumitomo Life used employee-reported time savings to estimate ROI for different levels of ChatGPT use. The estimates were higher among more frequent users. ROI averaged 55% for 8 to 15 uses per month, 231% for 16 to 30, and 524% for 101 or more. The overall average was 203%.\n\nEmployees are also beginning to take on work they previously lacked the time or specialist skills to tackle. For Sumitomo Life, that broadens what each person can contribute, even where the benefit is harder to capture in hours saved.\n\nMasakazu Obi, a deputy general manager in the planning department, sees a larger opportunity in changing how the work itself gets done. “If we take our existing ways of working for granted, we won’t get the full benefit of AI,” he says. “The question is whether we can change the processes themselves. As we introduce AI, we’re also working to change those processes over the long term.”\n\n## Making more time for conversations with customers\n\nSumitomo Life plans to start expanding AI use to more employees in the second half of fiscal 2026. For each role, it will identify which tasks AI can handle, where employees can work alongside it, and which responsibilities people should keep.\n\nOver the longer term, the insurer is considering AI for more specialized work, including underwriting and claims payments. It plans to explore new technologies and services with OpenAI as it redesigns workflows with AI in mind.\n\nThe goal is to give employees more time to talk with customers. Sumitomo Life sees those conversations as part of its commitment to the well-being of both customers and employees.\n\n> “For us, the value of insurance is the peace of mind it brings to our customers and to society. There’s something only people can offer, and it comes from talking with our customers and understanding how they feel.”\n\n—Kuniaki Nakagawa, Manager, AI Strategy Task Force, Sumitomo Life\n\n## Get OpenAI for Business updates\n\nProduct updates, practical guides, upcoming events, and more.",
-      "contentZh": "",
-      "titleZh": "",
-      "summaryZh": "",
-      "translationStatus": "pending",
-      "publishedAt": "2026-11-18T08:00:00.000Z",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "collectedAt": "2026-12-10T17:43:37.545Z"
+      "collectedAt": "2026-12-11T19:00:10.529Z"
     },
     {
       "id": "949d6b2605415b1fd95c",
@@ -798,7 +832,24 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "collectedAt": "2026-12-10T17:43:37.545Z"
+      "collectedAt": "2026-12-11T19:00:08.638Z"
+    },
+    {
+      "id": "4d98cea6fad29c182bdc",
+      "sourceId": "openai-news",
+      "company": "OpenAI",
+      "product": "GPT",
+      "kind": "news",
+      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
+      "content": "ROI estimates are based on employee-reported time savings; overall estimated ROI is 203%.\n\nWhen Sumitomo Life’s planning teams prepare proposals for senior management, ChatGPT Enterprise helps them review source material and organize their findings. They combine those findings with firsthand information and draw on their expertise to decide what to recommend. Teams in accounting and finance also use ChatGPT for research and analysis.\n\nThe Japanese life insurer’s executives and managers were among the first to use ChatGPT. Their example and the president’s encouragement helped more employees try it in their own work.\n\n![Image 1: A runner in mid-stride against a blue sky.](https://images.ctfassets.net/kftzwdyauwt9/3tcmtf32edhFUvSN7SPRnr/bf8a8ef1c34251ad5f4eb75a5df6c86f/sumitomo-life-running-photo.png?w=3840&q=90&fm=webp)\n\n## From a pilot to a wider rollout\n\nSumitomo Life began using generative AI at work in 2023. At first, employees mainly asked questions in chat. As they tested general-purpose AI tools, ChatGPT stood out for its range. They could use deep research to explore a question across sources and bring ChatGPT into work they were already doing in Word, PowerPoint, and Excel.\n\nIn 2025, about 100 to 150 people, including executives and members of planning teams, piloted ChatGPT Business. In June 2026, the company moved to ChatGPT Enterprise. In planning a rollout to thousands of employees, the insurer weighed output quality, how well ChatGPT fit different kinds of work, and the security requirements of a financial institution.\n\nSumitomo Life worked with OpenAI to assess ChatGPT Enterprise against the insurer’s security standards. The review covered how Sumitomo Life could manage workspace access and feature permissions, along with OpenAI’s policy of excluding business data from model training by default. The insurer continues to decide how employees can use ChatGPT based on the information they handle and the systems they connect to.\n\n## Writing code and preparing proposals\n\nSumitomo Life’s investment teams use statistical analysis to forecast returns and assess risks such as price swings. ChatGPT helps analysts draft the code for that work, reducing the amount they need to write themselves.\n\nPlanning teams use ChatGPT to track developments at other Japanese insurers and find examples from overseas. They use that research to strengthen proposals for senior management.\n\nPlanning teams supplement public sources with firsthand information from people familiar with the work. They use projects in ChatGPT to keep the material together with related chats, files, and custom instructions.\n\n## The president leads by example\n\nSumitomo Life’s president began using AI during the ChatGPT Business pilot. In management meetings and on the company’s internal portal, the president regularly encouraged employees to put it to work.\n\nKakeru Tateyama, a senior member of Sumitomo Life’s planning department, saw how that example shaped adoption. “When senior leaders don’t understand a new technology, it can be hard to get it off the ground,” he says. “Here, our executives and managers were among the first to use it. They saw for themselves what it could do. I think that made it easier for everyone else to start using it.”\n\nSince the initial training, OpenAI has shared examples of how organizations around the world use ChatGPT. The teams discuss which approaches fit Sumitomo Life’s priorities and assess new features as they become available.\n\n## How usage relates to return on investment\n\nSumitomo Life tracks how often employees use ChatGPT Enterprise and estimates the return on that investment.\n\n*   Weekly usage of ChatGPT Enterprise is over 80%.\n\n*   Estimated ROI averaged 524% for employees who used ChatGPT at least 101 times a month.\n\nThis estimate is based on employee-reported time savings; the overall estimated ROI is 203%.\n\nThe insurer looks beyond the number of accounts it has issued. Its quarterly survey asks employees how often they use ChatGPT, which steps in their work they use it for, and whether they use it with colleagues.\n\nEstimated ROI based on employee-reported time savings. 524% applies only to employees using ChatGPT 101+ times per month; overall estimated ROI is 203%.\n\nSumitomo Life used employee-reported time savings to estimate ROI for different levels of ChatGPT use. The estimates were higher among more frequent users. ROI averaged 55% for 8 to 15 uses per month, 231% for 16 to 30, and 524% for 101 or more. The overall average was 203%.\n\nEmployees are also beginning to take on work they previously lacked the time or specialist skills to tackle. For Sumitomo Life, that broadens what each person can contribute, even where the benefit is harder to capture in hours saved.\n\nMasakazu Obi, a deputy general manager in the planning department, sees a larger opportunity in changing how the work itself gets done. “If we take our existing ways of working for granted, we won’t get the full benefit of AI,” he says. “The question is whether we can change the processes themselves. As we introduce AI, we’re also working to change those processes over the long term.”\n\n## Making more time for conversations with customers\n\nSumitomo Life plans to start expanding AI use to more employees in the second half of fiscal 2026. For each role, it will identify which tasks AI can handle, where employees can work alongside it, and which responsibilities people should keep.\n\nOver the longer term, the insurer is considering AI for more specialized work, including underwriting and claims payments. It plans to explore new technologies and services with OpenAI as it redesigns workflows with AI in mind.\n\nThe goal is to give employees more time to talk with customers. Sumitomo Life sees those conversations as part of its commitment to the well-being of both customers and employees.\n\n> “For us, the value of insurance is the peace of mind it brings to our customers and to society. There’s something only people can offer, and it comes from talking with our customers and understanding how they feel.”\n\n—Kuniaki Nakagawa, Manager, AI Strategy Task Force, Sumitomo Life\n\n## Get OpenAI for Business updates\n\nProduct updates, practical guides, upcoming events, and more.",
+      "contentZh": "",
+      "titleZh": "",
+      "summaryZh": "",
+      "translationStatus": "pending",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/sumitomo-life",
+      "collectedAt": "2026-12-11T19:00:08.638Z"
     },
     {
       "id": "47c123a6fb16bbccf8bf",
@@ -815,7 +866,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "url": "https://openai.com/index/inside-the-codex-sandbox",
-      "collectedAt": "2026-12-10T17:43:37.547Z"
+      "collectedAt": "2026-12-11T19:00:08.638Z"
     },
     {
       "id": "7a81ea33227cbed5d745",
@@ -832,7 +883,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T06:00:00.000Z",
       "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "collectedAt": "2026-12-10T17:43:37.548Z"
+      "collectedAt": "2026-12-11T19:00:08.638Z"
     },
     {
       "id": "719cce0f3c94b0c27be4",
@@ -849,7 +900,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "collectedAt": "2026-12-10T17:43:37.548Z"
+      "collectedAt": "2026-12-11T19:00:08.638Z"
     },
     {
       "id": "cd8ba4f7a8935b8d93e7",
@@ -866,7 +917,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "collectedAt": "2026-12-10T17:43:37.548Z"
+      "collectedAt": "2026-12-11T19:00:08.639Z"
     },
     {
       "id": "8516d418dcbde5073988",
@@ -883,7 +934,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T17:45:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "collectedAt": "2026-12-10T17:43:37.548Z"
+      "collectedAt": "2026-12-11T19:00:08.639Z"
     },
     {
       "id": "f1e89a955f86c5207aad",
@@ -900,7 +951,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T17:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "collectedAt": "2026-12-10T17:43:40.364Z"
+      "collectedAt": "2026-12-11T19:00:10.529Z"
     },
     {
       "id": "82934184d44eed1ba3a6",
@@ -917,7 +968,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T08:00:00.000Z",
       "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "collectedAt": "2026-12-10T17:43:37.549Z"
+      "collectedAt": "2026-12-11T19:00:08.639Z"
     },
     {
       "id": "dea2442e4fd02f97dfb1",
@@ -934,7 +985,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "url": "https://openai.com/index/astra-law-6-2",
-      "collectedAt": "2026-12-10T17:43:37.549Z"
+      "collectedAt": "2026-12-11T19:00:08.639Z"
     },
     {
       "id": "fb48a78d8c3e84485eeb",
@@ -951,7 +1002,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.697Z"
+      "collectedAt": "2026-12-11T19:00:09.408Z"
     },
     {
       "id": "50f94b3ecaf74cb573a1",
@@ -968,7 +1019,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-10T17:43:39.062Z"
+      "collectedAt": "2026-12-11T19:00:09.695Z"
     },
     {
       "id": "3e35e84b6ae031242b8f",
@@ -985,7 +1036,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T17:00:00.000Z",
       "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "collectedAt": "2026-12-10T17:43:37.549Z"
+      "collectedAt": "2026-12-11T19:00:08.640Z"
     },
     {
       "id": "7bb8b7e768f55b6565ec",
@@ -1002,7 +1053,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T12:00:00.000Z",
       "url": "https://openai.com/index/science-at-the-frontier",
-      "collectedAt": "2026-12-10T17:43:37.549Z"
+      "collectedAt": "2026-12-11T19:00:08.640Z"
     },
     {
       "id": "d094238171022722ea46",
@@ -1019,7 +1070,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T09:30:00.000Z",
       "url": "https://openai.com/business/customer-stories/revolut",
-      "collectedAt": "2026-12-10T17:43:37.549Z"
+      "collectedAt": "2026-12-11T19:00:08.640Z"
     },
     {
       "id": "749e91f18432a6dd206a",
@@ -1036,7 +1087,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T09:00:00.000Z",
       "url": "https://openai.com/index/lvmh-media-division-partnership",
-      "collectedAt": "2026-12-10T17:43:37.550Z"
+      "collectedAt": "2026-12-11T19:00:08.640Z"
     },
     {
       "id": "780cd2f84011a78e7b3d",
@@ -1053,7 +1104,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T08:00:00.000Z",
       "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-      "collectedAt": "2026-12-10T17:43:37.550Z"
+      "collectedAt": "2026-12-11T19:00:08.640Z"
     },
     {
       "id": "48dedec77be61a4862bf",
@@ -1070,7 +1121,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T06:00:00.000Z",
       "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "collectedAt": "2026-12-10T17:43:37.550Z"
+      "collectedAt": "2026-12-11T19:00:08.641Z"
     },
     {
       "id": "c4073cc8b8bcaa186735",
@@ -1087,7 +1138,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T06:00:00.000Z",
       "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "collectedAt": "2026-12-10T17:43:37.550Z"
+      "collectedAt": "2026-12-11T19:00:08.641Z"
     },
     {
       "id": "c8a3c79f455c0658630e",
@@ -1104,7 +1155,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.698Z"
+      "collectedAt": "2026-12-11T19:00:09.409Z"
     },
     {
       "id": "464dfb098fbed247bb48",
@@ -1121,7 +1172,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-15T22:00:01.000Z",
       "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "collectedAt": "2026-12-10T17:43:37.551Z"
+      "collectedAt": "2026-12-11T19:00:08.641Z"
     },
     {
       "id": "413f9d3ca2137192e7de",
@@ -1138,7 +1189,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-13T15:00:00.000Z",
       "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "collectedAt": "2026-12-10T17:43:37.551Z"
+      "collectedAt": "2026-12-11T19:00:08.641Z"
     },
     {
       "id": "76e1badf8dcd1e5479bf",
@@ -1155,7 +1206,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-13T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.698Z"
+      "collectedAt": "2026-12-11T19:00:09.409Z"
     },
     {
       "id": "8d572eea215850b3eff7",
@@ -1172,7 +1223,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-13T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-10T17:43:41.617Z"
+      "collectedAt": "2026-12-11T19:00:13.608Z"
     },
     {
       "id": "0da8d0ab65a7212f5fbb",
@@ -1189,7 +1240,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T20:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/amplitude",
-      "collectedAt": "2026-12-10T17:43:37.551Z"
+      "collectedAt": "2026-12-11T19:00:08.642Z"
     },
     {
       "id": "adf57baebe5e72ea826a",
@@ -1206,7 +1257,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T18:00:50.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "collectedAt": "2026-12-10T17:43:40.035Z"
+      "collectedAt": "2026-12-11T19:00:10.271Z"
     },
     {
       "id": "163a59c4085f2f888d32",
@@ -1223,7 +1274,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T12:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/gondola",
-      "collectedAt": "2026-12-10T17:43:37.551Z"
+      "collectedAt": "2026-12-11T19:00:08.642Z"
     },
     {
       "id": "c6c92673d541185e54df",
@@ -1240,7 +1291,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T09:30:00.000Z",
       "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-      "collectedAt": "2026-12-10T17:43:37.552Z"
+      "collectedAt": "2026-12-11T19:00:08.642Z"
     },
     {
       "id": "5a5d240d21504a52f2c4",
@@ -1257,7 +1308,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T00:00:00.000Z",
       "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-      "collectedAt": "2026-12-10T17:43:37.552Z"
+      "collectedAt": "2026-12-11T19:00:08.642Z"
     },
     {
       "id": "44c6fe99de9e1548344a",
@@ -1274,7 +1325,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.698Z"
+      "collectedAt": "2026-12-11T19:00:09.410Z"
     },
     {
       "id": "d0c0b7e4e350883223d1",
@@ -1291,7 +1342,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-11T08:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-plus-for-veterans",
-      "collectedAt": "2026-12-10T17:43:37.552Z"
+      "collectedAt": "2026-12-11T19:00:08.643Z"
     },
     {
       "id": "cf69537b137372cce4ee",
@@ -1308,7 +1359,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T16:03:47.000Z",
       "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "collectedAt": "2026-12-10T17:43:40.035Z"
+      "collectedAt": "2026-12-11T19:00:10.271Z"
     },
     {
       "id": "01be4009896888301ebc",
@@ -1325,7 +1376,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T12:00:00.000Z",
       "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-      "collectedAt": "2026-12-10T17:43:37.552Z"
+      "collectedAt": "2026-12-11T19:00:08.643Z"
     },
     {
       "id": "6279ffc95ff3eaf22bb3",
@@ -1342,7 +1393,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T10:00:00.000Z",
       "url": "https://openai.com/index/introducing-businesses-chatgpt",
-      "collectedAt": "2026-12-10T17:43:37.553Z"
+      "collectedAt": "2026-12-11T19:00:08.643Z"
     },
     {
       "id": "b3cce5b9299983ce34fe",
@@ -1359,7 +1410,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T08:00:00.000Z",
       "url": "https://openai.com/index/singapore-airlines-travel-work",
-      "collectedAt": "2026-12-10T17:43:37.554Z"
+      "collectedAt": "2026-12-11T19:00:08.644Z"
     },
     {
       "id": "c23c696ec040a40e4074",
@@ -1376,7 +1427,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T00:00:00.000Z",
       "url": "https://openai.com/index/cogent-security",
-      "collectedAt": "2026-12-10T17:43:37.554Z"
+      "collectedAt": "2026-12-11T19:00:08.645Z"
     },
     {
       "id": "343805d488ec12694882",
@@ -1393,7 +1444,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T19:51:47.000Z",
       "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "collectedAt": "2026-12-10T17:43:40.035Z"
+      "collectedAt": "2026-12-11T19:00:10.271Z"
     },
     {
       "id": "a156b8580e9e9540bab0",
@@ -1410,7 +1461,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T19:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-      "collectedAt": "2026-12-10T17:43:37.556Z"
+      "collectedAt": "2026-12-11T19:00:08.645Z"
     },
     {
       "id": "7440484a6a903eadbe55",
@@ -1427,7 +1478,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T13:00:00.000Z",
       "url": "https://openai.com/index/control-room",
-      "collectedAt": "2026-12-10T17:43:37.557Z"
+      "collectedAt": "2026-12-11T19:00:08.645Z"
     },
     {
       "id": "b003757fbd33185dc87c",
@@ -1444,7 +1495,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T08:00:00.000Z",
       "url": "https://openai.com/index/coderabbit-codex-daybreak",
-      "collectedAt": "2026-12-10T17:43:37.557Z"
+      "collectedAt": "2026-12-11T19:00:08.646Z"
     },
     {
       "id": "1a6dc37442d600d7536f",
@@ -1461,7 +1512,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T08:00:00.000Z",
       "url": "https://openai.com/index/kuken",
-      "collectedAt": "2026-12-10T17:43:37.557Z"
+      "collectedAt": "2026-12-11T19:00:08.646Z"
     },
     {
       "id": "e3b7f4c09b9c4f33981b",
@@ -1478,7 +1529,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T00:00:00.000Z",
       "url": "https://openai.com/ads/customers/vistaprint",
-      "collectedAt": "2026-12-10T17:43:37.557Z"
+      "collectedAt": "2026-12-11T19:00:08.646Z"
     },
     {
       "id": "e88a95a31981d784736c",
@@ -1495,7 +1546,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.699Z"
+      "collectedAt": "2026-12-11T19:00:09.410Z"
     },
     {
       "id": "1b990a96225405b47868",
@@ -1512,7 +1563,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T20:00:00.000Z",
       "url": "https://openai.com/index/cultfit-builds-with-codex",
-      "collectedAt": "2026-12-10T17:43:37.558Z"
+      "collectedAt": "2026-12-11T19:00:08.647Z"
     },
     {
       "id": "d1596b6657890bbc71f7",
@@ -1529,7 +1580,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T17:05:16.000Z",
       "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-      "collectedAt": "2026-12-10T17:43:40.035Z"
+      "collectedAt": "2026-12-11T19:00:10.272Z"
     },
     {
       "id": "73524ffb13240b069fde",
@@ -1546,7 +1597,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T17:00:00.000Z",
       "url": "https://openai.com/index/australian-universities-ai-native-graduates",
-      "collectedAt": "2026-12-10T17:43:37.558Z"
+      "collectedAt": "2026-12-11T19:00:08.647Z"
     },
     {
       "id": "19917a744f398f405b66",
@@ -1563,7 +1614,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T09:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-cyber",
-      "collectedAt": "2026-12-10T17:43:37.558Z"
+      "collectedAt": "2026-12-11T19:00:08.647Z"
     },
     {
       "id": "873e8e108ed7b5063a1c",
@@ -1580,7 +1631,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T08:00:00.000Z",
       "url": "https://openai.com/index/merge-builds-with-openai",
-      "collectedAt": "2026-12-10T17:43:37.559Z"
+      "collectedAt": "2026-12-11T19:00:08.647Z"
     },
     {
       "id": "8965987cffe62ff69ffe",
@@ -1597,7 +1648,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T00:45:15.000Z",
       "url": "https://openai.com/ads/customers/flipsnack",
-      "collectedAt": "2026-12-10T17:43:37.559Z"
+      "collectedAt": "2026-12-11T19:00:08.647Z"
     },
     {
       "id": "837b6abe06f00c47953c",
@@ -1614,7 +1665,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.699Z"
+      "collectedAt": "2026-12-11T19:00:09.411Z"
     },
     {
       "id": "4de8b27be9e0b374feca",
@@ -1631,7 +1682,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-04T14:30:00.000Z",
       "url": "https://openai.com/index/openai-to-acquire-pierre",
-      "collectedAt": "2026-12-10T17:43:37.560Z"
+      "collectedAt": "2026-12-11T19:00:08.648Z"
     },
     {
       "id": "3e8cb3e76220121ce9d2",
@@ -1648,7 +1699,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-04T07:00:00.000Z",
       "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-      "collectedAt": "2026-12-10T17:43:37.560Z"
+      "collectedAt": "2026-12-11T19:00:08.648Z"
     },
     {
       "id": "c874291f59b4b2e4c676",
@@ -1665,7 +1716,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-04T00:00:00.000Z",
       "url": "https://openai.com/index/introducing-images-2-6",
-      "collectedAt": "2026-12-10T17:43:37.560Z"
+      "collectedAt": "2026-12-11T19:00:08.648Z"
     },
     {
       "id": "c53c56c593280d52e6bc",
@@ -1682,7 +1733,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-04T00:00:00.000Z",
       "url": "https://openai.com/index/devrev-enterprise-self-service",
-      "collectedAt": "2026-12-10T17:43:37.560Z"
+      "collectedAt": "2026-12-11T19:00:08.648Z"
     },
     {
       "id": "99460a138708940e5d89",
@@ -1699,7 +1750,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-04T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.699Z"
+      "collectedAt": "2026-12-11T19:00:09.411Z"
     },
     {
       "id": "47c5f65358ae4d253d36",
@@ -1716,7 +1767,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-03T12:00:00.000Z",
       "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-      "collectedAt": "2026-12-10T17:43:37.561Z"
+      "collectedAt": "2026-12-11T19:00:08.649Z"
     },
     {
       "id": "949c7b5db36a2e2daf42",
@@ -1733,7 +1784,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-03T08:00:00.000Z",
       "url": "https://openai.com/index/cisco-cyber",
-      "collectedAt": "2026-12-10T17:43:37.561Z"
+      "collectedAt": "2026-12-11T19:00:08.649Z"
     },
     {
       "id": "4633daa6f18f86c54eb3",
@@ -1750,7 +1801,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-03T08:00:00.000Z",
       "url": "https://openai.com/index/heimstaden",
-      "collectedAt": "2026-12-10T17:43:37.561Z"
+      "collectedAt": "2026-12-11T19:00:08.649Z"
     },
     {
       "id": "92bdd093b6a518bec6ad",
@@ -1767,7 +1818,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-03T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.700Z"
+      "collectedAt": "2026-12-11T19:00:09.411Z"
     },
     {
       "id": "6f440249a277a8fbbe16",
@@ -1784,7 +1835,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-02T15:30:00.000Z",
       "url": "https://openai.com/index/scaling-git-at-openai",
-      "collectedAt": "2026-12-10T17:43:37.561Z"
+      "collectedAt": "2026-12-11T19:00:08.649Z"
     },
     {
       "id": "9ed808a8187abb803291",
@@ -1801,7 +1852,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-02T09:00:00.000Z",
       "url": "https://openai.com/index/lifeval",
-      "collectedAt": "2026-12-10T17:43:37.562Z"
+      "collectedAt": "2026-12-11T19:00:08.649Z"
     },
     {
       "id": "44665529391c2ff9191f",
@@ -1818,7 +1869,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "url": "https://openai.com/index/qodo-codex-plugin",
-      "collectedAt": "2026-12-10T17:43:37.562Z"
+      "collectedAt": "2026-12-11T19:00:08.650Z"
     },
     {
       "id": "d175ac2cc4f761a12b94",
@@ -1835,7 +1886,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.700Z"
+      "collectedAt": "2026-12-11T19:00:09.412Z"
     },
     {
       "id": "6a84a600fee99150321d",
@@ -1852,7 +1903,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-30T09:00:00.000Z",
       "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-      "collectedAt": "2026-12-10T17:43:37.562Z"
+      "collectedAt": "2026-12-11T19:00:08.650Z"
     },
     {
       "id": "b0f21a805013f03c7dca",
@@ -1869,7 +1920,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-30T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.700Z"
+      "collectedAt": "2026-12-11T19:00:09.412Z"
     },
     {
       "id": "c4fc9ca3ccc3cbb3f72d",
@@ -1886,7 +1937,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-29T17:00:00.000Z",
       "url": "https://openai.com/index/updated-model-spec",
-      "collectedAt": "2026-12-10T17:43:37.562Z"
+      "collectedAt": "2026-12-11T19:00:08.650Z"
     },
     {
       "id": "18cef611588a1193dd4a",
@@ -1903,7 +1954,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-29T09:00:00.000Z",
       "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-      "collectedAt": "2026-12-10T17:43:37.562Z"
+      "collectedAt": "2026-12-11T19:00:08.650Z"
     },
     {
       "id": "fc05e6230607d9f27299",
@@ -1920,7 +1971,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-29T00:00:00.000Z",
       "url": "https://openai.com/index/credit-saison",
-      "collectedAt": "2026-12-10T17:43:37.563Z"
+      "collectedAt": "2026-12-11T19:00:08.651Z"
     },
     {
       "id": "9587d6355203807dd506",
@@ -1937,7 +1988,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-29T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.700Z"
+      "collectedAt": "2026-12-11T19:00:09.413Z"
     },
     {
       "id": "b3912c20867cd3902d08",
@@ -1954,7 +2005,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-28T19:40:49.000Z",
       "url": "https://openai.com/ads/customers/evernote",
-      "collectedAt": "2026-12-10T17:43:37.563Z"
+      "collectedAt": "2026-12-11T19:00:08.651Z"
     },
     {
       "id": "ddcd17d7121c57be0600",
@@ -1971,7 +2022,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-28T17:00:58.000Z",
       "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-      "collectedAt": "2026-12-10T17:43:40.036Z"
+      "collectedAt": "2026-12-11T19:00:10.272Z"
     },
     {
       "id": "24b6bd430275323c0d5b",
@@ -1988,7 +2039,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-28T13:15:00.000Z",
       "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
-      "collectedAt": "2026-12-10T17:43:37.563Z"
+      "collectedAt": "2026-12-11T19:00:08.651Z"
     },
     {
       "id": "d3623346a5ba4773e870",
@@ -2005,7 +2056,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-28T09:30:00.000Z",
       "url": "https://openai.com/index/legora",
-      "collectedAt": "2026-12-10T17:43:37.563Z"
+      "collectedAt": "2026-12-11T19:00:08.651Z"
     },
     {
       "id": "7d3a7824e5cdde1c9603",
@@ -2022,7 +2073,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-28T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.701Z"
+      "collectedAt": "2026-12-11T19:00:09.413Z"
     },
     {
       "id": "0193ff3cd44006bdf062",
@@ -2039,7 +2090,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-27T15:00:00.000Z",
       "url": "https://openai.com/index/retell-ai",
-      "collectedAt": "2026-12-10T17:43:37.564Z"
+      "collectedAt": "2026-12-11T19:00:08.651Z"
     },
     {
       "id": "c6116b17c346c7c7342b",
@@ -2056,7 +2107,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-27T07:00:00.000Z",
       "url": "https://openai.com/index/oracle-apps-in-chatgpt",
-      "collectedAt": "2026-12-10T17:43:37.564Z"
+      "collectedAt": "2026-12-11T19:00:08.652Z"
     },
     {
       "id": "a000ebaf269c8ae5d638",
@@ -2073,7 +2124,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T22:00:00.000Z",
       "url": "https://openai.com/index/greptile-code-review-codex-astra",
-      "collectedAt": "2026-12-10T17:43:37.564Z"
+      "collectedAt": "2026-12-11T19:00:08.652Z"
     },
     {
       "id": "50873b3f4c8bbb10f0ed",
@@ -2090,7 +2141,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T18:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-      "collectedAt": "2026-12-10T17:43:37.564Z"
+      "collectedAt": "2026-12-11T19:00:08.652Z"
     },
     {
       "id": "32f1798b195a8eeda065",
@@ -2107,7 +2158,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T14:30:00.000Z",
       "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-      "collectedAt": "2026-12-10T17:43:37.565Z"
+      "collectedAt": "2026-12-11T19:00:08.652Z"
     },
     {
       "id": "a78767db11daafd34d6e",
@@ -2124,7 +2175,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T13:45:00.000Z",
       "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-      "collectedAt": "2026-12-10T17:43:37.565Z"
+      "collectedAt": "2026-12-11T19:00:08.653Z"
     },
     {
       "id": "fcbae959cfded2c76bf5",
@@ -2141,7 +2192,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T10:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
-      "collectedAt": "2026-12-10T17:43:37.565Z"
+      "collectedAt": "2026-12-11T19:00:08.653Z"
     },
     {
       "id": "d40d5e0ca15ab25db000",
@@ -2158,7 +2209,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T07:00:00.000Z",
       "url": "https://openai.com/index/openai-cut-incident-investigation",
-      "collectedAt": "2026-12-10T17:43:37.566Z"
+      "collectedAt": "2026-12-11T19:00:08.653Z"
     },
     {
       "id": "9fc10476b2c18ee0001b",
@@ -2175,7 +2226,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-23T17:00:00.000Z",
       "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-      "collectedAt": "2026-12-10T17:43:37.566Z"
+      "collectedAt": "2026-12-11T19:00:08.654Z"
     },
     {
       "id": "fcd67a8854a80133b3f5",
@@ -2192,7 +2243,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-23T10:00:00.000Z",
       "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
-      "collectedAt": "2026-12-10T17:43:37.567Z"
+      "collectedAt": "2026-12-11T19:00:08.654Z"
     },
     {
       "id": "de8f360d7618ca283160",
@@ -2209,7 +2260,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "url": "https://openai.com/index/anima",
-      "collectedAt": "2026-12-10T17:43:37.567Z"
+      "collectedAt": "2026-12-11T19:00:08.654Z"
     },
     {
       "id": "12faaea26af29e3628b9",
@@ -2226,7 +2277,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.701Z"
+      "collectedAt": "2026-12-11T19:00:09.413Z"
     },
     {
       "id": "b40a489d3dca13c566ea",
@@ -2243,7 +2294,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-22T19:00:00.000Z",
       "url": "https://openai.com/index/decisions-api",
-      "collectedAt": "2026-12-10T17:43:37.567Z"
+      "collectedAt": "2026-12-11T19:00:08.655Z"
     },
     {
       "id": "e0ac835f8bbbb3d1f9a8",
@@ -2260,7 +2311,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "url": "https://openai.com/index/uber-chatgpt-work-rollout",
-      "collectedAt": "2026-12-10T17:43:37.568Z"
+      "collectedAt": "2026-12-11T19:00:08.655Z"
     },
     {
       "id": "ca1eb8e9f0d5ad4b65c6",
@@ -2277,7 +2328,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.701Z"
+      "collectedAt": "2026-12-11T19:00:09.413Z"
     },
     {
       "id": "a7f4cc0f7267a2cd445c",
@@ -2294,7 +2345,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-21T13:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
-      "collectedAt": "2026-12-10T17:43:37.569Z"
+      "collectedAt": "2026-12-11T19:00:08.656Z"
     },
     {
       "id": "e26725705d6b7e7f5c32",
@@ -2311,7 +2362,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-21T12:00:00.000Z",
       "url": "https://openai.com/index/openai-models-google-cloud",
-      "collectedAt": "2026-12-10T17:43:37.568Z"
+      "collectedAt": "2026-12-11T19:00:08.656Z"
     },
     {
       "id": "92ca159e84584b28e39e",
@@ -2328,7 +2379,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-21T07:00:00.000Z",
       "url": "https://openai.com/index/building-chatgpt-ad-stack",
-      "collectedAt": "2026-12-10T17:43:37.570Z"
+      "collectedAt": "2026-12-11T19:00:08.657Z"
     },
     {
       "id": "f99f7ec39c9e42b8cdb5",
@@ -2345,7 +2396,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-21T00:00:00.000Z",
       "url": "https://openai.com/index/cloudflare-cyber",
-      "collectedAt": "2026-12-10T17:43:37.569Z"
+      "collectedAt": "2026-12-11T19:00:08.656Z"
     },
     {
       "id": "0ce4f81341f84770cb28",
@@ -2362,7 +2413,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-21T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.701Z"
+      "collectedAt": "2026-12-11T19:00:09.414Z"
     },
     {
       "id": "c4b1ed46c0fe160229ee",
@@ -2379,7 +2430,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-20T10:00:00.000Z",
       "url": "https://openai.com/index/ted-taylor-restaurant",
-      "collectedAt": "2026-12-10T17:43:37.570Z"
+      "collectedAt": "2026-12-11T19:00:08.657Z"
     },
     {
       "id": "a880df1b302f86a910fe",
@@ -2396,7 +2447,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-20T07:00:00.000Z",
       "url": "https://openai.com/index/terminal-x",
-      "collectedAt": "2026-12-10T17:43:37.571Z"
+      "collectedAt": "2026-12-11T19:00:08.657Z"
     },
     {
       "id": "16ee5437764d50779581",
@@ -2413,7 +2464,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-20T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.702Z"
+      "collectedAt": "2026-12-11T19:00:09.414Z"
     },
     {
       "id": "b330f85b4b03f521aa49",
@@ -2430,7 +2481,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-19T12:00:00.000Z",
       "url": "https://openai.com/index/low-resource-programming-languages",
-      "collectedAt": "2026-12-10T17:43:37.571Z"
+      "collectedAt": "2026-12-11T19:00:08.657Z"
     },
     {
       "id": "0ac6bba12ed4c8cbdc20",
@@ -2447,7 +2498,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-17T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-10T17:43:41.618Z"
+      "collectedAt": "2026-12-11T19:00:13.610Z"
     },
     {
       "id": "741083893d951a305411",
@@ -2464,24 +2515,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "url": "https://openai.com/index/localiza-generative-ai",
-      "collectedAt": "2026-12-10T17:43:37.571Z"
-    },
-    {
-      "id": "29c23cec52be23e1fea0",
-      "sourceId": "openai-news",
-      "company": "OpenAI",
-      "product": "GPT",
-      "kind": "news",
-      "title": "Benefit Street Partners answers questions faster with Codex",
-      "summary": "Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex for code review and faster follow-ups.",
-      "content": "At Benefit Street Partners, a credit-focused investment manager, answering an investment committee’s follow-up questions used to take days or weeks. Portfolio manager Anant Kumar says analysts can now turn a round of comments in a day with Codex, and often answer questions during the meeting itself. BSP is using these tools to add more review capacity and rigor to underwriting within the same timeframe, rather than to do more deals.\n\n> “I’ve gone from being just an analyst and a portfolio manager to being a developer as well now. I can build things.”\n\n—Anant Kumar, Portfolio Manager, Benefit Street Partners\n\n## Building his own dashboards\n\nTo create a dashboard he could share with colleagues, Kumar used to need someone with software expertise to build a website and pull in the data. Now he builds his own tools, using AI to draft code and review it for errors.\n\nHis tracker uses public SEC filings from business development companies (BDCs) to compare how firms value the same loan. The team can see how its marks compare with other holders’ valuations.\n\nKumar built the tracker and used Codex for code review. The first version took a day. After adding features and refining the interface over subsequent weeks, he estimates total development time at 10–12 hours total.\n\n## Building a credit agreement analyzer\n\nKumar’s other tool analyzes credit agreements, which are often 300 pages or longer. Investors need to find clauses that could shift value away from lenders, a task that previously meant asking outside counsel to work through the agreement page by page. Kumar brought together memos from leading law firms on clauses and risks to watch for. He describes the analyzer as a “second brain within our organization.”\n\nAn uploaded credit agreement takes about 20 minutes to process into a first-pass analysis, followed by an hour or more of human review. BSP has refactored the tool with GPT‑6 Astra, and it is now live in the company-hosted portal.\n\n“The AI is very helpful in collating data, ingesting it, synthesizing analysis, but the ultimate investment decision needs to be made by a human,” he says.\n\nUnderwriting is typically a multi-round process. A round consists of further diligence and a revised memo responding to the investment committee’s questions. Deal timelines range from a few days to a few weeks, so the number of rounds varies. Kumar says, “We feel more confident in our decision making because we have more information at our disposal.”\n\n> “The quality of my analysis has become so much better and so much faster.”\n\n—Anant Kumar, Portfolio Manager, Benefit Street Partners\n\n## Results at a glance\n\n*   Built the first BDC tracker in a day, using Codex for code review; about 10–12 hours total including later additions.\n\n*   Produces a first-pass analysis of a credit agreement in about 20 minutes, followed by an hour or more of human review.\n\n*   Answers committee follow-up questions faster with Codex, often during the meeting, according to Kumar.\n\n## What’s next\n\nBSP is working to connect information across deals. Continuous underwriting is a longer-term aspiration: the team could monitor loans as news happens and examine the effects across its portfolio, rather than re-underwriting only after an event.\n\n“Codex has unlocked my day, because I have many more hours in the day to do more high-level work and less routine work,” says Kumar.",
-      "contentZh": "",
-      "titleZh": "",
-      "summaryZh": "",
-      "translationStatus": "pending",
-      "publishedAt": "2026-10-16T00:00:00.000Z",
-      "url": "https://openai.com/index/benefit-street-partners",
-      "collectedAt": "2026-12-10T17:43:37.572Z"
+      "collectedAt": "2026-12-11T19:00:08.658Z"
     },
     {
       "id": "64b4b57c169ea93d3501",
@@ -2498,7 +2532,24 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
-      "collectedAt": "2026-12-10T17:43:37.572Z"
+      "collectedAt": "2026-12-11T19:00:08.658Z"
+    },
+    {
+      "id": "29c23cec52be23e1fea0",
+      "sourceId": "openai-news",
+      "company": "OpenAI",
+      "product": "GPT",
+      "kind": "news",
+      "title": "Benefit Street Partners answers questions faster with Codex",
+      "summary": "Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex for code review and faster follow-ups.",
+      "content": "At Benefit Street Partners, a credit-focused investment manager, answering an investment committee’s follow-up questions used to take days or weeks. Portfolio manager Anant Kumar says analysts can now turn a round of comments in a day with Codex, and often answer questions during the meeting itself. BSP is using these tools to add more review capacity and rigor to underwriting within the same timeframe, rather than to do more deals.\n\n> “I’ve gone from being just an analyst and a portfolio manager to being a developer as well now. I can build things.”\n\n—Anant Kumar, Portfolio Manager, Benefit Street Partners\n\n## Building his own dashboards\n\nTo create a dashboard he could share with colleagues, Kumar used to need someone with software expertise to build a website and pull in the data. Now he builds his own tools, using AI to draft code and review it for errors.\n\nHis tracker uses public SEC filings from business development companies (BDCs) to compare how firms value the same loan. The team can see how its marks compare with other holders’ valuations.\n\nKumar built the tracker and used Codex for code review. The first version took a day. After adding features and refining the interface over subsequent weeks, he estimates total development time at 10–12 hours total.\n\n## Building a credit agreement analyzer\n\nKumar’s other tool analyzes credit agreements, which are often 300 pages or longer. Investors need to find clauses that could shift value away from lenders, a task that previously meant asking outside counsel to work through the agreement page by page. Kumar brought together memos from leading law firms on clauses and risks to watch for. He describes the analyzer as a “second brain within our organization.”\n\nAn uploaded credit agreement takes about 20 minutes to process into a first-pass analysis, followed by an hour or more of human review. BSP has refactored the tool with GPT‑6 Astra, and it is now live in the company-hosted portal.\n\n“The AI is very helpful in collating data, ingesting it, synthesizing analysis, but the ultimate investment decision needs to be made by a human,” he says.\n\nUnderwriting is typically a multi-round process. A round consists of further diligence and a revised memo responding to the investment committee’s questions. Deal timelines range from a few days to a few weeks, so the number of rounds varies. Kumar says, “We feel more confident in our decision making because we have more information at our disposal.”\n\n> “The quality of my analysis has become so much better and so much faster.”\n\n—Anant Kumar, Portfolio Manager, Benefit Street Partners\n\n## Results at a glance\n\n*   Built the first BDC tracker in a day, using Codex for code review; about 10–12 hours total including later additions.\n\n*   Produces a first-pass analysis of a credit agreement in about 20 minutes, followed by an hour or more of human review.\n\n*   Answers committee follow-up questions faster with Codex, often during the meeting, according to Kumar.\n\n## What’s next\n\nBSP is working to connect information across deals. Continuous underwriting is a longer-term aspiration: the team could monitor loans as news happens and examine the effects across its portfolio, rather than re-underwriting only after an event.\n\n“Codex has unlocked my day, because I have many more hours in the day to do more high-level work and less routine work,” says Kumar.",
+      "contentZh": "",
+      "titleZh": "",
+      "summaryZh": "",
+      "translationStatus": "pending",
+      "publishedAt": "2026-10-16T00:00:00.000Z",
+      "url": "https://openai.com/index/benefit-street-partners",
+      "collectedAt": "2026-12-11T19:00:08.658Z"
     },
     {
       "id": "4ed6df5c15d558fd63cd",
@@ -2515,7 +2566,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-15T19:00:00.000Z",
       "url": "https://openai.com/index/introducing-the-rosalind-academic-plan",
-      "collectedAt": "2026-12-10T17:43:37.572Z"
+      "collectedAt": "2026-12-11T19:00:08.658Z"
     },
     {
       "id": "18610e08c678bc8aded1",
@@ -2532,7 +2583,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-15T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.702Z"
+      "collectedAt": "2026-12-11T19:00:09.414Z"
     },
     {
       "id": "ae07909e220d84ba5298",
@@ -2549,7 +2600,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-14T12:00:00.000Z",
       "url": "https://openai.com/index/amp-beyond-coding",
-      "collectedAt": "2026-12-10T17:43:37.572Z"
+      "collectedAt": "2026-12-11T19:00:08.658Z"
     },
     {
       "id": "5af941d3347cd0b31e08",
@@ -2566,7 +2617,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-14T07:00:00.000Z",
       "url": "https://openai.com/index/third-moment-research",
-      "collectedAt": "2026-12-10T17:43:37.573Z"
+      "collectedAt": "2026-12-11T19:00:08.659Z"
     },
     {
       "id": "6725a25b1257a6d7abcf",
@@ -2583,7 +2634,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-14T02:00:14.000Z",
       "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
-      "collectedAt": "2026-12-10T17:43:40.036Z"
+      "collectedAt": "2026-12-11T19:00:10.272Z"
     },
     {
       "id": "d6c85c4d2f3339abada7",
@@ -2600,7 +2651,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-14T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.702Z"
+      "collectedAt": "2026-12-11T19:00:09.415Z"
     },
     {
       "id": "ca02af101726c5e29829",
@@ -2617,7 +2668,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-13T19:43:07.000Z",
       "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
-      "collectedAt": "2026-12-10T17:43:40.036Z"
+      "collectedAt": "2026-12-11T19:00:10.272Z"
     },
     {
       "id": "79730454c4a0d9bd4cd0",
@@ -2634,7 +2685,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-13T16:01:58.000Z",
       "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
-      "collectedAt": "2026-12-10T17:43:40.036Z"
+      "collectedAt": "2026-12-11T19:00:10.272Z"
     },
     {
       "id": "812075165a6f703bcf0c",
@@ -2651,7 +2702,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-13T16:01:52.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
-      "collectedAt": "2026-12-10T17:43:40.036Z"
+      "collectedAt": "2026-12-11T19:00:10.272Z"
     },
     {
       "id": "88d109f9ffb73d1e9149",
@@ -2668,7 +2719,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-13T12:00:00.000Z",
       "url": "https://openai.com/index/higgsfield-longer-videos-voice",
-      "collectedAt": "2026-12-10T17:43:37.573Z"
+      "collectedAt": "2026-12-11T19:00:08.659Z"
     },
     {
       "id": "c3e57db0842e8aa78965",
@@ -2685,7 +2736,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-13T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-10T17:43:39.063Z"
+      "collectedAt": "2026-12-11T19:00:09.696Z"
     },
     {
       "id": "6e4f5b7a123143776f19",
@@ -2702,7 +2753,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-09T07:00:00.000Z",
       "url": "https://openai.com/index/asana-browser-agent",
-      "collectedAt": "2026-12-10T17:43:37.574Z"
+      "collectedAt": "2026-12-11T19:00:08.660Z"
     },
     {
       "id": "42e888a7cc19b4d85cd0",
@@ -2719,7 +2770,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-09T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.709Z"
+      "collectedAt": "2026-12-11T19:00:09.421Z"
     },
     {
       "id": "ea6e3024027050fefc4a",
@@ -2736,7 +2787,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-08T16:00:00.000Z",
       "url": "https://openai.com/index/oracle",
-      "collectedAt": "2026-12-10T17:43:37.574Z"
+      "collectedAt": "2026-12-11T19:00:08.660Z"
     },
     {
       "id": "5e179cf9fc5230516601",
@@ -2753,7 +2804,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-08T12:00:00.000Z",
       "url": "https://openai.com/index/pollo-ai",
-      "collectedAt": "2026-12-10T17:43:37.574Z"
+      "collectedAt": "2026-12-11T19:00:08.660Z"
     },
     {
       "id": "f45224b70875029b06cb",
@@ -2770,7 +2821,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-08T12:00:00.000Z",
       "url": "https://openai.com/index/legalon-halves-codex-costs",
-      "collectedAt": "2026-12-10T17:43:37.574Z"
+      "collectedAt": "2026-12-11T19:00:08.660Z"
     },
     {
       "id": "b00b251fbd09fd510cf8",
@@ -2787,7 +2838,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-08T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.710Z"
+      "collectedAt": "2026-12-11T19:00:09.422Z"
     },
     {
       "id": "053572bc3d224707807d",
@@ -2804,7 +2855,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-07T12:00:00.000Z",
       "url": "https://openai.com/index/teens-learn-and-plan",
-      "collectedAt": "2026-12-10T17:43:37.575Z"
+      "collectedAt": "2026-12-11T19:00:08.660Z"
     },
     {
       "id": "e570b3aeb15445d9fd65",
@@ -2821,7 +2872,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-07T07:00:00.000Z",
       "url": "https://openai.com/index/radisson",
-      "collectedAt": "2026-12-10T17:43:37.575Z"
+      "collectedAt": "2026-12-11T19:00:08.661Z"
     },
     {
       "id": "44e7004c56ab653cde6e",
@@ -2838,7 +2889,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-07T00:00:00.000Z",
       "url": "https://openai.com/index/gpt-6-for-everyone",
-      "collectedAt": "2026-12-10T17:43:37.575Z"
+      "collectedAt": "2026-12-11T19:00:08.661Z"
     },
     {
       "id": "02a4f216cde7ea519cea",
@@ -2855,7 +2906,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-07T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.710Z"
+      "collectedAt": "2026-12-11T19:00:09.422Z"
     },
     {
       "id": "bb24fa22c53afbb99a4c",
@@ -2872,7 +2923,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-06T19:57:04.000Z",
       "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
-      "collectedAt": "2026-12-10T17:43:40.036Z"
+      "collectedAt": "2026-12-11T19:00:10.272Z"
     },
     {
       "id": "2fb1d1aa61471ba7fc18",
@@ -2889,7 +2940,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-06T16:00:00.000Z",
       "url": "https://openai.com/index/atlassian-partnership",
-      "collectedAt": "2026-12-10T17:43:37.576Z"
+      "collectedAt": "2026-12-11T19:00:08.661Z"
     },
     {
       "id": "d08e77e6d7627ad2dedc",
@@ -2906,7 +2957,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-06T12:00:00.000Z",
       "url": "https://openai.com/index/jump-trading",
-      "collectedAt": "2026-12-10T17:43:37.575Z"
+      "collectedAt": "2026-12-11T19:00:08.661Z"
     },
     {
       "id": "f468f3b992b29140bb8c",
@@ -2923,7 +2974,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-06T12:00:00.000Z",
       "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
-      "collectedAt": "2026-12-10T17:43:37.575Z"
+      "collectedAt": "2026-12-11T19:00:08.661Z"
     },
     {
       "id": "bdb33ded96b07020b0fa",
@@ -2940,7 +2991,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-06T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.711Z"
+      "collectedAt": "2026-12-11T19:00:09.422Z"
     },
     {
       "id": "aa83e0567f81baa77a53",
@@ -2957,7 +3008,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-05T10:00:00.000Z",
       "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
-      "collectedAt": "2026-12-10T17:43:37.576Z"
+      "collectedAt": "2026-12-11T19:00:08.662Z"
     },
     {
       "id": "59441074197a9d52b588",
@@ -2974,7 +3025,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-05T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.711Z"
+      "collectedAt": "2026-12-11T19:00:09.423Z"
     },
     {
       "id": "384626120891883ee8e2",
@@ -2991,7 +3042,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-02T16:15:00.000Z",
       "url": "https://openai.com/index/practical-guide-building-gpt-6",
-      "collectedAt": "2026-12-10T17:43:37.576Z"
+      "collectedAt": "2026-12-11T19:00:08.662Z"
     },
     {
       "id": "b4075fea819f5adf3283",
@@ -3008,7 +3059,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-02T00:00:00.000Z",
       "url": "https://openai.com/index/chatham-financial",
-      "collectedAt": "2026-12-10T17:43:37.576Z"
+      "collectedAt": "2026-12-11T19:00:08.662Z"
     },
     {
       "id": "f1ee3e7d0793c6d93b3a",
@@ -3025,7 +3076,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-01T16:00:00.000Z",
       "url": "https://openai.com/index/albertsons-reimagining-retail",
-      "collectedAt": "2026-12-10T17:43:37.576Z"
+      "collectedAt": "2026-12-11T19:00:08.662Z"
     },
     {
       "id": "13ae9b523ea82b817626",
@@ -3042,7 +3093,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-01T00:00:00.000Z",
       "url": "https://openai.com/index/the-den-family-social",
-      "collectedAt": "2026-12-10T17:43:37.577Z"
+      "collectedAt": "2026-12-11T19:00:08.662Z"
     },
     {
       "id": "7a981bb6a8fec202e200",
@@ -3059,7 +3110,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-01T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.711Z"
+      "collectedAt": "2026-12-11T19:00:09.423Z"
     },
     {
       "id": "29505882ef55b3b17452",
@@ -3076,7 +3127,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-30T20:01:45.000Z",
       "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
-      "collectedAt": "2026-12-10T17:43:40.036Z"
+      "collectedAt": "2026-12-11T19:00:10.273Z"
     },
     {
       "id": "7b79633fb1d94ee1fafd",
@@ -3093,7 +3144,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-30T10:30:00.000Z",
       "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
-      "collectedAt": "2026-12-10T17:43:37.577Z"
+      "collectedAt": "2026-12-11T19:00:08.662Z"
     },
     {
       "id": "7a44f16e721d71f3a40a",
@@ -3110,7 +3161,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-30T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.711Z"
+      "collectedAt": "2026-12-11T19:00:09.423Z"
     },
     {
       "id": "14a93593dd29d9cce2e2",
@@ -3127,7 +3178,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-30T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-10T17:43:39.063Z"
+      "collectedAt": "2026-12-11T19:00:09.696Z"
     },
     {
       "id": "dec3c56087ecf835f793",
@@ -3144,7 +3195,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-29T17:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-1-sol",
-      "collectedAt": "2026-12-10T17:43:37.577Z"
+      "collectedAt": "2026-12-11T19:00:08.663Z"
     },
     {
       "id": "b1be4275e9b1957a480b",
@@ -3161,7 +3212,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-29T10:00:00.000Z",
       "url": "https://openai.com/index/devday-2026-recap",
-      "collectedAt": "2026-12-10T17:43:37.577Z"
+      "collectedAt": "2026-12-11T19:00:08.663Z"
     },
     {
       "id": "8aba59a84f4991b7e02f",
@@ -3178,24 +3229,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-29T00:00:00.000Z",
       "url": "https://openai.com/index/introducing-dots",
-      "collectedAt": "2026-12-10T17:43:37.577Z"
-    },
-    {
-      "id": "fb33ffedd2ef1f33358e",
-      "sourceId": "openai-news",
-      "company": "OpenAI",
-      "product": "GPT",
-      "kind": "news",
-      "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
-      "summary": "GPT-6 Astra completed a 50-tab tax workbook twice as fast as GPT-5.6 Sol, and its stronger understanding of user intent gives Basis more confidence in real-world use.",
-      "content": "[Basis⁠(opens in a new window)](https://www.getbasis.ai/) builds AI agents to automate much of the manual work that accountants do each day, helping them shift their time from repetitive tasks to strategic work. The company’s research focuses on agents that can reliably complete long tasks, and with GPT‑6 Astra, it’s seeing a stronger understanding of what accountants want to accomplish.\n\n> “GPT-6 Astra does a better job of really understanding the intent of the user and the problem.”\n\n—Mitch Troyanovsky, Co-founder, Basis\n\n## Completing a 50-tab tax workbook in half the time\n\nBasis compared GPT‑6 Astra and GPT‑5.6 Sol on a complicated tax workbook with 50 tabs. The task was to complete the workbook accurately and reliably, and GPT‑6 Astra was markedly faster.\n\n> “GPT-6 Astra is able to complete that workbook in half the time that GPT-5.6 Sol is able to.”\n\n—Mitch Troyanovsky, Co-founder, Basis\n\nBasis also noted that GPT‑6 Astra makes better decisions at the start of a task, helping Basis’s agents take a more direct path through the work with less time spent correcting mistakes. Troyanovsky says that also makes the model more efficient in its use of tokens.\n\n## Matching reasoning effort to the task\n\nBasis also has GPT‑6 Astra adjust how much reasoning it uses as a task progresses, dialing up computation when a step is difficult, and using less when a step is easier. The model can make these adjustments while keeping its cache intact. Troyanovsky says this helps reduce cost and response time, making long-running tasks more economical for Basis and its customers.\n\n## Building confidence in real-world use\n\nBasis saw about a 20% improvement in its internal evaluation scores with GPT‑6 Astra, driven by better understanding of user intent, including when to ask questions, flag assumptions, and follow instructions.\n\nBasis evaluates how its agents work and their final answers, including whether they follow templates, consult primary sources for tax questions, and check their own work. GPT‑6 Astra can infer these expectations from a broader context, with fewer explicit instructions.\n\nThat reduces the need for Basis to write rules for individual situations and gives the team more confidence that its agents can handle situations beyond those covered in internal tests.",
-      "contentZh": "",
-      "titleZh": "",
-      "summaryZh": "",
-      "translationStatus": "pending",
-      "publishedAt": "2026-09-28T00:00:00.000Z",
-      "url": "https://openai.com/index/basis-tax-workbook-with-astra",
-      "collectedAt": "2026-12-10T17:43:37.578Z"
+      "collectedAt": "2026-12-11T19:00:08.663Z"
     },
     {
       "id": "3d0c36ffbad6ec0487a6",
@@ -3212,7 +3246,24 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-28T00:00:00.000Z",
       "url": "https://openai.com/form/codex-originals",
-      "collectedAt": "2026-12-10T17:43:37.578Z"
+      "collectedAt": "2026-12-11T19:00:08.663Z"
+    },
+    {
+      "id": "fb33ffedd2ef1f33358e",
+      "sourceId": "openai-news",
+      "company": "OpenAI",
+      "product": "GPT",
+      "kind": "news",
+      "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
+      "summary": "GPT-6 Astra completed a 50-tab tax workbook twice as fast as GPT-5.6 Sol, and its stronger understanding of user intent gives Basis more confidence in real-world use.",
+      "content": "[Basis⁠(opens in a new window)](https://www.getbasis.ai/) builds AI agents to automate much of the manual work that accountants do each day, helping them shift their time from repetitive tasks to strategic work. The company’s research focuses on agents that can reliably complete long tasks, and with GPT‑6 Astra, it’s seeing a stronger understanding of what accountants want to accomplish.\n\n> “GPT-6 Astra does a better job of really understanding the intent of the user and the problem.”\n\n—Mitch Troyanovsky, Co-founder, Basis\n\n## Completing a 50-tab tax workbook in half the time\n\nBasis compared GPT‑6 Astra and GPT‑5.6 Sol on a complicated tax workbook with 50 tabs. The task was to complete the workbook accurately and reliably, and GPT‑6 Astra was markedly faster.\n\n> “GPT-6 Astra is able to complete that workbook in half the time that GPT-5.6 Sol is able to.”\n\n—Mitch Troyanovsky, Co-founder, Basis\n\nBasis also noted that GPT‑6 Astra makes better decisions at the start of a task, helping Basis’s agents take a more direct path through the work with less time spent correcting mistakes. Troyanovsky says that also makes the model more efficient in its use of tokens.\n\n## Matching reasoning effort to the task\n\nBasis also has GPT‑6 Astra adjust how much reasoning it uses as a task progresses, dialing up computation when a step is difficult, and using less when a step is easier. The model can make these adjustments while keeping its cache intact. Troyanovsky says this helps reduce cost and response time, making long-running tasks more economical for Basis and its customers.\n\n## Building confidence in real-world use\n\nBasis saw about a 20% improvement in its internal evaluation scores with GPT‑6 Astra, driven by better understanding of user intent, including when to ask questions, flag assumptions, and follow instructions.\n\nBasis evaluates how its agents work and their final answers, including whether they follow templates, consult primary sources for tax questions, and check their own work. GPT‑6 Astra can infer these expectations from a broader context, with fewer explicit instructions.\n\nThat reduces the need for Basis to write rules for individual situations and gives the team more confidence that its agents can handle situations beyond those covered in internal tests.",
+      "contentZh": "",
+      "titleZh": "",
+      "summaryZh": "",
+      "translationStatus": "pending",
+      "publishedAt": "2026-09-28T00:00:00.000Z",
+      "url": "https://openai.com/index/basis-tax-workbook-with-astra",
+      "collectedAt": "2026-12-11T19:00:08.664Z"
     },
     {
       "id": "fc6af36a46b4e2940d27",
@@ -3229,7 +3280,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-28T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.712Z"
+      "collectedAt": "2026-12-11T19:00:09.424Z"
     },
     {
       "id": "958634143951a5262875",
@@ -3246,7 +3297,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-25T19:00:00.000Z",
       "url": "https://openai.com/index/proaction",
-      "collectedAt": "2026-12-10T17:43:37.578Z"
+      "collectedAt": "2026-12-11T19:00:08.664Z"
     },
     {
       "id": "908b229b34ef0eca1c2c",
@@ -3263,7 +3314,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-25T07:00:00.000Z",
       "url": "https://openai.com/index/lowes",
-      "collectedAt": "2026-12-10T17:43:37.579Z"
+      "collectedAt": "2026-12-11T19:00:08.664Z"
     },
     {
       "id": "5e679411e8795fb41661",
@@ -3280,7 +3331,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-25T00:00:00.000Z",
       "url": "https://openai.com/index/wayfair",
-      "collectedAt": "2026-12-10T17:43:37.579Z"
+      "collectedAt": "2026-12-11T19:00:08.664Z"
     },
     {
       "id": "20a747dfc11440658478",
@@ -3297,7 +3348,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-24T16:20:39.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
-      "collectedAt": "2026-12-10T17:43:40.037Z"
+      "collectedAt": "2026-12-11T19:00:10.273Z"
     },
     {
       "id": "656525516449cb970c4b",
@@ -3314,7 +3365,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-24T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.712Z"
+      "collectedAt": "2026-12-11T19:00:09.424Z"
     },
     {
       "id": "195c546c2f499ad7a563",
@@ -3331,7 +3382,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T15:25:14.000Z",
       "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
-      "collectedAt": "2026-12-10T17:43:40.037Z"
+      "collectedAt": "2026-12-11T19:00:10.273Z"
     },
     {
       "id": "d84366078f8a35d69fd8",
@@ -3348,24 +3399,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T12:00:00.000Z",
       "url": "https://openai.com/index/ringg",
-      "collectedAt": "2026-12-10T17:43:37.579Z"
-    },
-    {
-      "id": "d19836357705e0f3bb0f",
-      "sourceId": "openai-news",
-      "company": "OpenAI",
-      "product": "GPT",
-      "kind": "news",
-      "title": "Harvey turns legal context into stronger drafts with GPT-6 Astra",
-      "summary": "GPT-6 Astra produces more structured, context-aware legal documents, freeing lawyers to focus on strategy.",
-      "content": "Harvey helps law firms and in-house legal teams securely deploy AI across complex legal workflows, from litigation to mergers. Its customers use Harvey to turn vast amounts of information into complex legal documents. With GPT‑6 Astra, Harvey can bring more context into the drafting process and generate more structured outputs.\n\n> “We can give more context to the model and produce better and better structured outputs.”\n\n—Gabe Pereyra, Cofounder and President, Harvey\n\n## Getting more complete documents with better formatting\n\nHarvey uses GPT‑6 Astra to help lawyers analyze, synthesize, and draft from the information that shapes a matter, including court information, law firm documents, case law research, and other sources of legal context.\n\nCompared with other models, Harvey has seen substantial improvements in document formatting and context awareness with GPT‑6 Astra, helping customers get more complete documents that better reflect the material behind them.\n\n## Bringing lawyers’ preferences into the drafting process\n\nHarvey’s memory panel brings individual preferences directly into the drafting workflow. A lawyer can encode preferences such as using numbered lists, prioritizing EDGAR as a source, or color coding issues by priority.\n\nThose preferences appear alongside the source material and the draft memorandum, giving the lawyer a clearer way to guide the output. Because GPT‑6 Astra can process more context, Harvey can produce higher-quality legal documents while customers focus more of their time on strategy.",
-      "contentZh": "",
-      "titleZh": "",
-      "summaryZh": "",
-      "translationStatus": "pending",
-      "publishedAt": "2026-09-23T12:00:00.000Z",
-      "url": "https://openai.com/index/harvey-from-context-to-confidence-with-astra",
-      "collectedAt": "2026-12-10T17:43:37.579Z"
+      "collectedAt": "2026-12-11T19:00:08.664Z"
     },
     {
       "id": "98d49239d16302a79008",
@@ -3382,7 +3416,24 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T12:00:00.000Z",
       "url": "https://openai.com/index/invideo-builds-with-gpt-6-astra",
-      "collectedAt": "2026-12-10T17:43:37.579Z"
+      "collectedAt": "2026-12-11T19:00:08.665Z"
+    },
+    {
+      "id": "d19836357705e0f3bb0f",
+      "sourceId": "openai-news",
+      "company": "OpenAI",
+      "product": "GPT",
+      "kind": "news",
+      "title": "Harvey turns legal context into stronger drafts with GPT-6 Astra",
+      "summary": "GPT-6 Astra produces more structured, context-aware legal documents, freeing lawyers to focus on strategy.",
+      "content": "Harvey helps law firms and in-house legal teams securely deploy AI across complex legal workflows, from litigation to mergers. Its customers use Harvey to turn vast amounts of information into complex legal documents. With GPT‑6 Astra, Harvey can bring more context into the drafting process and generate more structured outputs.\n\n> “We can give more context to the model and produce better and better structured outputs.”\n\n—Gabe Pereyra, Cofounder and President, Harvey\n\n## Getting more complete documents with better formatting\n\nHarvey uses GPT‑6 Astra to help lawyers analyze, synthesize, and draft from the information that shapes a matter, including court information, law firm documents, case law research, and other sources of legal context.\n\nCompared with other models, Harvey has seen substantial improvements in document formatting and context awareness with GPT‑6 Astra, helping customers get more complete documents that better reflect the material behind them.\n\n## Bringing lawyers’ preferences into the drafting process\n\nHarvey’s memory panel brings individual preferences directly into the drafting workflow. A lawyer can encode preferences such as using numbered lists, prioritizing EDGAR as a source, or color coding issues by priority.\n\nThose preferences appear alongside the source material and the draft memorandum, giving the lawyer a clearer way to guide the output. Because GPT‑6 Astra can process more context, Harvey can produce higher-quality legal documents while customers focus more of their time on strategy.",
+      "contentZh": "",
+      "titleZh": "",
+      "summaryZh": "",
+      "translationStatus": "pending",
+      "publishedAt": "2026-09-23T12:00:00.000Z",
+      "url": "https://openai.com/index/harvey-from-context-to-confidence-with-astra",
+      "collectedAt": "2026-12-11T19:00:08.665Z"
     },
     {
       "id": "c7ba4d1eb147cdd66b38",
@@ -3399,7 +3450,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T02:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
-      "collectedAt": "2026-12-10T17:43:37.580Z"
+      "collectedAt": "2026-12-11T19:00:08.665Z"
     },
     {
       "id": "b6ef8483976563d9823c",
@@ -3416,7 +3467,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T01:00:00.000Z",
       "url": "https://openai.com/index/airbnb-gpt-6-astra",
-      "collectedAt": "2026-12-10T17:43:37.580Z"
+      "collectedAt": "2026-12-11T19:00:08.666Z"
     },
     {
       "id": "cf8033ba83eec6a8c148",
@@ -3433,7 +3484,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.712Z"
+      "collectedAt": "2026-12-11T19:00:09.424Z"
     },
     {
       "id": "0e12b4f460d98cac8731",
@@ -3450,7 +3501,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-22T21:00:00.000Z",
       "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
-      "collectedAt": "2026-12-10T17:43:37.580Z"
+      "collectedAt": "2026-12-11T19:00:08.666Z"
     },
     {
       "id": "0299d0ca3df23eb91bfb",
@@ -3467,7 +3518,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-22T18:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
-      "collectedAt": "2026-12-10T17:43:37.581Z"
+      "collectedAt": "2026-12-11T19:00:08.666Z"
     },
     {
       "id": "4e2d2a2c5ea855512c7e",
@@ -3484,7 +3535,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-22T12:00:00.000Z",
       "url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
-      "collectedAt": "2026-12-10T17:43:37.581Z"
+      "collectedAt": "2026-12-11T19:00:08.666Z"
     },
     {
       "id": "25f4610d8559fb3e7ae8",
@@ -3501,7 +3552,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-22T00:00:00.000Z",
       "url": "https://openai.com/index/priorities-principles-third-party-assessments",
-      "collectedAt": "2026-12-10T17:43:37.581Z"
+      "collectedAt": "2026-12-11T19:00:08.667Z"
     },
     {
       "id": "4e5cbe8e0247f025a726",
@@ -3518,7 +3569,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-22T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.713Z"
+      "collectedAt": "2026-12-11T19:00:09.424Z"
     },
     {
       "id": "9b5d95c2825df000aa2b",
@@ -3535,7 +3586,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-21T12:00:00.000Z",
       "url": "https://openai.com/index/higgsfield-from-prompt-to-production-with-astra",
-      "collectedAt": "2026-12-10T17:43:37.581Z"
+      "collectedAt": "2026-12-11T19:00:08.667Z"
     },
     {
       "id": "132e637062c60e5185cf",
@@ -3552,7 +3603,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-21T00:00:00.000Z",
       "url": "https://openai.com/index/v7",
-      "collectedAt": "2026-12-10T17:43:37.582Z"
+      "collectedAt": "2026-12-11T19:00:08.668Z"
     },
     {
       "id": "cf45b7445432b183ccd7",
@@ -3569,7 +3620,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-18T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.713Z"
+      "collectedAt": "2026-12-11T19:00:09.425Z"
     },
     {
       "id": "99698296f3d481cb3012",
@@ -3586,7 +3637,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-17T12:00:00.000Z",
       "url": "https://openai.com/index/cooley-gopublic",
-      "collectedAt": "2026-12-10T17:43:37.582Z"
+      "collectedAt": "2026-12-11T19:00:08.668Z"
     },
     {
       "id": "3db286bcd9ddd5e690c5",
@@ -3603,7 +3654,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-16T17:00:00.000Z",
       "url": "https://openai.com/index/model-misalignment-reporting-framework",
-      "collectedAt": "2026-12-10T17:43:37.584Z"
+      "collectedAt": "2026-12-11T19:00:08.669Z"
     },
     {
       "id": "11eaf0d915ce57f2e5dc",
@@ -3620,7 +3671,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-16T16:00:00.000Z",
       "url": "https://openai.com/index/helping-older-adults-use-ai-in-everyday-life",
-      "collectedAt": "2026-12-10T17:43:37.583Z"
+      "collectedAt": "2026-12-11T19:00:08.669Z"
     },
     {
       "id": "b458adf1e7325b78ff00",
@@ -3637,7 +3688,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-16T13:00:00.000Z",
       "url": "https://openai.com/index/reimagining-advertising-with-ai",
-      "collectedAt": "2026-12-10T17:43:37.583Z"
+      "collectedAt": "2026-12-11T19:00:08.669Z"
     },
     {
       "id": "2dbb90206bf7febc30df",
@@ -3654,7 +3705,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-16T12:00:00.000Z",
       "url": "https://openai.com/index/hex-gpt-6-astra",
-      "collectedAt": "2026-12-10T17:43:37.583Z"
+      "collectedAt": "2026-12-11T19:00:08.669Z"
     },
     {
       "id": "d7974b87b16b68185695",
@@ -3671,7 +3722,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-16T12:00:00.000Z",
       "url": "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
-      "collectedAt": "2026-12-10T17:43:37.584Z"
+      "collectedAt": "2026-12-11T19:00:08.669Z"
     },
     {
       "id": "6027ab1cfd832c602065",
@@ -3688,7 +3739,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-15T17:05:57.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking/",
-      "collectedAt": "2026-12-10T17:43:40.037Z"
+      "collectedAt": "2026-12-11T19:00:10.273Z"
     },
     {
       "id": "7b83739b7d5f1c944f9f",
@@ -3705,7 +3756,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-14T12:00:00.000Z",
       "url": "https://openai.com/index/fyxer",
-      "collectedAt": "2026-12-10T17:43:37.585Z"
+      "collectedAt": "2026-12-11T19:00:08.669Z"
     },
     {
       "id": "a4651d8dabcdcb00db87",
@@ -3722,7 +3773,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-14T00:00:00.000Z",
       "url": "https://openai.com/index/perplexity-improving-accuracy-with-astra",
-      "collectedAt": "2026-12-10T17:43:37.585Z"
+      "collectedAt": "2026-12-11T19:00:08.670Z"
     },
     {
       "id": "e63da132a40e17f8c5e1",
@@ -3739,7 +3790,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-14T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-10T17:43:38.714Z"
+      "collectedAt": "2026-12-11T19:00:09.425Z"
     },
     {
       "id": "98d7349379f3f9e1561b",
@@ -3756,7 +3807,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-09-10T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-10T17:43:41.619Z"
+      "collectedAt": "2026-12-11T19:00:13.611Z"
     },
     {
       "id": "fb3550ee043ce3089dfb",
@@ -3773,7 +3824,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-08-21T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-10T17:43:41.620Z"
+      "collectedAt": "2026-12-11T19:00:13.612Z"
     },
     {
       "id": "68c4c83c983d7ad01b30",
@@ -3790,7 +3841,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-08-13T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-10T17:43:41.620Z"
+      "collectedAt": "2026-12-11T19:00:13.612Z"
     },
     {
       "id": "af15e83e5c304730063b",
@@ -3807,7 +3858,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-07-31T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-10T17:43:41.620Z"
+      "collectedAt": "2026-12-11T19:00:13.613Z"
     },
     {
       "id": "118693cb868e1641c9c1",
@@ -3824,7 +3875,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-04-24T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-10T17:43:41.621Z"
+      "collectedAt": "2026-12-11T19:00:13.613Z"
     }
   ]
 }
