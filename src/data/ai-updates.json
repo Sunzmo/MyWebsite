@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T09:00:36.470Z",
+  "updatedAt": "2026-12-21T10:05:02.368Z",
   "sources": [
     {
       "id": "openai-news",
@@ -47,8 +47,8 @@
     {
       "id": "deepseek-api",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "status": "error",
-      "message": "522 Connection Timeout with Origin Server"
+      "status": "ok",
+      "count": 24
     }
   ],
   "entries": [
@@ -67,7 +67,7 @@
       "translationStatus": "pending",
       "publishedAt": "2027-02-16T00:00:00.000Z",
       "url": "https://support.claude.com/en/articles/12138966-release-notes",
-      "collectedAt": "2026-12-20T08:59:42.203Z"
+      "collectedAt": "2026-12-21T10:04:59.328Z"
     },
     {
       "id": "167e80589c0e7afaf8dc",
@@ -84,7 +84,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-18T11:30:00.000Z",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "collectedAt": "2026-12-20T08:59:41.877Z"
+      "collectedAt": "2026-12-21T10:04:58.911Z"
     },
     {
       "id": "e5ff864d59f6c22e38b4",
@@ -101,7 +101,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-18T08:00:00.000Z",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "collectedAt": "2026-12-20T08:59:41.877Z"
+      "collectedAt": "2026-12-21T10:04:58.913Z"
     },
     {
       "id": "ee50ee30cc1f5e6542a1",
@@ -118,7 +118,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-18T08:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "collectedAt": "2026-12-20T08:59:41.878Z"
+      "collectedAt": "2026-12-21T10:04:58.914Z"
     },
     {
       "id": "b0cd53ce1a515fc551f8",
@@ -135,7 +135,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "collectedAt": "2026-12-20T08:59:41.879Z"
+      "collectedAt": "2026-12-21T10:04:58.915Z"
     },
     {
       "id": "e0c9e50576236701c9a3",
@@ -152,7 +152,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/qodo",
-      "collectedAt": "2026-12-20T08:59:41.879Z"
+      "collectedAt": "2026-12-21T10:04:58.915Z"
     },
     {
       "id": "0474cca4d6b5c9b22826",
@@ -169,7 +169,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "url": "https://openai.com/index/market-beyond-your-means",
-      "collectedAt": "2026-12-20T08:59:41.879Z"
+      "collectedAt": "2026-12-21T10:04:58.915Z"
     },
     {
       "id": "1af07dceaa9caff6740e",
@@ -186,7 +186,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "url": "https://openai.com/index/faster-inference-with-etched",
-      "collectedAt": "2026-12-20T08:59:41.880Z"
+      "collectedAt": "2026-12-21T10:04:58.916Z"
     },
     {
       "id": "66fa8ca64785af6417e2",
@@ -203,7 +203,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.624Z"
+      "collectedAt": "2026-12-21T10:04:59.837Z"
     },
     {
       "id": "9f2c34ff37623aaadecd",
@@ -220,7 +220,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-17T17:00:00.000Z",
       "url": "https://openai.com/index/global-post-election-report",
-      "collectedAt": "2026-12-20T08:59:41.880Z"
+      "collectedAt": "2026-12-21T10:04:58.916Z"
     },
     {
       "id": "193501e03f436b678627",
@@ -237,7 +237,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-17T17:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "collectedAt": "2026-12-20T08:59:44.273Z"
+      "collectedAt": "2026-12-21T10:05:01.022Z"
     },
     {
       "id": "2f00776a0108af7b0f47",
@@ -254,7 +254,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/perfectted",
-      "collectedAt": "2026-12-20T08:59:41.881Z"
+      "collectedAt": "2026-12-21T10:04:58.919Z"
     },
     {
       "id": "da5c852989efb4cead5e",
@@ -271,7 +271,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.625Z"
+      "collectedAt": "2026-12-21T10:04:59.837Z"
     },
     {
       "id": "ed67bc6a36d93a1c9bba",
@@ -288,7 +288,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-16T20:03:38.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "collectedAt": "2026-12-20T08:59:43.988Z"
+      "collectedAt": "2026-12-21T10:05:00.798Z"
     },
     {
       "id": "b22ed07b46c018b0a032",
@@ -305,7 +305,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-16T16:00:35.000Z",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "collectedAt": "2026-12-20T08:59:43.988Z"
+      "collectedAt": "2026-12-21T10:05:00.798Z"
     },
     {
       "id": "6b3e16c28a105856e23f",
@@ -322,7 +322,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-16T16:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "collectedAt": "2026-12-20T08:59:44.273Z"
+      "collectedAt": "2026-12-21T10:05:01.023Z"
     },
     {
       "id": "16f157277b706577be57",
@@ -339,7 +339,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "collectedAt": "2026-12-20T08:59:41.882Z"
+      "collectedAt": "2026-12-21T10:04:58.919Z"
     },
     {
       "id": "5ea1da287eae9c9be523",
@@ -356,7 +356,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.625Z"
+      "collectedAt": "2026-12-21T10:04:59.838Z"
     },
     {
       "id": "604805c8a78d67e02639",
@@ -373,7 +373,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-15T18:00:00.000Z",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "collectedAt": "2026-12-20T08:59:41.883Z"
+      "collectedAt": "2026-12-21T10:04:58.920Z"
     },
     {
       "id": "d3307bcc42eed625fbb0",
@@ -390,7 +390,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-15T17:53:30.000Z",
       "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "collectedAt": "2026-12-20T08:59:43.988Z"
+      "collectedAt": "2026-12-21T10:05:00.798Z"
     },
     {
       "id": "c4bceec7b2bff5893697",
@@ -407,7 +407,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-15T17:30:00.000Z",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "collectedAt": "2026-12-20T08:59:44.273Z"
+      "collectedAt": "2026-12-21T10:05:01.023Z"
     },
     {
       "id": "221a4eaf8456c1e9d042",
@@ -424,7 +424,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-15T09:55:26.000Z",
       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "collectedAt": "2026-12-20T08:59:43.988Z"
+      "collectedAt": "2026-12-21T10:05:00.798Z"
     },
     {
       "id": "f09d8c9175944c0313c9",
@@ -441,7 +441,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-15T08:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "collectedAt": "2026-12-20T08:59:41.883Z"
+      "collectedAt": "2026-12-21T10:04:58.921Z"
     },
     {
       "id": "1fb8ce76b3dd7d8223ac",
@@ -458,7 +458,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.626Z"
+      "collectedAt": "2026-12-21T10:04:59.839Z"
     },
     {
       "id": "4162138298e83b8ae88d",
@@ -475,7 +475,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-20T08:59:42.884Z"
+      "collectedAt": "2026-12-21T10:05:00.095Z"
     },
     {
       "id": "50dc08a08a469b529fed",
@@ -492,24 +492,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-14T18:00:00.000Z",
       "url": "https://openai.com/index/meet-skydive",
-      "collectedAt": "2026-12-20T08:59:41.884Z"
-    },
-    {
-      "id": "bac93d5ec86d901fb86a",
-      "sourceId": "deepseek-api",
-      "company": "DeepSeek",
-      "product": "DeepSeek",
-      "kind": "api",
-      "title": "DeepSeek-V4.1-Flash-1214 更新​",
-      "summary": "DeepSeek-V4.1-Flash-1214 更新​ DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。 性能–耗时帕累托改进 相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升： Terminal Bench 4.1: 61.1 Terminal Bench Science 0.1: 46.5 SWE-sweep: 13.1 OSWorld V2.1: 83.3* THU-ResearchMath: 65.7 说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；OSWorld V2.1 中标*的分数在官方无网子集（82 题）上评测得到，以防止模型联网检索答案；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。 在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。 自动电脑操作（Computer Use） DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。新模型的 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，并适配 DSH CUA、Trycua、Codex CUA 等 Computer Use 后端组合。配置方法见自动电脑操作。 项目构建与自我改进能力增强 以较少的提示和素材参考从零构建完整项目的能力持续提升，包括 3D 建模与视频动态场景重建；模型自我训练所需的算子编写、基础设施与框架设计等能力也得到增强。",
-      "content": "DeepSeek-V4.1-Flash-1214 更新​ DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。 性能–耗时帕累托改进 相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升： Terminal Bench 4.1: 61.1 Terminal Bench Science 0.1: 46.5 SWE-sweep: 13.1 OSWorld V2.1: 83.3* THU-ResearchMath: 65.7 说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；OSWorld V2.1 中标*的分数在官方无网子集（82 题）上评测得到，以防止模型联网检索答案；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。 在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。 自动电脑操作（Computer Use） DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。新模型的 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，并适配 DSH CUA、Trycua、Codex CUA 等 Computer Use 后端组合。配置方法见自动电脑操作。 项目构建与自我改进能力增强 以较少的提示和素材参考从零构建完整项目的能力持续提升，包括 3D 建模与视频动态场景重建；模型自我训练所需的算子编写、基础设施与框架设计等能力也得到增强。",
-      "contentZh": "DeepSeek-V4.1-Flash-1214 更新​ DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。 性能–耗时帕累托改进 相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升： Terminal Bench 4.1: 61.1 Terminal Bench Science 0.1: 46.5 SWE-sweep: 13.1 OSWorld V2.1: 83.3* THU-ResearchMath: 65.7 说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；OSWorld V2.1 中标*的分数在官方无网子集（82 题）上评测得到，以防止模型联网检索答案；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。 在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。 自动电脑操作（Computer Use） DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。新模型的 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，并适配 DSH CUA、Trycua、Codex CUA 等 Computer Use 后端组合。配置方法见自动电脑操作。 项目构建与自我改进能力增强 以较少的提示和素材参考从零构建完整项目的能力持续提升，包括 3D 建模与视频动态场景重建；模型自我训练所需的算子编写、基础设施与框架设计等能力也得到增强。",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 更新​",
-      "summaryZh": "DeepSeek-V4.1-Flash-1214 更新​ DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。 性能–耗时帕累托改进 相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升： Terminal Bench 4.1: 61.1 Terminal Bench Science 0.1: 46.5 SWE-sweep: 13.1 OSWorld V2.1: 83.3* THU-ResearchMath: 65.7 说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；OSWorld V2.1 中标*的分数在官方无网子集（82 题）上评测得到，以防止模型联网检索答案；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。 在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。 自动电脑操作（Computer Use） DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。新模型的 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，并适配 DSH CUA、Trycua、Codex CUA 等 Computer Use 后端组合。配置方法见自动电脑操作。 项目构建与自我改进能力增强 以较少的提示和素材参考从零构建完整项目的能力持续提升，包括 3D 建模与视频动态场景重建；模型自我训练所需的算子编写、基础设施与框架设计等能力也得到增强。",
-      "translationStatus": "translated",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-19T08:54:18.330Z"
+      "collectedAt": "2026-12-21T10:04:58.922Z"
     },
     {
       "id": "27c33faf9066228d01d6",
@@ -526,7 +509,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "collectedAt": "2026-12-20T08:59:41.884Z"
+      "collectedAt": "2026-12-21T10:04:58.922Z"
     },
     {
       "id": "53e33a0db472ff8594e9",
@@ -543,7 +526,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "collectedAt": "2026-12-20T08:59:41.885Z"
+      "collectedAt": "2026-12-21T10:04:58.923Z"
     },
     {
       "id": "91befd593bb65f36153b",
@@ -560,7 +543,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "collectedAt": "2026-12-20T08:59:41.886Z"
+      "collectedAt": "2026-12-21T10:04:58.923Z"
     },
     {
       "id": "9d286e442e227697a0d9",
@@ -577,7 +560,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.626Z"
+      "collectedAt": "2026-12-21T10:04:59.839Z"
     },
     {
       "id": "85bdb80c747b95d3daba",
@@ -594,7 +577,24 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-20T08:59:42.884Z"
+      "collectedAt": "2026-12-21T10:05:00.095Z"
+    },
+    {
+      "id": "bac93d5ec86d901fb86a",
+      "sourceId": "deepseek-api",
+      "company": "DeepSeek",
+      "product": "DeepSeek",
+      "kind": "api",
+      "title": "DeepSeek-V4.1-Flash-1214 更新​",
+      "summary": "DeepSeek-V4.1-Flash-1214 更新​ DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。 性能–耗时帕累托改进 相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升： Terminal Bench 4.1: 61.1 Terminal Bench Science 0.1: 46.5 SWE-sweep: 13.1 OSWorld V2.1: 83.3* THU-ResearchMath: 65.7 说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；OSWorld V2.1 中标*的分数在官方无网子集（82 题）上评测得到，以防止模型联网检索答案；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。 在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。 自动电脑操作（Computer Use） DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。新模型的 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，并适配 DSH CUA、Trycua、Codex CUA 等 Computer Use 后端组合。配置方法见自动电脑操作。 项目构建与自我改进能力增强 以较少的提示和素材参考从零构建完整项目的能力持续提升，包括 3D 建模与视频动态场景重建；模型自我训练所需的算子编写、基础设施与框架设计等能力也得到增强。",
+      "content": "DeepSeek-V4.1-Flash-1214 更新​ DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。 性能–耗时帕累托改进 相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升： Terminal Bench 4.1: 61.1 Terminal Bench Science 0.1: 46.5 SWE-sweep: 13.1 OSWorld V2.1: 83.3* THU-ResearchMath: 65.7 说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；OSWorld V2.1 中标*的分数在官方无网子集（82 题）上评测得到，以防止模型联网检索答案；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。 在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。 自动电脑操作（Computer Use） DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。新模型的 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，并适配 DSH CUA、Trycua、Codex CUA 等 Computer Use 后端组合。配置方法见自动电脑操作。 项目构建与自我改进能力增强 以较少的提示和素材参考从零构建完整项目的能力持续提升，包括 3D 建模与视频动态场景重建；模型自我训练所需的算子编写、基础设施与框架设计等能力也得到增强。",
+      "contentZh": "DeepSeek-V4.1-Flash-1214 更新​ DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。 性能–耗时帕累托改进 相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升： Terminal Bench 4.1: 61.1 Terminal Bench Science 0.1: 46.5 SWE-sweep: 13.1 OSWorld V2.1: 83.3* THU-ResearchMath: 65.7 说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；OSWorld V2.1 中标*的分数在官方无网子集（82 题）上评测得到，以防止模型联网检索答案；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。 在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。 自动电脑操作（Computer Use） DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。新模型的 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，并适配 DSH CUA、Trycua、Codex CUA 等 Computer Use 后端组合。配置方法见自动电脑操作。 项目构建与自我改进能力增强 以较少的提示和素材参考从零构建完整项目的能力持续提升，包括 3D 建模与视频动态场景重建；模型自我训练所需的算子编写、基础设施与框架设计等能力也得到增强。",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 更新​",
+      "summaryZh": "DeepSeek-V4.1-Flash-1214 更新​ DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。 性能–耗时帕累托改进 相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升： Terminal Bench 4.1: 61.1 Terminal Bench Science 0.1: 46.5 SWE-sweep: 13.1 OSWorld V2.1: 83.3* THU-ResearchMath: 65.7 说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；OSWorld V2.1 中标*的分数在官方无网子集（82 题）上评测得到，以防止模型联网检索答案；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。 在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。 自动电脑操作（Computer Use） DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。新模型的 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，并适配 DSH CUA、Trycua、Codex CUA 等 Computer Use 后端组合。配置方法见自动电脑操作。 项目构建与自我改进能力增强 以较少的提示和素材参考从零构建完整项目的能力持续提升，包括 3D 建模与视频动态场景重建；模型自我训练所需的算子编写、基础设施与框架设计等能力也得到增强。",
+      "translationStatus": "translated",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "collectedAt": "2026-12-21T10:05:02.352Z"
     },
     {
       "id": "537a31fbffaedd620d91",
@@ -611,7 +611,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-11T19:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "collectedAt": "2026-12-20T08:59:41.886Z"
+      "collectedAt": "2026-12-21T10:04:58.923Z"
     },
     {
       "id": "54ff69d0bf8755efc092",
@@ -628,7 +628,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "collectedAt": "2026-12-20T08:59:41.886Z"
+      "collectedAt": "2026-12-21T10:04:58.923Z"
     },
     {
       "id": "1dc1649174c940e20306",
@@ -645,7 +645,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.626Z"
+      "collectedAt": "2026-12-21T10:04:59.840Z"
     },
     {
       "id": "2601a89ac52cc4dda662",
@@ -662,7 +662,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-10T08:00:00.000Z",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "collectedAt": "2026-12-20T08:59:41.886Z"
+      "collectedAt": "2026-12-21T10:04:58.924Z"
     },
     {
       "id": "6bd20dfefad2eb43f4a3",
@@ -679,7 +679,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.627Z"
+      "collectedAt": "2026-12-21T10:04:59.840Z"
     },
     {
       "id": "67995f2b998fde4d4253",
@@ -696,7 +696,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-09T22:30:00.000Z",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "collectedAt": "2026-12-20T08:59:44.273Z"
+      "collectedAt": "2026-12-21T10:05:01.024Z"
     },
     {
       "id": "a08b108c1d0cda9026c3",
@@ -713,7 +713,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-09T18:00:00.000Z",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "collectedAt": "2026-12-20T08:59:41.887Z"
+      "collectedAt": "2026-12-21T10:04:58.924Z"
     },
     {
       "id": "7a1a568aeff13dc99fbe",
@@ -730,7 +730,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-09T09:00:00.000Z",
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "collectedAt": "2026-12-20T08:59:41.887Z"
+      "collectedAt": "2026-12-21T10:04:58.925Z"
     },
     {
       "id": "9ff99892213a5b168a7f",
@@ -747,7 +747,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-09T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.627Z"
+      "collectedAt": "2026-12-21T10:04:59.841Z"
     },
     {
       "id": "b3f9f289d1fd72550a60",
@@ -764,7 +764,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-08T18:00:00.000Z",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "collectedAt": "2026-12-20T08:59:41.887Z"
+      "collectedAt": "2026-12-21T10:04:58.925Z"
     },
     {
       "id": "647e7a062f6d83e26040",
@@ -781,7 +781,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-08T17:00:00.000Z",
       "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "collectedAt": "2026-12-20T08:59:44.274Z"
+      "collectedAt": "2026-12-21T10:05:01.024Z"
     },
     {
       "id": "7dedb5b83296a5637163",
@@ -798,7 +798,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-08T14:20:38.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-helium/",
-      "collectedAt": "2026-12-20T08:59:43.988Z"
+      "collectedAt": "2026-12-21T10:05:00.798Z"
     },
     {
       "id": "55e03473e6886ea8ad65",
@@ -815,7 +815,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-08T08:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "collectedAt": "2026-12-20T08:59:41.887Z"
+      "collectedAt": "2026-12-21T10:04:58.925Z"
     },
     {
       "id": "85dcc51e56bed836eaf3",
@@ -832,7 +832,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-08T05:00:00.000Z",
       "url": "https://openai.com/index/millennium-expands-openai-access",
-      "collectedAt": "2026-12-20T08:59:41.887Z"
+      "collectedAt": "2026-12-21T10:04:58.925Z"
     },
     {
       "id": "df65e29fbf57cee0e007",
@@ -849,7 +849,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.628Z"
+      "collectedAt": "2026-12-21T10:04:59.841Z"
     },
     {
       "id": "439c2dba364c816be08f",
@@ -866,7 +866,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-04T16:00:00.000Z",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "collectedAt": "2026-12-20T08:59:41.888Z"
+      "collectedAt": "2026-12-21T10:04:58.926Z"
     },
     {
       "id": "f8bf742bd5db25e2b498",
@@ -883,7 +883,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "collectedAt": "2026-12-20T08:59:41.888Z"
+      "collectedAt": "2026-12-21T10:04:58.926Z"
     },
     {
       "id": "e7a490cafa0e42b9afdc",
@@ -900,7 +900,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.628Z"
+      "collectedAt": "2026-12-21T10:04:59.842Z"
     },
     {
       "id": "4185bf833eeede56c910",
@@ -917,7 +917,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-03T18:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "collectedAt": "2026-12-20T08:59:44.274Z"
+      "collectedAt": "2026-12-21T10:05:01.024Z"
     },
     {
       "id": "1f3e00a0ea80f4ddaaaa",
@@ -934,7 +934,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-03T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.628Z"
+      "collectedAt": "2026-12-21T10:04:59.842Z"
     },
     {
       "id": "981a994541c390ee15b5",
@@ -951,7 +951,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-02T20:00:00.000Z",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "collectedAt": "2026-12-20T08:59:41.888Z"
+      "collectedAt": "2026-12-21T10:04:58.927Z"
     },
     {
       "id": "f03dfcb657855692b5a7",
@@ -968,7 +968,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-02T01:05:00.000Z",
       "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "collectedAt": "2026-12-20T08:59:41.888Z"
+      "collectedAt": "2026-12-21T10:04:58.927Z"
     },
     {
       "id": "2d82f3cf37331d8f2ce8",
@@ -985,7 +985,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/momentic",
-      "collectedAt": "2026-12-20T08:59:41.888Z"
+      "collectedAt": "2026-12-21T10:04:58.928Z"
     },
     {
       "id": "969d06048a230e2d247c",
@@ -1002,7 +1002,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "collectedAt": "2026-12-20T08:59:41.889Z"
+      "collectedAt": "2026-12-21T10:04:58.928Z"
     },
     {
       "id": "635d8023f8f33047efea",
@@ -1019,7 +1019,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-01T17:01:46.000Z",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "collectedAt": "2026-12-20T08:59:43.988Z"
+      "collectedAt": "2026-12-21T10:05:00.798Z"
     },
     {
       "id": "99c50aae7dcef60fec93",
@@ -1036,7 +1036,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.628Z"
+      "collectedAt": "2026-12-21T10:04:59.842Z"
     },
     {
       "id": "47d08a170f6fa6f1de04",
@@ -1053,7 +1053,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.628Z"
+      "collectedAt": "2026-12-21T10:04:59.843Z"
     },
     {
       "id": "b50372aca753780f641d",
@@ -1070,7 +1070,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-24T13:00:00.000Z",
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "collectedAt": "2026-12-20T08:59:41.889Z"
+      "collectedAt": "2026-12-21T10:04:58.928Z"
     },
     {
       "id": "12cf1300620373a19277",
@@ -1087,7 +1087,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-24T11:00:00.000Z",
       "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "collectedAt": "2026-12-20T08:59:41.889Z"
+      "collectedAt": "2026-12-21T10:04:58.928Z"
     },
     {
       "id": "eabc6807e76cee6db6b3",
@@ -1104,7 +1104,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "collectedAt": "2026-12-20T08:59:41.889Z"
+      "collectedAt": "2026-12-21T10:04:58.929Z"
     },
     {
       "id": "afb2a3ec34aeaecf0d5b",
@@ -1121,7 +1121,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.629Z"
+      "collectedAt": "2026-12-21T10:04:59.843Z"
     },
     {
       "id": "90ffb5fa4bb7169a9fd9",
@@ -1138,7 +1138,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-23T08:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "collectedAt": "2026-12-20T08:59:41.889Z"
+      "collectedAt": "2026-12-21T10:04:58.929Z"
     },
     {
       "id": "70370c35970d84afd156",
@@ -1155,7 +1155,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.629Z"
+      "collectedAt": "2026-12-21T10:04:59.843Z"
     },
     {
       "id": "5344d78b8fffcdadda63",
@@ -1172,7 +1172,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-22T00:00:00.000Z",
       "url": "https://openai.com/index/perplexity-and-intelligence",
-      "collectedAt": "2026-12-20T08:59:41.889Z"
+      "collectedAt": "2026-12-21T10:04:58.929Z"
     },
     {
       "id": "f993504351599a35df66",
@@ -1189,7 +1189,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-20T10:00:00.000Z",
       "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "collectedAt": "2026-12-20T08:59:41.890Z"
+      "collectedAt": "2026-12-21T10:04:58.930Z"
     },
     {
       "id": "075ce6924edb45eae013",
@@ -1206,7 +1206,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/hebbia",
-      "collectedAt": "2026-12-20T08:59:41.890Z"
+      "collectedAt": "2026-12-21T10:04:58.930Z"
     },
     {
       "id": "a5c9ad1fc1544bbf515c",
@@ -1223,7 +1223,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "url": "https://openai.com/index/introducing-medchembench",
-      "collectedAt": "2026-12-20T08:59:41.890Z"
+      "collectedAt": "2026-12-21T10:04:58.930Z"
     },
     {
       "id": "a38e713e9a01110d70a1",
@@ -1240,7 +1240,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.629Z"
+      "collectedAt": "2026-12-21T10:04:59.854Z"
     },
     {
       "id": "24ad2efc2786e0be3c1d",
@@ -1257,7 +1257,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-19T08:00:00.000Z",
       "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "collectedAt": "2026-12-20T08:59:41.890Z"
+      "collectedAt": "2026-12-21T10:04:58.930Z"
     },
     {
       "id": "cde02a3ba5544606de59",
@@ -1274,7 +1274,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "collectedAt": "2026-12-20T08:59:41.890Z"
+      "collectedAt": "2026-12-21T10:04:58.930Z"
     },
     {
       "id": "fdf3dc8a65efb441d1da",
@@ -1291,7 +1291,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-20T08:59:42.885Z"
+      "collectedAt": "2026-12-21T10:05:00.096Z"
     },
     {
       "id": "2c03ab457fd287531873",
@@ -1308,7 +1308,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T21:35:43.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "collectedAt": "2026-12-20T08:59:43.988Z"
+      "collectedAt": "2026-12-21T10:05:00.799Z"
     },
     {
       "id": "fb9136c060e00595e907",
@@ -1325,7 +1325,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T21:35:43.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "collectedAt": "2026-12-20T08:59:43.988Z"
+      "collectedAt": "2026-12-21T10:05:00.799Z"
     },
     {
       "id": "4d98cea6fad29c182bdc",
@@ -1342,7 +1342,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "collectedAt": "2026-12-20T08:59:41.890Z"
+      "collectedAt": "2026-12-21T10:04:58.931Z"
     },
     {
       "id": "949d6b2605415b1fd95c",
@@ -1359,7 +1359,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "collectedAt": "2026-12-20T08:59:41.890Z"
+      "collectedAt": "2026-12-21T10:04:58.931Z"
     },
     {
       "id": "47c123a6fb16bbccf8bf",
@@ -1376,7 +1376,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "url": "https://openai.com/index/inside-the-codex-sandbox",
-      "collectedAt": "2026-12-20T08:59:41.891Z"
+      "collectedAt": "2026-12-21T10:04:58.931Z"
     },
     {
       "id": "7a81ea33227cbed5d745",
@@ -1393,7 +1393,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T06:00:00.000Z",
       "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "collectedAt": "2026-12-20T08:59:41.891Z"
+      "collectedAt": "2026-12-21T10:04:58.931Z"
     },
     {
       "id": "719cce0f3c94b0c27be4",
@@ -1410,7 +1410,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "collectedAt": "2026-12-20T08:59:41.891Z"
+      "collectedAt": "2026-12-21T10:04:58.932Z"
     },
     {
       "id": "cd8ba4f7a8935b8d93e7",
@@ -1427,7 +1427,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "collectedAt": "2026-12-20T08:59:41.891Z"
+      "collectedAt": "2026-12-21T10:04:58.932Z"
     },
     {
       "id": "8516d418dcbde5073988",
@@ -1444,7 +1444,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T17:45:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "collectedAt": "2026-12-20T08:59:41.891Z"
+      "collectedAt": "2026-12-21T10:04:58.932Z"
     },
     {
       "id": "82934184d44eed1ba3a6",
@@ -1461,7 +1461,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T08:00:00.000Z",
       "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "collectedAt": "2026-12-20T08:59:41.891Z"
+      "collectedAt": "2026-12-21T10:04:58.933Z"
     },
     {
       "id": "dea2442e4fd02f97dfb1",
@@ -1478,7 +1478,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "url": "https://openai.com/index/astra-law-6-2",
-      "collectedAt": "2026-12-20T08:59:41.892Z"
+      "collectedAt": "2026-12-21T10:04:58.933Z"
     },
     {
       "id": "fb48a78d8c3e84485eeb",
@@ -1495,7 +1495,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.629Z"
+      "collectedAt": "2026-12-21T10:04:59.854Z"
     },
     {
       "id": "50f94b3ecaf74cb573a1",
@@ -1512,7 +1512,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-20T08:59:42.885Z"
+      "collectedAt": "2026-12-21T10:05:00.096Z"
     },
     {
       "id": "3e35e84b6ae031242b8f",
@@ -1529,7 +1529,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T17:00:00.000Z",
       "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "collectedAt": "2026-12-20T08:59:41.892Z"
+      "collectedAt": "2026-12-21T10:04:58.934Z"
     },
     {
       "id": "7bb8b7e768f55b6565ec",
@@ -1546,7 +1546,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T12:00:00.000Z",
       "url": "https://openai.com/index/science-at-the-frontier",
-      "collectedAt": "2026-12-20T08:59:41.892Z"
+      "collectedAt": "2026-12-21T10:04:58.934Z"
     },
     {
       "id": "d094238171022722ea46",
@@ -1563,7 +1563,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T09:30:00.000Z",
       "url": "https://openai.com/business/customer-stories/revolut",
-      "collectedAt": "2026-12-20T08:59:41.892Z"
+      "collectedAt": "2026-12-21T10:04:58.935Z"
     },
     {
       "id": "749e91f18432a6dd206a",
@@ -1580,7 +1580,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T09:00:00.000Z",
       "url": "https://openai.com/index/lvmh-media-division-partnership",
-      "collectedAt": "2026-12-20T08:59:41.892Z"
+      "collectedAt": "2026-12-21T10:04:58.935Z"
     },
     {
       "id": "780cd2f84011a78e7b3d",
@@ -1597,7 +1597,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T08:00:00.000Z",
       "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-      "collectedAt": "2026-12-20T08:59:41.893Z"
+      "collectedAt": "2026-12-21T10:04:58.936Z"
     },
     {
       "id": "c4073cc8b8bcaa186735",
@@ -1614,7 +1614,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T06:00:00.000Z",
       "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "collectedAt": "2026-12-20T08:59:41.893Z"
+      "collectedAt": "2026-12-21T10:04:58.936Z"
     },
     {
       "id": "48dedec77be61a4862bf",
@@ -1631,7 +1631,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T06:00:00.000Z",
       "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "collectedAt": "2026-12-20T08:59:41.893Z"
+      "collectedAt": "2026-12-21T10:04:58.936Z"
     },
     {
       "id": "c8a3c79f455c0658630e",
@@ -1648,7 +1648,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.630Z"
+      "collectedAt": "2026-12-21T10:04:59.854Z"
     },
     {
       "id": "464dfb098fbed247bb48",
@@ -1665,7 +1665,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-15T22:00:01.000Z",
       "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "collectedAt": "2026-12-20T08:59:41.893Z"
+      "collectedAt": "2026-12-21T10:04:58.937Z"
     },
     {
       "id": "413f9d3ca2137192e7de",
@@ -1682,24 +1682,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-13T15:00:00.000Z",
       "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "collectedAt": "2026-12-20T08:59:41.894Z"
-    },
-    {
-      "id": "8d572eea215850b3eff7",
-      "sourceId": "deepseek-api",
-      "company": "DeepSeek",
-      "product": "DeepSeek",
-      "kind": "api",
-      "title": "发布全家桶应用 API​",
-      "summary": "发布全家桶应用 API​ 在 DeepSeek App（含网页端）的对话服务中，联网搜索、文件输入、阅读链接、语音交互及安全等能力与模型推理相互配合，构成了用户熟悉的对话体验。今天，我们把这些能力开放给开发者：在原有 API 中开启对应参数，即可获得联网搜索、文件输入、阅读链接等对话功能，相关的工具调用与上下文拼接均由服务端完成。 deepseek-flash 模型已在 Messages、Responses 与 Chat Completions 接口下支持以下能力： 联网搜索：在非思考模式下，打开 deepseek_web_search 工具后，模型可根据提问自动发起网页或图片搜索并附引用作答。 深度思考搜索：在思考模式下，打开 deepseek_web_search 工具后，模型可在多步推理中自主联网搜索与阅读链接。 文件输入：支持上传 PDF、Office、图片等格式的文件，完成纯文本提取或图文混排解析后，拼入对话上下文供模型作答。 阅读链接：将 deepseek_read_url 工具打开后，模型可自动识别用户消息中的链接，抓取网页内容并结合上下文作答。 模型安全：开启安全校验参数后，我们将提供基础风控，审核模型输入输出，命中风险时返回拒答标识。如您对外提供服务，请开启该参数，并承担内容安全审核、大模型登记、AI 标识等义务。 此外，上述底层能力及语音能力均支持作为独立接口单独调用，包括：Search、Fetch、OCR、ASR、TTS。 我们还基于这些 API 构建并开源了一个演示用的对话客户端，支持导入 DeepSeek 历史对话，见 演示客户端。 使用方法请参阅 构建 Chatbot，价格见 模型 & 价格。",
-      "content": "发布全家桶应用 API​ 在 DeepSeek App（含网页端）的对话服务中，联网搜索、文件输入、阅读链接、语音交互及安全等能力与模型推理相互配合，构成了用户熟悉的对话体验。今天，我们把这些能力开放给开发者：在原有 API 中开启对应参数，即可获得联网搜索、文件输入、阅读链接等对话功能，相关的工具调用与上下文拼接均由服务端完成。 deepseek-flash 模型已在 Messages、Responses 与 Chat Completions 接口下支持以下能力： 联网搜索：在非思考模式下，打开 deepseek_web_search 工具后，模型可根据提问自动发起网页或图片搜索并附引用作答。 深度思考搜索：在思考模式下，打开 deepseek_web_search 工具后，模型可在多步推理中自主联网搜索与阅读链接。 文件输入：支持上传 PDF、Office、图片等格式的文件，完成纯文本提取或图文混排解析后，拼入对话上下文供模型作答。 阅读链接：将 deepseek_read_url 工具打开后，模型可自动识别用户消息中的链接，抓取网页内容并结合上下文作答。 模型安全：开启安全校验参数后，我们将提供基础风控，审核模型输入输出，命中风险时返回拒答标识。如您对外提供服务，请开启该参数，并承担内容安全审核、大模型登记、AI 标识等义务。 此外，上述底层能力及语音能力均支持作为独立接口单独调用，包括：Search、Fetch、OCR、ASR、TTS。 我们还基于这些 API 构建并开源了一个演示用的对话客户端，支持导入 DeepSeek 历史对话，见 演示客户端。 使用方法请参阅 构建 Chatbot，价格见 模型 & 价格。",
-      "contentZh": "发布全家桶应用 API​ 在 DeepSeek App（含网页端）的对话服务中，联网搜索、文件输入、阅读链接、语音交互及安全等能力与模型推理相互配合，构成了用户熟悉的对话体验。今天，我们把这些能力开放给开发者：在原有 API 中开启对应参数，即可获得联网搜索、文件输入、阅读链接等对话功能，相关的工具调用与上下文拼接均由服务端完成。 deepseek-flash 模型已在 Messages、Responses 与 Chat Completions 接口下支持以下能力： 联网搜索：在非思考模式下，打开 deepseek_web_search 工具后，模型可根据提问自动发起网页或图片搜索并附引用作答。 深度思考搜索：在思考模式下，打开 deepseek_web_search 工具后，模型可在多步推理中自主联网搜索与阅读链接。 文件输入：支持上传 PDF、Office、图片等格式的文件，完成纯文本提取或图文混排解析后，拼入对话上下文供模型作答。 阅读链接：将 deepseek_read_url 工具打开后，模型可自动识别用户消息中的链接，抓取网页内容并结合上下文作答。 模型安全：开启安全校验参数后，我们将提供基础风控，审核模型输入输出，命中风险时返回拒答标识。如您对外提供服务，请开启该参数，并承担内容安全审核、大模型登记、AI 标识等义务。 此外，上述底层能力及语音能力均支持作为独立接口单独调用，包括：Search、Fetch、OCR、ASR、TTS。 我们还基于这些 API 构建并开源了一个演示用的对话客户端，支持导入 DeepSeek 历史对话，见 演示客户端。 使用方法请参阅 构建 Chatbot，价格见 模型 & 价格。",
-      "titleZh": "发布全家桶应用 API​",
-      "summaryZh": "发布全家桶应用 API​ 在 DeepSeek App（含网页端）的对话服务中，联网搜索、文件输入、阅读链接、语音交互及安全等能力与模型推理相互配合，构成了用户熟悉的对话体验。今天，我们把这些能力开放给开发者：在原有 API 中开启对应参数，即可获得联网搜索、文件输入、阅读链接等对话功能，相关的工具调用与上下文拼接均由服务端完成。 deepseek-flash 模型已在 Messages、Responses 与 Chat Completions 接口下支持以下能力： 联网搜索：在非思考模式下，打开 deepseek_web_search 工具后，模型可根据提问自动发起网页或图片搜索并附引用作答。 深度思考搜索：在思考模式下，打开 deepseek_web_search 工具后，模型可在多步推理中自主联网搜索与阅读链接。 文件输入：支持上传 PDF、Office、图片等格式的文件，完成纯文本提取或图文混排解析后，拼入对话上下文供模型作答。 阅读链接：将 deepseek_read_url 工具打开后，模型可自动识别用户消息中的链接，抓取网页内容并结合上下文作答。 模型安全：开启安全校验参数后，我们将提供基础风控，审核模型输入输出，命中风险时返回拒答标识。如您对外提供服务，请开启该参数，并承担内容安全审核、大模型登记、AI 标识等义务。 此外，上述底层能力及语音能力均支持作为独立接口单独调用，包括：Search、Fetch、OCR、ASR、TTS。 我们还基于这些 API 构建并开源了一个演示用的对话客户端，支持导入 DeepSeek 历史对话，见 演示客户端。 使用方法请参阅 构建 Chatbot，价格见 模型 & 价格。",
-      "translationStatus": "translated",
-      "publishedAt": "2026-11-13T00:00:00.000Z",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-19T08:54:18.331Z"
+      "collectedAt": "2026-12-21T10:04:58.937Z"
     },
     {
       "id": "76e1badf8dcd1e5479bf",
@@ -1716,7 +1699,24 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-13T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.630Z"
+      "collectedAt": "2026-12-21T10:04:59.854Z"
+    },
+    {
+      "id": "8d572eea215850b3eff7",
+      "sourceId": "deepseek-api",
+      "company": "DeepSeek",
+      "product": "DeepSeek",
+      "kind": "api",
+      "title": "发布全家桶应用 API​",
+      "summary": "发布全家桶应用 API​ 在 DeepSeek App（含网页端）的对话服务中，联网搜索、文件输入、阅读链接、语音交互及安全等能力与模型推理相互配合，构成了用户熟悉的对话体验。今天，我们把这些能力开放给开发者：在原有 API 中开启对应参数，即可获得联网搜索、文件输入、阅读链接等对话功能，相关的工具调用与上下文拼接均由服务端完成。 deepseek-flash 模型已在 Messages、Responses 与 Chat Completions 接口下支持以下能力： 联网搜索：在非思考模式下，打开 deepseek_web_search 工具后，模型可根据提问自动发起网页或图片搜索并附引用作答。 深度思考搜索：在思考模式下，打开 deepseek_web_search 工具后，模型可在多步推理中自主联网搜索与阅读链接。 文件输入：支持上传 PDF、Office、图片等格式的文件，完成纯文本提取或图文混排解析后，拼入对话上下文供模型作答。 阅读链接：将 deepseek_read_url 工具打开后，模型可自动识别用户消息中的链接，抓取网页内容并结合上下文作答。 模型安全：开启安全校验参数后，我们将提供基础风控，审核模型输入输出，命中风险时返回拒答标识。如您对外提供服务，请开启该参数，并承担内容安全审核、大模型登记、AI 标识等义务。 此外，上述底层能力及语音能力均支持作为独立接口单独调用，包括：Search、Fetch、OCR、ASR、TTS。 我们还基于这些 API 构建并开源了一个演示用的对话客户端，支持导入 DeepSeek 历史对话，见 演示客户端。 使用方法请参阅 构建 Chatbot，价格见 模型 & 价格。",
+      "content": "发布全家桶应用 API​ 在 DeepSeek App（含网页端）的对话服务中，联网搜索、文件输入、阅读链接、语音交互及安全等能力与模型推理相互配合，构成了用户熟悉的对话体验。今天，我们把这些能力开放给开发者：在原有 API 中开启对应参数，即可获得联网搜索、文件输入、阅读链接等对话功能，相关的工具调用与上下文拼接均由服务端完成。 deepseek-flash 模型已在 Messages、Responses 与 Chat Completions 接口下支持以下能力： 联网搜索：在非思考模式下，打开 deepseek_web_search 工具后，模型可根据提问自动发起网页或图片搜索并附引用作答。 深度思考搜索：在思考模式下，打开 deepseek_web_search 工具后，模型可在多步推理中自主联网搜索与阅读链接。 文件输入：支持上传 PDF、Office、图片等格式的文件，完成纯文本提取或图文混排解析后，拼入对话上下文供模型作答。 阅读链接：将 deepseek_read_url 工具打开后，模型可自动识别用户消息中的链接，抓取网页内容并结合上下文作答。 模型安全：开启安全校验参数后，我们将提供基础风控，审核模型输入输出，命中风险时返回拒答标识。如您对外提供服务，请开启该参数，并承担内容安全审核、大模型登记、AI 标识等义务。 此外，上述底层能力及语音能力均支持作为独立接口单独调用，包括：Search、Fetch、OCR、ASR、TTS。 我们还基于这些 API 构建并开源了一个演示用的对话客户端，支持导入 DeepSeek 历史对话，见 演示客户端。 使用方法请参阅 构建 Chatbot，价格见 模型 & 价格。",
+      "contentZh": "发布全家桶应用 API​ 在 DeepSeek App（含网页端）的对话服务中，联网搜索、文件输入、阅读链接、语音交互及安全等能力与模型推理相互配合，构成了用户熟悉的对话体验。今天，我们把这些能力开放给开发者：在原有 API 中开启对应参数，即可获得联网搜索、文件输入、阅读链接等对话功能，相关的工具调用与上下文拼接均由服务端完成。 deepseek-flash 模型已在 Messages、Responses 与 Chat Completions 接口下支持以下能力： 联网搜索：在非思考模式下，打开 deepseek_web_search 工具后，模型可根据提问自动发起网页或图片搜索并附引用作答。 深度思考搜索：在思考模式下，打开 deepseek_web_search 工具后，模型可在多步推理中自主联网搜索与阅读链接。 文件输入：支持上传 PDF、Office、图片等格式的文件，完成纯文本提取或图文混排解析后，拼入对话上下文供模型作答。 阅读链接：将 deepseek_read_url 工具打开后，模型可自动识别用户消息中的链接，抓取网页内容并结合上下文作答。 模型安全：开启安全校验参数后，我们将提供基础风控，审核模型输入输出，命中风险时返回拒答标识。如您对外提供服务，请开启该参数，并承担内容安全审核、大模型登记、AI 标识等义务。 此外，上述底层能力及语音能力均支持作为独立接口单独调用，包括：Search、Fetch、OCR、ASR、TTS。 我们还基于这些 API 构建并开源了一个演示用的对话客户端，支持导入 DeepSeek 历史对话，见 演示客户端。 使用方法请参阅 构建 Chatbot，价格见 模型 & 价格。",
+      "titleZh": "发布全家桶应用 API​",
+      "summaryZh": "发布全家桶应用 API​ 在 DeepSeek App（含网页端）的对话服务中，联网搜索、文件输入、阅读链接、语音交互及安全等能力与模型推理相互配合，构成了用户熟悉的对话体验。今天，我们把这些能力开放给开发者：在原有 API 中开启对应参数，即可获得联网搜索、文件输入、阅读链接等对话功能，相关的工具调用与上下文拼接均由服务端完成。 deepseek-flash 模型已在 Messages、Responses 与 Chat Completions 接口下支持以下能力： 联网搜索：在非思考模式下，打开 deepseek_web_search 工具后，模型可根据提问自动发起网页或图片搜索并附引用作答。 深度思考搜索：在思考模式下，打开 deepseek_web_search 工具后，模型可在多步推理中自主联网搜索与阅读链接。 文件输入：支持上传 PDF、Office、图片等格式的文件，完成纯文本提取或图文混排解析后，拼入对话上下文供模型作答。 阅读链接：将 deepseek_read_url 工具打开后，模型可自动识别用户消息中的链接，抓取网页内容并结合上下文作答。 模型安全：开启安全校验参数后，我们将提供基础风控，审核模型输入输出，命中风险时返回拒答标识。如您对外提供服务，请开启该参数，并承担内容安全审核、大模型登记、AI 标识等义务。 此外，上述底层能力及语音能力均支持作为独立接口单独调用，包括：Search、Fetch、OCR、ASR、TTS。 我们还基于这些 API 构建并开源了一个演示用的对话客户端，支持导入 DeepSeek 历史对话，见 演示客户端。 使用方法请参阅 构建 Chatbot，价格见 模型 & 价格。",
+      "translationStatus": "translated",
+      "publishedAt": "2026-11-13T00:00:00.000Z",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "collectedAt": "2026-12-21T10:05:02.353Z"
     },
     {
       "id": "0da8d0ab65a7212f5fbb",
@@ -1733,7 +1733,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T20:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/amplitude",
-      "collectedAt": "2026-12-20T08:59:41.894Z"
+      "collectedAt": "2026-12-21T10:04:58.937Z"
     },
     {
       "id": "adf57baebe5e72ea826a",
@@ -1750,7 +1750,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T18:00:50.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "collectedAt": "2026-12-20T08:59:43.988Z"
+      "collectedAt": "2026-12-21T10:05:00.799Z"
     },
     {
       "id": "163a59c4085f2f888d32",
@@ -1767,7 +1767,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T12:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/gondola",
-      "collectedAt": "2026-12-20T08:59:41.894Z"
+      "collectedAt": "2026-12-21T10:04:58.937Z"
     },
     {
       "id": "c6c92673d541185e54df",
@@ -1784,7 +1784,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T09:30:00.000Z",
       "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-      "collectedAt": "2026-12-20T08:59:41.894Z"
+      "collectedAt": "2026-12-21T10:04:58.938Z"
     },
     {
       "id": "5a5d240d21504a52f2c4",
@@ -1801,7 +1801,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T00:00:00.000Z",
       "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-      "collectedAt": "2026-12-20T08:59:41.894Z"
+      "collectedAt": "2026-12-21T10:04:58.938Z"
     },
     {
       "id": "44c6fe99de9e1548344a",
@@ -1818,7 +1818,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-12T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.630Z"
+      "collectedAt": "2026-12-21T10:04:59.855Z"
     },
     {
       "id": "d0c0b7e4e350883223d1",
@@ -1835,7 +1835,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-11T08:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-plus-for-veterans",
-      "collectedAt": "2026-12-20T08:59:41.894Z"
+      "collectedAt": "2026-12-21T10:04:58.938Z"
     },
     {
       "id": "cf69537b137372cce4ee",
@@ -1852,7 +1852,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T16:03:47.000Z",
       "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "collectedAt": "2026-12-20T08:59:43.989Z"
+      "collectedAt": "2026-12-21T10:05:00.799Z"
     },
     {
       "id": "01be4009896888301ebc",
@@ -1869,7 +1869,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T12:00:00.000Z",
       "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-      "collectedAt": "2026-12-20T08:59:41.895Z"
+      "collectedAt": "2026-12-21T10:04:58.938Z"
     },
     {
       "id": "6279ffc95ff3eaf22bb3",
@@ -1886,7 +1886,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T10:00:00.000Z",
       "url": "https://openai.com/index/introducing-businesses-chatgpt",
-      "collectedAt": "2026-12-20T08:59:41.895Z"
+      "collectedAt": "2026-12-21T10:04:58.939Z"
     },
     {
       "id": "b3cce5b9299983ce34fe",
@@ -1903,7 +1903,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T08:00:00.000Z",
       "url": "https://openai.com/index/singapore-airlines-travel-work",
-      "collectedAt": "2026-12-20T08:59:41.895Z"
+      "collectedAt": "2026-12-21T10:04:58.939Z"
     },
     {
       "id": "c23c696ec040a40e4074",
@@ -1920,7 +1920,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-10T00:00:00.000Z",
       "url": "https://openai.com/index/cogent-security",
-      "collectedAt": "2026-12-20T08:59:41.896Z"
+      "collectedAt": "2026-12-21T10:04:58.940Z"
     },
     {
       "id": "343805d488ec12694882",
@@ -1937,7 +1937,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T19:51:47.000Z",
       "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "collectedAt": "2026-12-20T08:59:43.989Z"
+      "collectedAt": "2026-12-21T10:05:00.799Z"
     },
     {
       "id": "a156b8580e9e9540bab0",
@@ -1954,7 +1954,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T19:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-      "collectedAt": "2026-12-20T08:59:41.896Z"
+      "collectedAt": "2026-12-21T10:04:58.940Z"
     },
     {
       "id": "7440484a6a903eadbe55",
@@ -1971,7 +1971,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T13:00:00.000Z",
       "url": "https://openai.com/index/control-room",
-      "collectedAt": "2026-12-20T08:59:41.896Z"
+      "collectedAt": "2026-12-21T10:04:58.940Z"
     },
     {
       "id": "b003757fbd33185dc87c",
@@ -1988,7 +1988,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T08:00:00.000Z",
       "url": "https://openai.com/index/coderabbit-codex-daybreak",
-      "collectedAt": "2026-12-20T08:59:41.896Z"
+      "collectedAt": "2026-12-21T10:04:58.940Z"
     },
     {
       "id": "1a6dc37442d600d7536f",
@@ -2005,7 +2005,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T08:00:00.000Z",
       "url": "https://openai.com/index/kuken",
-      "collectedAt": "2026-12-20T08:59:41.896Z"
+      "collectedAt": "2026-12-21T10:04:58.940Z"
     },
     {
       "id": "e3b7f4c09b9c4f33981b",
@@ -2022,7 +2022,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T00:00:00.000Z",
       "url": "https://openai.com/ads/customers/vistaprint",
-      "collectedAt": "2026-12-20T08:59:41.897Z"
+      "collectedAt": "2026-12-21T10:04:58.941Z"
     },
     {
       "id": "e88a95a31981d784736c",
@@ -2039,7 +2039,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-09T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.630Z"
+      "collectedAt": "2026-12-21T10:04:59.855Z"
     },
     {
       "id": "1b990a96225405b47868",
@@ -2056,7 +2056,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T20:00:00.000Z",
       "url": "https://openai.com/index/cultfit-builds-with-codex",
-      "collectedAt": "2026-12-20T08:59:41.897Z"
+      "collectedAt": "2026-12-21T10:04:58.942Z"
     },
     {
       "id": "d1596b6657890bbc71f7",
@@ -2073,7 +2073,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T17:05:16.000Z",
       "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-      "collectedAt": "2026-12-20T08:59:43.989Z"
+      "collectedAt": "2026-12-21T10:05:00.799Z"
     },
     {
       "id": "73524ffb13240b069fde",
@@ -2090,7 +2090,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T17:00:00.000Z",
       "url": "https://openai.com/index/australian-universities-ai-native-graduates",
-      "collectedAt": "2026-12-20T08:59:41.897Z"
+      "collectedAt": "2026-12-21T10:04:58.941Z"
     },
     {
       "id": "19917a744f398f405b66",
@@ -2107,7 +2107,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T09:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-cyber",
-      "collectedAt": "2026-12-20T08:59:41.897Z"
+      "collectedAt": "2026-12-21T10:04:58.942Z"
     },
     {
       "id": "873e8e108ed7b5063a1c",
@@ -2124,7 +2124,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T08:00:00.000Z",
       "url": "https://openai.com/index/merge-builds-with-openai",
-      "collectedAt": "2026-12-20T08:59:41.897Z"
+      "collectedAt": "2026-12-21T10:04:58.942Z"
     },
     {
       "id": "8965987cffe62ff69ffe",
@@ -2141,7 +2141,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T00:45:15.000Z",
       "url": "https://openai.com/ads/customers/flipsnack",
-      "collectedAt": "2026-12-20T08:59:41.898Z"
+      "collectedAt": "2026-12-21T10:04:58.943Z"
     },
     {
       "id": "837b6abe06f00c47953c",
@@ -2158,7 +2158,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-05T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.638Z"
+      "collectedAt": "2026-12-21T10:04:59.855Z"
     },
     {
       "id": "4de8b27be9e0b374feca",
@@ -2175,7 +2175,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-04T14:30:00.000Z",
       "url": "https://openai.com/index/openai-to-acquire-pierre",
-      "collectedAt": "2026-12-20T08:59:41.898Z"
+      "collectedAt": "2026-12-21T10:04:58.943Z"
     },
     {
       "id": "3e8cb3e76220121ce9d2",
@@ -2192,7 +2192,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-04T07:00:00.000Z",
       "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-      "collectedAt": "2026-12-20T08:59:41.898Z"
+      "collectedAt": "2026-12-21T10:04:58.944Z"
     },
     {
       "id": "c874291f59b4b2e4c676",
@@ -2209,7 +2209,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-04T00:00:00.000Z",
       "url": "https://openai.com/index/introducing-images-2-6",
-      "collectedAt": "2026-12-20T08:59:41.898Z"
+      "collectedAt": "2026-12-21T10:04:58.944Z"
     },
     {
       "id": "c53c56c593280d52e6bc",
@@ -2226,7 +2226,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-04T00:00:00.000Z",
       "url": "https://openai.com/index/devrev-enterprise-self-service",
-      "collectedAt": "2026-12-20T08:59:41.898Z"
+      "collectedAt": "2026-12-21T10:04:58.944Z"
     },
     {
       "id": "99460a138708940e5d89",
@@ -2243,7 +2243,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-04T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.638Z"
+      "collectedAt": "2026-12-21T10:04:59.855Z"
     },
     {
       "id": "47c5f65358ae4d253d36",
@@ -2260,7 +2260,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-03T12:00:00.000Z",
       "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-      "collectedAt": "2026-12-20T08:59:41.898Z"
+      "collectedAt": "2026-12-21T10:04:58.944Z"
     },
     {
       "id": "949c7b5db36a2e2daf42",
@@ -2277,7 +2277,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-03T08:00:00.000Z",
       "url": "https://openai.com/index/cisco-cyber",
-      "collectedAt": "2026-12-20T08:59:41.898Z"
+      "collectedAt": "2026-12-21T10:04:58.944Z"
     },
     {
       "id": "4633daa6f18f86c54eb3",
@@ -2294,7 +2294,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-03T08:00:00.000Z",
       "url": "https://openai.com/index/heimstaden",
-      "collectedAt": "2026-12-20T08:59:41.898Z"
+      "collectedAt": "2026-12-21T10:04:58.944Z"
     },
     {
       "id": "92bdd093b6a518bec6ad",
@@ -2311,7 +2311,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-03T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.638Z"
+      "collectedAt": "2026-12-21T10:04:59.856Z"
     },
     {
       "id": "6f440249a277a8fbbe16",
@@ -2328,7 +2328,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-02T15:30:00.000Z",
       "url": "https://openai.com/index/scaling-git-at-openai",
-      "collectedAt": "2026-12-20T08:59:41.898Z"
+      "collectedAt": "2026-12-21T10:04:58.945Z"
     },
     {
       "id": "9ed808a8187abb803291",
@@ -2345,7 +2345,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-02T09:00:00.000Z",
       "url": "https://openai.com/index/lifeval",
-      "collectedAt": "2026-12-20T08:59:41.899Z"
+      "collectedAt": "2026-12-21T10:04:58.945Z"
     },
     {
       "id": "44665529391c2ff9191f",
@@ -2362,7 +2362,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "url": "https://openai.com/index/qodo-codex-plugin",
-      "collectedAt": "2026-12-20T08:59:41.899Z"
+      "collectedAt": "2026-12-21T10:04:58.946Z"
     },
     {
       "id": "d175ac2cc4f761a12b94",
@@ -2379,7 +2379,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.638Z"
+      "collectedAt": "2026-12-21T10:04:59.856Z"
     },
     {
       "id": "6a84a600fee99150321d",
@@ -2396,7 +2396,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-30T09:00:00.000Z",
       "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-      "collectedAt": "2026-12-20T08:59:41.899Z"
+      "collectedAt": "2026-12-21T10:04:58.946Z"
     },
     {
       "id": "b0f21a805013f03c7dca",
@@ -2413,7 +2413,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-30T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.638Z"
+      "collectedAt": "2026-12-21T10:04:59.856Z"
     },
     {
       "id": "c4fc9ca3ccc3cbb3f72d",
@@ -2430,7 +2430,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-29T17:00:00.000Z",
       "url": "https://openai.com/index/updated-model-spec",
-      "collectedAt": "2026-12-20T08:59:41.899Z"
+      "collectedAt": "2026-12-21T10:04:58.946Z"
     },
     {
       "id": "18cef611588a1193dd4a",
@@ -2447,7 +2447,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-29T09:00:00.000Z",
       "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-      "collectedAt": "2026-12-20T08:59:41.899Z"
+      "collectedAt": "2026-12-21T10:04:58.946Z"
     },
     {
       "id": "fc05e6230607d9f27299",
@@ -2464,7 +2464,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-29T00:00:00.000Z",
       "url": "https://openai.com/index/credit-saison",
-      "collectedAt": "2026-12-20T08:59:41.900Z"
+      "collectedAt": "2026-12-21T10:04:58.947Z"
     },
     {
       "id": "9587d6355203807dd506",
@@ -2481,7 +2481,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-29T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.639Z"
+      "collectedAt": "2026-12-21T10:04:59.856Z"
     },
     {
       "id": "b3912c20867cd3902d08",
@@ -2498,7 +2498,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-28T19:40:49.000Z",
       "url": "https://openai.com/ads/customers/evernote",
-      "collectedAt": "2026-12-20T08:59:41.900Z"
+      "collectedAt": "2026-12-21T10:04:58.947Z"
     },
     {
       "id": "ddcd17d7121c57be0600",
@@ -2515,7 +2515,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-28T17:00:58.000Z",
       "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-      "collectedAt": "2026-12-20T08:59:43.989Z"
+      "collectedAt": "2026-12-21T10:05:00.799Z"
     },
     {
       "id": "24b6bd430275323c0d5b",
@@ -2532,7 +2532,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-28T13:15:00.000Z",
       "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
-      "collectedAt": "2026-12-20T08:59:41.900Z"
+      "collectedAt": "2026-12-21T10:04:58.947Z"
     },
     {
       "id": "d3623346a5ba4773e870",
@@ -2549,7 +2549,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-28T09:30:00.000Z",
       "url": "https://openai.com/index/legora",
-      "collectedAt": "2026-12-20T08:59:41.900Z"
+      "collectedAt": "2026-12-21T10:04:58.948Z"
     },
     {
       "id": "7d3a7824e5cdde1c9603",
@@ -2566,7 +2566,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-28T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.639Z"
+      "collectedAt": "2026-12-21T10:04:59.856Z"
     },
     {
       "id": "0193ff3cd44006bdf062",
@@ -2583,7 +2583,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-27T15:00:00.000Z",
       "url": "https://openai.com/index/retell-ai",
-      "collectedAt": "2026-12-20T08:59:41.900Z"
+      "collectedAt": "2026-12-21T10:04:58.948Z"
     },
     {
       "id": "c6116b17c346c7c7342b",
@@ -2600,7 +2600,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-27T07:00:00.000Z",
       "url": "https://openai.com/index/oracle-apps-in-chatgpt",
-      "collectedAt": "2026-12-20T08:59:41.900Z"
+      "collectedAt": "2026-12-21T10:04:58.948Z"
     },
     {
       "id": "a000ebaf269c8ae5d638",
@@ -2617,7 +2617,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T22:00:00.000Z",
       "url": "https://openai.com/index/greptile-code-review-codex-astra",
-      "collectedAt": "2026-12-20T08:59:41.900Z"
+      "collectedAt": "2026-12-21T10:04:58.948Z"
     },
     {
       "id": "50873b3f4c8bbb10f0ed",
@@ -2634,7 +2634,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T18:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-      "collectedAt": "2026-12-20T08:59:41.900Z"
+      "collectedAt": "2026-12-21T10:04:58.948Z"
     },
     {
       "id": "32f1798b195a8eeda065",
@@ -2651,7 +2651,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T14:30:00.000Z",
       "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-      "collectedAt": "2026-12-20T08:59:41.901Z"
+      "collectedAt": "2026-12-21T10:04:58.949Z"
     },
     {
       "id": "a78767db11daafd34d6e",
@@ -2668,7 +2668,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T13:45:00.000Z",
       "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-      "collectedAt": "2026-12-20T08:59:41.901Z"
+      "collectedAt": "2026-12-21T10:04:58.949Z"
     },
     {
       "id": "fcbae959cfded2c76bf5",
@@ -2685,7 +2685,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T10:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
-      "collectedAt": "2026-12-20T08:59:41.901Z"
+      "collectedAt": "2026-12-21T10:04:58.949Z"
     },
     {
       "id": "d40d5e0ca15ab25db000",
@@ -2702,7 +2702,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-26T07:00:00.000Z",
       "url": "https://openai.com/index/openai-cut-incident-investigation",
-      "collectedAt": "2026-12-20T08:59:41.901Z"
+      "collectedAt": "2026-12-21T10:04:58.949Z"
     },
     {
       "id": "9fc10476b2c18ee0001b",
@@ -2719,7 +2719,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-23T17:00:00.000Z",
       "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-      "collectedAt": "2026-12-20T08:59:41.901Z"
+      "collectedAt": "2026-12-21T10:04:58.949Z"
     },
     {
       "id": "fcd67a8854a80133b3f5",
@@ -2736,7 +2736,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-23T10:00:00.000Z",
       "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
-      "collectedAt": "2026-12-20T08:59:41.902Z"
+      "collectedAt": "2026-12-21T10:04:58.950Z"
     },
     {
       "id": "de8f360d7618ca283160",
@@ -2753,7 +2753,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "url": "https://openai.com/index/anima",
-      "collectedAt": "2026-12-20T08:59:41.902Z"
+      "collectedAt": "2026-12-21T10:04:58.950Z"
     },
     {
       "id": "12faaea26af29e3628b9",
@@ -2770,7 +2770,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.639Z"
+      "collectedAt": "2026-12-21T10:04:59.857Z"
     },
     {
       "id": "b40a489d3dca13c566ea",
@@ -2787,7 +2787,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-22T19:00:00.000Z",
       "url": "https://openai.com/index/decisions-api",
-      "collectedAt": "2026-12-20T08:59:41.902Z"
+      "collectedAt": "2026-12-21T10:04:58.950Z"
     },
     {
       "id": "e0ac835f8bbbb3d1f9a8",
@@ -2804,7 +2804,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "url": "https://openai.com/index/uber-chatgpt-work-rollout",
-      "collectedAt": "2026-12-20T08:59:41.902Z"
+      "collectedAt": "2026-12-21T10:04:58.951Z"
     },
     {
       "id": "ca1eb8e9f0d5ad4b65c6",
@@ -2821,7 +2821,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.639Z"
+      "collectedAt": "2026-12-21T10:04:59.857Z"
     },
     {
       "id": "a7f4cc0f7267a2cd445c",
@@ -2838,7 +2838,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-21T13:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
-      "collectedAt": "2026-12-20T08:59:41.903Z"
+      "collectedAt": "2026-12-21T10:04:58.951Z"
     },
     {
       "id": "e26725705d6b7e7f5c32",
@@ -2855,7 +2855,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-21T12:00:00.000Z",
       "url": "https://openai.com/index/openai-models-google-cloud",
-      "collectedAt": "2026-12-20T08:59:41.903Z"
+      "collectedAt": "2026-12-21T10:04:58.951Z"
     },
     {
       "id": "92ca159e84584b28e39e",
@@ -2872,7 +2872,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-21T07:00:00.000Z",
       "url": "https://openai.com/index/building-chatgpt-ad-stack",
-      "collectedAt": "2026-12-20T08:59:41.903Z"
+      "collectedAt": "2026-12-21T10:04:58.952Z"
     },
     {
       "id": "f99f7ec39c9e42b8cdb5",
@@ -2889,7 +2889,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-21T00:00:00.000Z",
       "url": "https://openai.com/index/cloudflare-cyber",
-      "collectedAt": "2026-12-20T08:59:41.903Z"
+      "collectedAt": "2026-12-21T10:04:58.952Z"
     },
     {
       "id": "0ce4f81341f84770cb28",
@@ -2906,7 +2906,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-21T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.639Z"
+      "collectedAt": "2026-12-21T10:04:59.857Z"
     },
     {
       "id": "c4b1ed46c0fe160229ee",
@@ -2923,7 +2923,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-20T10:00:00.000Z",
       "url": "https://openai.com/index/ted-taylor-restaurant",
-      "collectedAt": "2026-12-20T08:59:41.903Z"
+      "collectedAt": "2026-12-21T10:04:58.952Z"
     },
     {
       "id": "a880df1b302f86a910fe",
@@ -2940,7 +2940,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-20T07:00:00.000Z",
       "url": "https://openai.com/index/terminal-x",
-      "collectedAt": "2026-12-20T08:59:41.903Z"
+      "collectedAt": "2026-12-21T10:04:58.953Z"
     },
     {
       "id": "16ee5437764d50779581",
@@ -2957,7 +2957,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-20T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.640Z"
+      "collectedAt": "2026-12-21T10:04:59.858Z"
     },
     {
       "id": "b330f85b4b03f521aa49",
@@ -2974,7 +2974,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-19T12:00:00.000Z",
       "url": "https://openai.com/index/low-resource-programming-languages",
-      "collectedAt": "2026-12-20T08:59:41.904Z"
+      "collectedAt": "2026-12-21T10:04:58.953Z"
     },
     {
       "id": "0ac6bba12ed4c8cbdc20",
@@ -2991,7 +2991,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-17T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-19T08:54:18.333Z"
+      "collectedAt": "2026-12-21T10:05:02.354Z"
     },
     {
       "id": "741083893d951a305411",
@@ -3008,7 +3008,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "url": "https://openai.com/index/localiza-generative-ai",
-      "collectedAt": "2026-12-20T08:59:41.904Z"
+      "collectedAt": "2026-12-21T10:04:58.954Z"
     },
     {
       "id": "29c23cec52be23e1fea0",
@@ -3025,7 +3025,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "url": "https://openai.com/index/benefit-street-partners",
-      "collectedAt": "2026-12-20T08:59:41.904Z"
+      "collectedAt": "2026-12-21T10:04:58.954Z"
     },
     {
       "id": "64b4b57c169ea93d3501",
@@ -3042,7 +3042,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
-      "collectedAt": "2026-12-20T08:59:41.904Z"
+      "collectedAt": "2026-12-21T10:04:58.954Z"
     },
     {
       "id": "4ed6df5c15d558fd63cd",
@@ -3059,7 +3059,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-15T19:00:00.000Z",
       "url": "https://openai.com/index/introducing-the-rosalind-academic-plan",
-      "collectedAt": "2026-12-20T08:59:41.904Z"
+      "collectedAt": "2026-12-21T10:04:58.955Z"
     },
     {
       "id": "18610e08c678bc8aded1",
@@ -3076,7 +3076,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-15T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.640Z"
+      "collectedAt": "2026-12-21T10:04:59.858Z"
     },
     {
       "id": "ae07909e220d84ba5298",
@@ -3093,7 +3093,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-14T12:00:00.000Z",
       "url": "https://openai.com/index/amp-beyond-coding",
-      "collectedAt": "2026-12-20T08:59:41.904Z"
+      "collectedAt": "2026-12-21T10:04:58.955Z"
     },
     {
       "id": "5af941d3347cd0b31e08",
@@ -3110,7 +3110,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-14T07:00:00.000Z",
       "url": "https://openai.com/index/third-moment-research",
-      "collectedAt": "2026-12-20T08:59:41.904Z"
+      "collectedAt": "2026-12-21T10:04:58.956Z"
     },
     {
       "id": "6725a25b1257a6d7abcf",
@@ -3127,7 +3127,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-14T02:00:14.000Z",
       "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
-      "collectedAt": "2026-12-20T08:59:43.989Z"
+      "collectedAt": "2026-12-21T10:05:00.799Z"
     },
     {
       "id": "d6c85c4d2f3339abada7",
@@ -3144,7 +3144,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-14T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.640Z"
+      "collectedAt": "2026-12-21T10:04:59.858Z"
     },
     {
       "id": "ca02af101726c5e29829",
@@ -3161,7 +3161,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-13T19:43:07.000Z",
       "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
-      "collectedAt": "2026-12-20T08:59:43.989Z"
+      "collectedAt": "2026-12-21T10:05:00.799Z"
     },
     {
       "id": "79730454c4a0d9bd4cd0",
@@ -3178,7 +3178,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-13T16:01:58.000Z",
       "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
-      "collectedAt": "2026-12-20T08:59:43.989Z"
+      "collectedAt": "2026-12-21T10:05:00.800Z"
     },
     {
       "id": "812075165a6f703bcf0c",
@@ -3195,7 +3195,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-13T16:01:52.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
-      "collectedAt": "2026-12-20T08:59:43.989Z"
+      "collectedAt": "2026-12-21T10:05:00.800Z"
     },
     {
       "id": "88d109f9ffb73d1e9149",
@@ -3212,7 +3212,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-13T12:00:00.000Z",
       "url": "https://openai.com/index/higgsfield-longer-videos-voice",
-      "collectedAt": "2026-12-20T08:59:41.905Z"
+      "collectedAt": "2026-12-21T10:04:58.956Z"
     },
     {
       "id": "c3e57db0842e8aa78965",
@@ -3229,7 +3229,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-13T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-20T08:59:42.885Z"
+      "collectedAt": "2026-12-21T10:05:00.097Z"
     },
     {
       "id": "6e4f5b7a123143776f19",
@@ -3246,7 +3246,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-09T07:00:00.000Z",
       "url": "https://openai.com/index/asana-browser-agent",
-      "collectedAt": "2026-12-20T08:59:41.905Z"
+      "collectedAt": "2026-12-21T10:04:58.956Z"
     },
     {
       "id": "42e888a7cc19b4d85cd0",
@@ -3263,7 +3263,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-09T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.641Z"
+      "collectedAt": "2026-12-21T10:04:59.858Z"
     },
     {
       "id": "ea6e3024027050fefc4a",
@@ -3280,7 +3280,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-08T16:00:00.000Z",
       "url": "https://openai.com/index/oracle",
-      "collectedAt": "2026-12-20T08:59:41.905Z"
+      "collectedAt": "2026-12-21T10:04:58.957Z"
     },
     {
       "id": "5e179cf9fc5230516601",
@@ -3297,7 +3297,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-08T12:00:00.000Z",
       "url": "https://openai.com/index/pollo-ai",
-      "collectedAt": "2026-12-20T08:59:41.905Z"
+      "collectedAt": "2026-12-21T10:04:58.957Z"
     },
     {
       "id": "f45224b70875029b06cb",
@@ -3314,7 +3314,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-08T12:00:00.000Z",
       "url": "https://openai.com/index/legalon-halves-codex-costs",
-      "collectedAt": "2026-12-20T08:59:41.905Z"
+      "collectedAt": "2026-12-21T10:04:58.957Z"
     },
     {
       "id": "b00b251fbd09fd510cf8",
@@ -3331,7 +3331,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-08T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.641Z"
+      "collectedAt": "2026-12-21T10:04:59.859Z"
     },
     {
       "id": "053572bc3d224707807d",
@@ -3348,7 +3348,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-07T12:00:00.000Z",
       "url": "https://openai.com/index/teens-learn-and-plan",
-      "collectedAt": "2026-12-20T08:59:41.905Z"
+      "collectedAt": "2026-12-21T10:04:58.957Z"
     },
     {
       "id": "e570b3aeb15445d9fd65",
@@ -3365,7 +3365,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-07T07:00:00.000Z",
       "url": "https://openai.com/index/radisson",
-      "collectedAt": "2026-12-20T08:59:41.905Z"
+      "collectedAt": "2026-12-21T10:04:58.957Z"
     },
     {
       "id": "44e7004c56ab653cde6e",
@@ -3382,7 +3382,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-07T00:00:00.000Z",
       "url": "https://openai.com/index/gpt-6-for-everyone",
-      "collectedAt": "2026-12-20T08:59:41.905Z"
+      "collectedAt": "2026-12-21T10:04:58.958Z"
     },
     {
       "id": "02a4f216cde7ea519cea",
@@ -3399,7 +3399,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-07T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.641Z"
+      "collectedAt": "2026-12-21T10:04:59.859Z"
     },
     {
       "id": "bb24fa22c53afbb99a4c",
@@ -3416,7 +3416,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-06T19:57:04.000Z",
       "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
-      "collectedAt": "2026-12-20T08:59:43.989Z"
+      "collectedAt": "2026-12-21T10:05:00.800Z"
     },
     {
       "id": "2fb1d1aa61471ba7fc18",
@@ -3433,7 +3433,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-06T16:00:00.000Z",
       "url": "https://openai.com/index/atlassian-partnership",
-      "collectedAt": "2026-12-20T08:59:41.906Z"
+      "collectedAt": "2026-12-21T10:04:58.958Z"
     },
     {
       "id": "d08e77e6d7627ad2dedc",
@@ -3450,7 +3450,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-06T12:00:00.000Z",
       "url": "https://openai.com/index/jump-trading",
-      "collectedAt": "2026-12-20T08:59:41.905Z"
+      "collectedAt": "2026-12-21T10:04:58.958Z"
     },
     {
       "id": "f468f3b992b29140bb8c",
@@ -3467,7 +3467,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-06T12:00:00.000Z",
       "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
-      "collectedAt": "2026-12-20T08:59:41.905Z"
+      "collectedAt": "2026-12-21T10:04:58.958Z"
     },
     {
       "id": "bdb33ded96b07020b0fa",
@@ -3484,7 +3484,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-06T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.641Z"
+      "collectedAt": "2026-12-21T10:04:59.859Z"
     },
     {
       "id": "aa83e0567f81baa77a53",
@@ -3501,7 +3501,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-05T10:00:00.000Z",
       "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
-      "collectedAt": "2026-12-20T08:59:41.906Z"
+      "collectedAt": "2026-12-21T10:04:58.958Z"
     },
     {
       "id": "59441074197a9d52b588",
@@ -3518,7 +3518,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-05T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.641Z"
+      "collectedAt": "2026-12-21T10:04:59.860Z"
     },
     {
       "id": "384626120891883ee8e2",
@@ -3535,7 +3535,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-02T16:15:00.000Z",
       "url": "https://openai.com/index/practical-guide-building-gpt-6",
-      "collectedAt": "2026-12-20T08:59:41.906Z"
+      "collectedAt": "2026-12-21T10:04:58.959Z"
     },
     {
       "id": "b4075fea819f5adf3283",
@@ -3552,7 +3552,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-02T00:00:00.000Z",
       "url": "https://openai.com/index/chatham-financial",
-      "collectedAt": "2026-12-20T08:59:41.906Z"
+      "collectedAt": "2026-12-21T10:04:58.959Z"
     },
     {
       "id": "f1ee3e7d0793c6d93b3a",
@@ -3569,7 +3569,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-01T16:00:00.000Z",
       "url": "https://openai.com/index/albertsons-reimagining-retail",
-      "collectedAt": "2026-12-20T08:59:41.906Z"
+      "collectedAt": "2026-12-21T10:04:58.959Z"
     },
     {
       "id": "13ae9b523ea82b817626",
@@ -3586,7 +3586,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-01T00:00:00.000Z",
       "url": "https://openai.com/index/the-den-family-social",
-      "collectedAt": "2026-12-20T08:59:41.906Z"
+      "collectedAt": "2026-12-21T10:04:58.959Z"
     },
     {
       "id": "7a981bb6a8fec202e200",
@@ -3603,7 +3603,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-10-01T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.641Z"
+      "collectedAt": "2026-12-21T10:04:59.860Z"
     },
     {
       "id": "29505882ef55b3b17452",
@@ -3620,7 +3620,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-30T20:01:45.000Z",
       "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
-      "collectedAt": "2026-12-20T08:59:43.989Z"
+      "collectedAt": "2026-12-21T10:05:00.800Z"
     },
     {
       "id": "7b79633fb1d94ee1fafd",
@@ -3637,7 +3637,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-30T10:30:00.000Z",
       "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
-      "collectedAt": "2026-12-20T08:59:41.906Z"
+      "collectedAt": "2026-12-21T10:04:58.959Z"
     },
     {
       "id": "7a44f16e721d71f3a40a",
@@ -3654,7 +3654,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-30T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.642Z"
+      "collectedAt": "2026-12-21T10:04:59.860Z"
     },
     {
       "id": "14a93593dd29d9cce2e2",
@@ -3671,7 +3671,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-30T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-20T08:59:42.886Z"
+      "collectedAt": "2026-12-21T10:05:00.097Z"
     },
     {
       "id": "dec3c56087ecf835f793",
@@ -3688,7 +3688,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-29T17:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-1-sol",
-      "collectedAt": "2026-12-20T08:59:41.906Z"
+      "collectedAt": "2026-12-21T10:04:58.960Z"
     },
     {
       "id": "b1be4275e9b1957a480b",
@@ -3705,7 +3705,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-29T10:00:00.000Z",
       "url": "https://openai.com/index/devday-2026-recap",
-      "collectedAt": "2026-12-20T08:59:41.906Z"
+      "collectedAt": "2026-12-21T10:04:58.960Z"
     },
     {
       "id": "8aba59a84f4991b7e02f",
@@ -3722,7 +3722,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-29T00:00:00.000Z",
       "url": "https://openai.com/index/introducing-dots",
-      "collectedAt": "2026-12-20T08:59:41.906Z"
+      "collectedAt": "2026-12-21T10:04:58.960Z"
     },
     {
       "id": "3d0c36ffbad6ec0487a6",
@@ -3739,7 +3739,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-28T00:00:00.000Z",
       "url": "https://openai.com/form/codex-originals",
-      "collectedAt": "2026-12-20T08:59:41.907Z"
+      "collectedAt": "2026-12-21T10:04:58.960Z"
     },
     {
       "id": "fb33ffedd2ef1f33358e",
@@ -3756,7 +3756,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-28T00:00:00.000Z",
       "url": "https://openai.com/index/basis-tax-workbook-with-astra",
-      "collectedAt": "2026-12-20T08:59:41.907Z"
+      "collectedAt": "2026-12-21T10:04:58.961Z"
     },
     {
       "id": "fc6af36a46b4e2940d27",
@@ -3773,7 +3773,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-28T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.642Z"
+      "collectedAt": "2026-12-21T10:04:59.860Z"
     },
     {
       "id": "958634143951a5262875",
@@ -3790,7 +3790,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-25T19:00:00.000Z",
       "url": "https://openai.com/index/proaction",
-      "collectedAt": "2026-12-20T08:59:41.907Z"
+      "collectedAt": "2026-12-21T10:04:58.961Z"
     },
     {
       "id": "908b229b34ef0eca1c2c",
@@ -3807,7 +3807,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-25T07:00:00.000Z",
       "url": "https://openai.com/index/lowes",
-      "collectedAt": "2026-12-20T08:59:41.907Z"
+      "collectedAt": "2026-12-21T10:04:58.961Z"
     },
     {
       "id": "5e679411e8795fb41661",
@@ -3824,7 +3824,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-25T00:00:00.000Z",
       "url": "https://openai.com/index/wayfair",
-      "collectedAt": "2026-12-20T08:59:41.907Z"
+      "collectedAt": "2026-12-21T10:04:58.961Z"
     },
     {
       "id": "20a747dfc11440658478",
@@ -3841,7 +3841,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-24T16:20:39.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
-      "collectedAt": "2026-12-20T08:59:43.990Z"
+      "collectedAt": "2026-12-21T10:05:00.800Z"
     },
     {
       "id": "656525516449cb970c4b",
@@ -3858,7 +3858,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-24T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.642Z"
+      "collectedAt": "2026-12-21T10:04:59.861Z"
     },
     {
       "id": "195c546c2f499ad7a563",
@@ -3875,7 +3875,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T15:25:14.000Z",
       "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
-      "collectedAt": "2026-12-20T08:59:43.990Z"
+      "collectedAt": "2026-12-21T10:05:00.800Z"
     },
     {
       "id": "98d49239d16302a79008",
@@ -3892,7 +3892,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T12:00:00.000Z",
       "url": "https://openai.com/index/invideo-builds-with-gpt-6-astra",
-      "collectedAt": "2026-12-20T08:59:41.907Z"
+      "collectedAt": "2026-12-21T10:04:58.961Z"
     },
     {
       "id": "d84366078f8a35d69fd8",
@@ -3909,7 +3909,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T12:00:00.000Z",
       "url": "https://openai.com/index/ringg",
-      "collectedAt": "2026-12-20T08:59:41.907Z"
+      "collectedAt": "2026-12-21T10:04:58.962Z"
     },
     {
       "id": "d19836357705e0f3bb0f",
@@ -3926,7 +3926,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T12:00:00.000Z",
       "url": "https://openai.com/index/harvey-from-context-to-confidence-with-astra",
-      "collectedAt": "2026-12-20T08:59:41.908Z"
+      "collectedAt": "2026-12-21T10:04:58.962Z"
     },
     {
       "id": "c7ba4d1eb147cdd66b38",
@@ -3943,7 +3943,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T02:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
-      "collectedAt": "2026-12-20T08:59:41.908Z"
+      "collectedAt": "2026-12-21T10:04:58.962Z"
     },
     {
       "id": "b6ef8483976563d9823c",
@@ -3960,7 +3960,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T01:00:00.000Z",
       "url": "https://openai.com/index/airbnb-gpt-6-astra",
-      "collectedAt": "2026-12-20T08:59:41.908Z"
+      "collectedAt": "2026-12-21T10:04:58.963Z"
     },
     {
       "id": "cf8033ba83eec6a8c148",
@@ -3977,7 +3977,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-23T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.642Z"
+      "collectedAt": "2026-12-21T10:04:59.861Z"
     },
     {
       "id": "0e12b4f460d98cac8731",
@@ -3994,7 +3994,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-22T21:00:00.000Z",
       "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
-      "collectedAt": "2026-12-20T08:59:41.909Z"
+      "collectedAt": "2026-12-21T10:04:58.963Z"
     },
     {
       "id": "0299d0ca3df23eb91bfb",
@@ -4011,7 +4011,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-22T18:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
-      "collectedAt": "2026-12-20T08:59:41.909Z"
+      "collectedAt": "2026-12-21T10:04:58.963Z"
     },
     {
       "id": "4e2d2a2c5ea855512c7e",
@@ -4028,58 +4028,7 @@
       "translationStatus": "pending",
       "publishedAt": "2026-09-22T12:00:00.000Z",
       "url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
-      "collectedAt": "2026-12-20T08:59:41.909Z"
-    },
-    {
-      "id": "25f4610d8559fb3e7ae8",
-      "sourceId": "openai-news",
-      "company": "OpenAI",
-      "product": "GPT",
-      "kind": "news",
-      "title": "Priorities and principles for effective third party assessments",
-      "summary": "OpenAI outlines priorities and principles for rigorous, secure, and independent third-party AI safety assessments of frontier models and safeguards.",
-      "content": "Frontier AI labs carry an immense responsibility in training, evaluating, and deploying models safely. Third party assessments are a critical part of balancing that responsibility, expanding opportunities for input on AI safety, keeping the world informed, and keeping labs accountable to clear and independently supported safety claims.\n\nAs part of our efforts to [pace the frontier](https://openai.com/index/an-alien-mind/), OpenAI is committed to supporting independent assessments with deep levels of access across training, evaluation, and deployment. That access should enable assessors to challenge our assumptions, identify risks we may have missed, and reach their own conclusions about the effectiveness of our safeguards.\n\nWe have long worked with [third party assessors](https://openai.com/index/strengthening-safety-with-external-testing/) at various stages of the model development and deployment process. We have also incorporated third party assessments into our [Preparedness Framework](https://openai.com/index/updating-our-preparedness-framework/) practices and [supported organizations and legislation](https://openai.com/index/frontier-safety-blueprint/) that advocate for a more rigorous and accountable process. Throughout these engagements, we have provided deep forms of access, including information about our technical safeguards, visible chain of thought access, and unprecedented levels of confidential data and internal deployment access for incident response and monitor red teaming. The priorities and principles shared here focus on our engagement with independent assessment organizations in the private and non-profit sector on technical safety assessments. They complement our work with governments on testing and evaluation, where distinct roles and responsibilities may call for different approaches.\n\nMaking these assessments effective requires strong independence mechanisms, scientific rigor, robust security practices, and clear responsibilities. Labs have a responsibility to enable meaningful scrutiny while protecting sensitive information. Labs and independent assessors share the responsibility for getting this right, and should be operating with [shared international standards for safety and security practices](https://openai.com/index/building-standards-next-phase-ai/). Below, we propose four priority areas for deeper assessment, alongside principles for rigorous, secure, and independent work.\n\n## Priority areas for assessment\n\nThird party assessments are most useful when they address specific, consequential questions: Does the evidence support a lab’s safety case and safety claims? Do evaluations adequately test the risks they are intended to measure? Do safeguards work under realistic conditions?\n\nThe assessments described here are intended to take different forms depending on the safety questions being examined. We expect to support multiple assessments in parallel and over different periods of time, with some lasting weeks and others several months. While third-party assessments can also be part of pre-deployment work and may inform deployment decisions, the work described here is generally longer-term and launch-agnostic—focused on examining particular safety claims in depth over time.\n\nThroughout our priority areas and principles, we refer to safety claims and safety cases. What we mean by these terms is the following:\n\nWe propose four priority areas for deeper assessment, alongside principles for rigorous, secure, and independent work.\n\n1.   **Independent assessment of safety cases, spanning training, evaluation, internal deployment and external deployment.**\n\nAssessment of safety cases requires expertise in alignment, control methods such as monitoring, cybersecurity, biological and chemical misuse and red teaming. Safety cases consist of claims including training, capability evaluations, and safeguards, which can be assessed as a whole or in parts (see priorities 2 and 3 below). Multiple assessors will likely need to examine different parts of the cases, drawing on their respective expertise. Together, their assessments should answer questions such as:\n\n    1.   Is the evidence for safety cases for training, evaluation, and deployments substantiated? Were the conditions of the safety case followed during training, evaluation, and deployment?\n\n    2.   Do our safety cases cover the most urgent risks identified in the course of an assessment? Do the safety claims support the overall safety case? Are there any gaps or areas for improvement?\n\n    3.   Are effective methods used to identify and reduce incentives in training that could reward deception, reward hacking, destructive actions, or circumventing restrictions?\n\n2.   **Assessment of critical safeguards, across internal and external deployments**\n\nOur safeguard stack is always evolving to meet the changing capabilities and landscape. Our safeguards span training, internal deployment, and external deployment. They currently include model-level safeguards, enforcement safeguards, and security safeguards, as well as misalignment monitors—covering a wide variety of risks (such as loss of control, and misuse in cyber, biological and chemical risks). Technical partnerships can identify weaknesses in safeguards now while improving assessment methods and accelerating standards development, providing a stronger technical basis for future public policies to pace the frontier—particularly for internal deployments, where safety and security standards are still nascent.\n\nIndependent assessments should examine how well these safeguards work and where they may fall short, such as:\n\n    1.   Using “grey box” access, are safeguards robust to adversarial testing (jailbreaks) and do they sufficiently protect against capability uplift in high risk domains (e.g, cyber, bio)? Does our adversarial testing and red teaming cover the most important risks?\n\n    2.   In authorized testing under realistic operating conditions, how do agents interact with cyber defenses such as access controls, sandboxing, and detection and response systems? Which defenses prevent, detect, or contain harmful actions, and where do they fail?\n\n    3.   Do our misalignment monitors have any critical gaps that could lead to loss of control or severe misalignment, for both internal and external deployments? How reliable is chain-of-thought monitoring as a source of evidence for safety or alignment as model capabilities improve?\n\n    4.   Is appropriate monitoring implemented across all relevant training, evaluations, and deployment, in a way that cannot easily be disabled?\n\n    5.   Are safeguards implemented commensurate with the capabilities?\n\n3.   **Assessment of capability evaluations that cover Preparedness risk categories (Chemical and Biological Risks, Cybersecurity, AI Self-Improvement) and alignment evaluations for misalignment risks**\n\nOur Preparedness Framework requires evaluations to assess key frontier risk areas. As thresholds are surpassed and evaluations saturate, it is important to consistently refresh and ensure coverage and quality of evaluations that assess capabilities in Preparedness risk areas, and alignment evaluations that seek to assess severe misalignment risks.\n\nRelevant questions include:\n\n    1.   Do evaluations that assess Preparedness risks adequately cover the Preparedness risk threshold definition? Are thresholds set correctly for these evaluations?\n\n    2.   Are evaluations updated when models consistently achieve the highest scores, and do the new tests meaningfully measure more advanced capabilities?\n\n    3.   Do our alignment evaluations adequately cover severe misalignment risks, and what important behaviors or conditions might they miss?\n\n4.   **Independent investigation of critical misalignment incidents**\n\nIndependent investigation can be valuable across a range of critical AI safety incidents. Here, we focus on model misalignment, including models acting without authorization or evading oversight, which can reveal weaknesses in alignment methods and safeguards even without intentional misuse.\n\nIn select circumstances, as with the OpenAI Hugging Face incident, it can be beneficial to bring in an independent third party for independent [misalignment incident investigations](https://openai.com/index/model-misalignment-reporting-framework/). It is critical that third parties involved in incident investigation have the requisite expertise for investigation, including where applicable: cyber forensics expertise, alignment expertise, large-scale chain of thought analysis, and the staff and resources available to conduct investigation in a timely manner. Incident response may involve access to sensitive internal data and third party data, and as a result some details may be sensitive to publish or access. Findings from independent investigations can also inform a model’s safety case by providing evidence to assess claims about its alignment and the effectiveness of measures taken to remediate previously observed misalignment.\n\nIn the context of misalignment incidents, we prioritize independent assessments on:\n\n    1.   What model behavior or misalignment issues occurred in the course of the incident, and what are the primary contributing factors?\n\n    2.   Would safeguards and remediation effectively mitigate similar incidents in the future?\n\n## Principles for effective assessments\n\n*   **Clearly scoped and mutually agreed upon claims for assessment:** Assessments should begin with a mutually agreed-upon scope, followed by clearly defined safety claims that are pre-registered before assessment activities begin. Third parties and labs should clarify whether they are claims that the company being evaluated wants to put forward for assessment, or claims that the third party assessor is aiming to assess independently and the lab agrees to be assessed against. There are many reasons some claims may be out of scope, including infeasibility for third parties to access data, insufficient expertise from the assessor, or reasonable time constraints when an assessment is urgent. Labs and assessors should establish a process for considering significant risks identified outside the original scope, including whether further investigation is warranted. Conclusions should make clear what was and was not assessed as it relates to the mutually agreed upon scope.\n\n*   **Proportionate access:**Assessors should have proportionate access to assess the agreed upon claims where possible within the bounds of legal, security, and IP constraints. Where direct access is impractical or not possible, assessors can work with a designated representative at a company or explore indirect or privacy preserving access mechanisms to protect underlying information.\n\n*   **Transparent methodology and standards:** Assessors should explain their methods, assessment criteria, and uncertainties, drawing on established standards where available. Where standards do not yet exist, they should clearly justify the criteria they use. Reports should distinguish direct findings from interpretation, explain uncertainty, and make clear which conclusions the evidence supports.\n\n*   **Expertise and independence:** Assessors should demonstrate relevant technical expertise and identify, disclose, and address organizational and individual conflicts of interest, including financial incentives, relationships with developers, and prior involvement in the work being assessed. Safeguards should be designed to ensure that commercial pressures and compensation arrangements do not influence findings, and may include recusal or appropriate exclusion periods.\n\n*   **Security and confidentiality:** Assessors should demonstrate information-security practices and enforceable confidentiality protections covering their personnel, proportionate to the sensitivity of the systems and information accessed. These protections should cover intellectual property, sensitive information, and assessment records. Where assessors cannot meet security requirements in their own environments, or the data being accessed is especially sensitive, access on company-managed devices or premises may be appropriate.\n\n*   **Actionable findings and time to remediate:**Assessments should identify specific gaps and provide enough detail for labs to address them. Where appropriate, labs should have a reasonable period to remediate issues before publication. Where relevant, reports should also explain lessons for agent developers, deployers, and defenders, with practical recommendations for implementation.\n\n*   **Responsible publication practices:** Assessment reports should be grounded in evidence and shared as openly as possible while protecting sensitive and confidential information. Where full public disclosure is not possible, confidential reporting to appropriate oversight bodies (such as governance bodies or boards of companies) can support accountability. Principled redaction protections and policies, as well as clear expectations about feedback and correction of inaccuracies, should be in place to preserve the balance of independence and confidentiality. Assessors should maintain editorial independence, while ensuring that confidentiality and IP protections are maintained. Assessors should adopt clear redaction policies that allow for labs to request redactions of sensitive information, while assessors can note where substantive redactions have been made and the impact on their assessment report.\n\n## The road ahead\n\nWe are committed to supporting independent assessors and establishing clearer, shared international standards—both through future laws and private governance institutions—for effective third party assessments. While the independent evaluation ecosystem is still growing, we will help it grow by supporting and working with a diverse community of independent assessors with deep expertise across frontier safety questions. No one third party can or should comprehensively cover urgent frontier safety questions. We will move deliberately and with intention to grow our capacity and enable the growing third party ecosystem to align on the best practices and principles. We are in conversation with multiple third parties about proposals that align with the priority areas above.",
-      "contentZh": "",
-      "titleZh": "",
-      "summaryZh": "",
-      "translationStatus": "pending",
-      "publishedAt": "2026-09-22T00:00:00.000Z",
-      "url": "https://openai.com/index/priorities-principles-third-party-assessments",
-      "collectedAt": "2026-12-20T08:59:41.909Z"
-    },
-    {
-      "id": "4e5cbe8e0247f025a726",
-      "sourceId": "claude-platform",
-      "company": "Anthropic",
-      "product": "Claude",
-      "kind": "api",
-      "title": "We’ve launched Claude Opus 5.5 (claude-opus-5-5), a model for long-running agentic coding and knowledge work.",
-      "summary": "We’ve launched Claude Opus 5.5 (claude-opus-5-5), a model for long-running agentic coding and knowledge work. It has a 1M token context window by default, 128k max output tokens, and always-on adaptive thinking, at $4 / $20 USD per MTok (Claude Opus 5 is $5 / $25 USD). Claude Opus 5.5 is available on the Claude API, Claude in Amazon Bedrock, Claude Platform on AWS, Claude on Google Cloud, and Claude in Microsoft Foundry. See What’s new in Claude Opus 5.5 for capabilities, API changes, and migration guidance. On Claude Opus 5.5, thinking can’t be disabled: thinking: {\"type\": \"disabled\"} and thinking: {\"type\": \"enabled\", ...} return a 400 error. Omit the thinking field and control thinking depth with the effort parameter. tool_choice types any and tool also return a 400 error, as on Claude Fable 5.1; use auto with strict tool use. On the Claude API and Google Cloud, computer use on this model requires the computer_toolset_20260801 toolset and the earlier computer_20251124 tool returns a 400 error; on Amazon Bedrock, computer_20251124 keeps working. See the Claude Opus 5.5 migration guide. Fast mode (research preview) is available for Claude Opus 5.5 on the Claude API. Tools can now be defined inside a mid-conversation system message, in beta on the Claude API with the inline-tools-2026-09-15 beta header. A tool_addition block can carry the tool’s full definition (tool: {\"type\": \"tool_definition\", \"definition\": {...}}), so you can add a tool, change its schema, or move a server tool to a newer version without editing tools or invalidating the prompt cache. The same header covers adding and removing tools by reference. With the MCP connector’s mcp-client-2026-09-15 beta header as well, the definition can be an MCP toolset, and a response records each server’s fetched tool list in an mcp_tool_listing block, which pins that list when you send it back.",
-      "content": "We’ve launched Claude Opus 5.5 (claude-opus-5-5), a model for long-running agentic coding and knowledge work. It has a 1M token context window by default, 128k max output tokens, and always-on adaptive thinking, at $4 / $20 USD per MTok (Claude Opus 5 is $5 / $25 USD). Claude Opus 5.5 is available on the Claude API, Claude in Amazon Bedrock, Claude Platform on AWS, Claude on Google Cloud, and Claude in Microsoft Foundry. See What’s new in Claude Opus 5.5 for capabilities, API changes, and migration guidance. On Claude Opus 5.5, thinking can’t be disabled: thinking: {\"type\": \"disabled\"} and thinking: {\"type\": \"enabled\", ...} return a 400 error. Omit the thinking field and control thinking depth with the effort parameter. tool_choice types any and tool also return a 400 error, as on Claude Fable 5.1; use auto with strict tool use. On the Claude API and Google Cloud, computer use on this model requires the computer_toolset_20260801 toolset and the earlier computer_20251124 tool returns a 400 error; on Amazon Bedrock, computer_20251124 keeps working. See the Claude Opus 5.5 migration guide. Fast mode (research preview) is available for Claude Opus 5.5 on the Claude API. Tools can now be defined inside a mid-conversation system message, in beta on the Claude API with the inline-tools-2026-09-15 beta header. A tool_addition block can carry the tool’s full definition (tool: {\"type\": \"tool_definition\", \"definition\": {...}}), so you can add a tool, change its schema, or move a server tool to a newer version without editing tools or invalidating the prompt cache. The same header covers adding and removing tools by reference. With the MCP connector’s mcp-client-2026-09-15 beta header as well, the definition can be an MCP toolset, and a response records each server’s fetched tool list in an mcp_tool_listing block, which pins that list when you send it back.",
-      "contentZh": "",
-      "titleZh": "",
-      "summaryZh": "",
-      "translationStatus": "pending",
-      "publishedAt": "2026-09-22T00:00:00.000Z",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-20T08:59:42.642Z"
-    },
-    {
-      "id": "9b5d95c2825df000aa2b",
-      "sourceId": "openai-news",
-      "company": "OpenAI",
-      "product": "GPT",
-      "kind": "news",
-      "title": "Higgsfield AI ships new video features in a day with GPT-6 Astra",
-      "summary": "With GPT-6 Astra, Higgsfield AI makes video ad creation easier for small businesses and brings new creative tools to market faster.",
-      "content": "[Higgsfield AI⁠(opens in a new window)](https://higgsfield.ai/) helps creatives complete video workflows end to end with AI. Its mission is to make creative storytelling more accessible to professionals around the world, including small businesses using video ads to sell. GPT‑6 Astra supports both sides of that mission: improving ad creation for customers and accelerating feature development inside Higgsfield.\n\n> “We are very excited about GPT-6 Astra helping us to deliver new exploration features just within a day. And this now can be done by just one engineer.”\n\n—Alex Mashrabov, Co-founder and CEO, Higgsfield AI\n\nCreating ads with Higgsfield can start with a simple request, such as “Take my top-performing ad and generate 100 new variations.” With GPT‑6 selected, the workflow turns that request into new creative directions for an existing ad to generate variations, such as customizing the ads for different countries.\n\nFor small businesses, this makes it easier to explore different versions of an ad through a single prompt.\n\n> “Higgsfield also enables smaller businesses to sell more products by generating ads using video AI. And this is where we have seen major improvements with the GPT-6 model.”\n\n—Alex Mashrabov, Co-founder and CEO, Higgsfield AI\n\n## Bringing creative ideas to market faster\n\nInside Higgsfield, GPT‑6 Astra helps a single engineer deliver new features within a day. Alex attributes that speed to Astra’s long-horizon task planning, its ability to plan work across multiple steps, and the close collaboration between Higgsfield’s creative team and engineers.\n\nWith GPT‑6 Astra, Higgsfield brings new creative tools to market faster and helps small businesses turn ideas into video ads that showcase their products.",
-      "contentZh": "",
-      "titleZh": "",
-      "summaryZh": "",
-      "translationStatus": "pending",
-      "publishedAt": "2026-09-21T12:00:00.000Z",
-      "url": "https://openai.com/index/higgsfield-from-prompt-to-production-with-astra",
-      "collectedAt": "2026-12-20T08:59:41.909Z"
+      "collectedAt": "2026-12-21T10:04:58.963Z"
     },
     {
       "id": "98d7349379f3f9e1561b",
@@ -4096,7 +4045,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-09-10T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-19T08:54:18.333Z"
+      "collectedAt": "2026-12-21T10:05:02.355Z"
     },
     {
       "id": "fb3550ee043ce3089dfb",
@@ -4113,7 +4062,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-08-21T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-19T08:54:18.333Z"
+      "collectedAt": "2026-12-21T10:05:02.355Z"
     },
     {
       "id": "68c4c83c983d7ad01b30",
@@ -4130,7 +4079,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-08-13T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-19T08:54:18.334Z"
+      "collectedAt": "2026-12-21T10:05:02.356Z"
     },
     {
       "id": "af15e83e5c304730063b",
@@ -4147,7 +4096,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-07-31T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-19T08:54:18.334Z"
+      "collectedAt": "2026-12-21T10:05:02.356Z"
     },
     {
       "id": "118693cb868e1641c9c1",
@@ -4164,7 +4113,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-04-24T00:00:00.000Z",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "collectedAt": "2026-12-19T08:54:18.334Z"
+      "collectedAt": "2026-12-21T10:05:02.356Z"
     }
   ]
 }
